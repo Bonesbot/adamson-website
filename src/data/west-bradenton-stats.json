@@ -2,11 +2,11 @@
   "areaSlug": "west-bradenton",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-11-28T11:54:42.752856+00:00",
+  "lastUpdated": "2026-11-29T12:10:17.266971+00:00",
   "counts": {
     "sold": 369,
     "pending": 49,
-    "active": 167,
+    "active": 168,
     "total": 418
   },
   "metrics": {
@@ -22,11 +22,11 @@
     "maxPrice": "$6,890,000"
   },
   "active": {
-    "count": 167,
-    "medianPrice": "$469,999",
+    "count": 168,
+    "medianPrice": "$484,500",
     "medianPricePerSqFt": "$279",
     "waterfrontCount": 61,
-    "newConstructionCount": 46
+    "newConstructionCount": 47
   },
   "sold": {
     "count": 69,
@@ -36,14 +36,14 @@
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 9.0,
+    "condo": 9.1,
     "sfhVilla": 5.3,
     "blended": 6.5,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
-    "medianMonthlyAssociation": "$641",
+    "medianMonthlyAssociation": "$640",
     "medianMonthlyCondoFee": "$790",
     "minMonthlyCondoFee": "$105",
     "maxMonthlyCondoFee": "$3,869",
@@ -56,13 +56,13 @@
   "priceBands": {
     "under900k": 126,
     "band900kTo1_5m": 22,
-    "band1_5mTo3m": 13,
+    "band1_5mTo3m": 14,
     "band3mPlus": 6
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 167
+      "count": 168
     }
   ],
   "buildingClasses": [],
@@ -175,7 +175,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 80,
+      "activeCount": 81,
       "soldCount": 206,
       "soldMedianPricePerSqFt": "$256",
       "soldMedianPrice": "$443,750",
@@ -184,18 +184,18 @@
   ],
   "marketBalance": {
     "monthsOfSupply": 6.5,
-    "monthsOfSupplyCondo": 9.0,
+    "monthsOfSupplyCondo": 9.1,
     "monthsOfSupplySfhVilla": 5.3,
     "label": "balanced market",
-    "activeCount": 167,
-    "sold365Count": 310,
+    "activeCount": 168,
+    "sold365Count": 309,
     "sold90Count": 69,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 160,
-      "activeCount": 58,
+      "activeCount": 59,
       "soldMedianPrice": "$750,000",
       "soldMedianPricePerSqFt": "$349"
     },
@@ -214,7 +214,7 @@
     {
       "facet": "balance",
       "q": "Is West Bradenton a buyer's or seller's market right now?",
-      "a": "With 167 active listings and roughly 26 closed sales a month (trailing 12 months), West Bradenton has about 6.5 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 168 active listings and roughly 26 closed sales a month (trailing 12 months), West Bradenton has about 6.5 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -224,7 +224,7 @@
     {
       "facet": "range",
       "q": "What is the price range in West Bradenton?",
-      "a": "Active listings run from $92,000 to $6,890,000, with a median asking price of $469,999."
+      "a": "Active listings run from $92,000 to $6,890,000, with a median asking price of $484,500."
     },
     {
       "facet": "speed",
@@ -239,7 +239,7 @@
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees in West Bradenton?",
-      "a": "The median monthly condo fee is $790 and the median monthly association fee is $641."
+      "a": "The median monthly condo fee is $790 and the median monthly association fee is $640."
     }
   ],
   "costBreakdown90": null,
@@ -247,14 +247,14 @@
     {
       "slug": "west-bradenton-el-con-img-aqua",
       "name": "El Conquistador / IMG / Aqua",
-      "activeCount": 69,
+      "activeCount": 70,
       "pendingCount": 8,
       "activeMedianPrice": "$355,000",
-      "soldCount": 105,
+      "soldCount": 104,
       "soldMedianPrice": "$375,000",
-      "soldMedianPricePerSqFt": "$191",
-      "soldMedianDom": 73,
-      "soldSingleFamilyShare": "31%",
+      "soldMedianPricePerSqFt": "$190",
+      "soldMedianDom": 75,
+      "soldSingleFamilyShare": "32%",
       "lowSample": false
     },
     {
@@ -323,8 +323,8 @@
             "soldMedianPrice": "$677,500",
             "soldMedianPricePerSqFt": "$323",
             "soldMedianDom": 36,
-            "activeCount": 38,
-            "activeMedianPrice": "$862,000",
+            "activeCount": 39,
+            "activeMedianPrice": "$875,000",
             "lowSample": false
           }
         ],
@@ -348,10 +348,10 @@
           {
             "waterfront": "non_waterfront",
             "label": "Non-Waterfront",
-            "soldCount": 132,
-            "soldMedianPrice": "$384,499",
-            "soldMedianPricePerSqFt": "$216",
-            "soldMedianDom": 79,
+            "soldCount": 131,
+            "soldMedianPrice": "$383,999",
+            "soldMedianPricePerSqFt": "$215",
+            "soldMedianDom": 80,
             "activeCount": 80,
             "activeMedianPrice": "$339,500",
             "lowSample": false

@@ -2,11 +2,11 @@
   "areaSlug": "bird-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-11-25T12:02:33.962739+00:00",
+  "lastUpdated": "2026-11-29T12:10:15.570861+00:00",
   "counts": {
     "sold": 44,
     "pending": 5,
-    "active": 12,
+    "active": 13,
     "total": 49
   },
   "metrics": {
@@ -22,11 +22,11 @@
     "maxPrice": "$13,950,000"
   },
   "active": {
-    "count": 12,
-    "medianPrice": "$6,622,500",
-    "medianPricePerSqFt": "$1,429",
+    "count": 13,
+    "medianPrice": "$5,750,000",
+    "medianPricePerSqFt": "$1,418",
     "waterfrontCount": 7,
-    "newConstructionCount": 4
+    "newConstructionCount": 5
   },
   "sold": {
     "count": 6,
@@ -37,8 +37,8 @@
   },
   "monthsOfSupply": {
     "condo": null,
-    "sfhVilla": 4.4,
-    "blended": 4.4,
+    "sfhVilla": 4.7,
+    "blended": 4.7,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -53,18 +53,18 @@
     "under900k": 0,
     "band900kTo1_5m": 0,
     "band1_5mTo3m": 3,
-    "band3mPlus": 9
+    "band3mPlus": 10
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 12
+      "count": 13
     }
   ],
   "buildingClasses": [
     {
       "class": "low-rise",
-      "count": 7
+      "count": 8
     }
   ],
   "recentSoldComps": [
@@ -167,7 +167,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 5,
+      "activeCount": 6,
       "soldCount": 16,
       "soldMedianPricePerSqFt": "$810",
       "soldMedianPrice": "$1,960,000",
@@ -175,11 +175,11 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 4.4,
+    "monthsOfSupply": 4.7,
     "monthsOfSupplyCondo": null,
-    "monthsOfSupplySfhVilla": 4.4,
+    "monthsOfSupplySfhVilla": 4.7,
     "label": "seller's market",
-    "activeCount": 12,
+    "activeCount": 13,
     "sold365Count": 33,
     "sold90Count": 6,
     "method": "active / (trailing-12mo closed / 12)"
@@ -187,7 +187,7 @@
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 44,
-      "activeCount": 12,
+      "activeCount": 13,
       "soldMedianPrice": "$3,900,000",
       "soldMedianPricePerSqFt": "$1,095"
     }
@@ -200,12 +200,12 @@
     {
       "facet": "balance",
       "q": "Is Bird Key a buyer's or seller's market right now?",
-      "a": "With 12 active listings and roughly 3 closed sales a month (trailing 12 months), Bird Key has about 4.4 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 13 active listings and roughly 3 closed sales a month (trailing 12 months), Bird Key has about 4.7 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "range",
       "q": "What's the price range on Bird Key?",
-      "a": "Active listings run from $990,000 to $13,950,000, with a median asking price of $6,622,500."
+      "a": "Active listings run from $990,000 to $13,950,000, with a median asking price of $5,750,000."
     },
     {
       "facet": "speed",
