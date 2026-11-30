@@ -613,7 +613,7 @@ b.bayst{color:var(--fail);font-weight:600}
   var PROMENADE = 'PROMENADE ESTATES';
   var CRITERIA = 'zip=34238&sqftMin=2200&sqftMax=3100&bedsMin=4&priceMin=450000&priceMax=800000';
   // Pricing: set priceLow/priceHigh once the number is agreed. Until then the subject row pins to the top, unpriced.
-  var SUBJECT = { address: '5654 Woodland Sage Dr', subdivision: 'Promenade Estates', city: 'Sarasota', lot: 'Lake view', yearBuilt: 2020, sqft: 2631, beds: 5, baths: null, pool: false, priceLow: 649000, priceHigh: 649000 };
+  var SUBJECT = { address: '5654 Woodland Sage Dr', subdivision: 'Promenade Estates', city: 'Sarasota', lot: 'Lake view', yearBuilt: 2020, sqft: 2631, beds: 5, baths: 3, pool: false, priceLow: 649000, priceHigh: 649000, mls: 'A4713086', live: null };  // live = our own MLS row once listed, merged into the subject row
   var SAME = /promenade estates/i;
   var NOTES = {};   // one-line notes under an address, by MLS number
   var IDX_BASE = 'https://adamsonfl.com/idx/details/listing/d003/';
@@ -632,7 +632,7 @@ b.bayst{color:var(--fail);font-weight:600}
   // MLS phase suffixes read badly ("Promenade Estates Ph Ii"); show the community name.
   function sub(r){ return String(r.subdivision || '').replace(/\s+(ph|phase|unit)\s+[\w-]+$/i, '').replace(/\s+on palmer ranch$/i, '').replace(/\s+at palmer ranch$/i, ''); }
   function badges(r, isSubject, short){
-    if (isSubject) return '<span class="badge">' + (SUBJECT.priceLow ? (short ? 'where we land' : 'where we would land') : 'your home') + '</span>';
+    if (isSubject) return '<span class="badge">' + (SUBJECT.priceLow && !SUBJECT.live ? (short ? 'where we land' : 'where we would land') : 'your home') + '</span>';
     return (isSame(r) ? '<span class="badge same">Promenade</span>' : '') + (r.status === 'Pending' ? '<span class="badge pend">Pending</span>' : '');
   }
   function addr(r, isSubject){
@@ -653,14 +653,14 @@ b.bayst{color:var(--fail);font-weight:600}
       '<td class="r">' + esc(r.yearBuilt || '—') + '</td><td class="r">' + (r.sqft ? r.sqft.toLocaleString() : '—') + '</td><td class="r">' + esc(r.beds || '—') + ' / ' + esc(r.baths || '—') + '</td>' +
       '<td>' + (r.pool ? 'Yes' : 'No') + '</td>' +
       '<td class="r">' + (isSubject ? sp.price : money(r.listPrice)) + '</td><td class="r">' + (isSubject ? sp.psf : (r.pricePerSqft == null ? '—' : '$' + r.pricePerSqft)) + '</td>' +
-      '<td class="r">' + (isSubject ? '—' : days(r)) + '</td><td class="r">' + (isSubject ? '—' : money(r.originalListPrice)) + '</td></tr>';
+      '<td class="r">' + (isSubject ? (SUBJECT.live ? days(SUBJECT.live) : '—') : days(r)) + '</td><td class="r">' + (isSubject ? (SUBJECT.live ? money(SUBJECT.live.originalListPrice) : '—') : money(r.originalListPrice)) + '</td></tr>';
   }
   function compact(r, isSubject){
     var sp = isSubject ? subjectPrice() : null;
     var a = isSubject || !r.idxUrl ? esc(r.address) : '<a href="' + esc(r.idxUrl) + '" target="_blank" rel="noopener">' + esc(r.address) + '</a>';
     return '<tr' + cls(r, isSubject) + '><td>' + a + ' ' + badges(r, isSubject, true) + '<span class="sub">' + esc(sub(r)) + (r.pool ? ' · pool' : '') + '</span></td>' +
       '<td class="r">' + (isSubject ? sp.short : k(r.listPrice)) + '</td>' +
-      '<td class="r">' + (isSubject ? sp.psf : (r.pricePerSqft == null ? '—' : '$' + r.pricePerSqft)) + '</td><td class="r">' + (r.sqft ? r.sqft.toLocaleString() : '—') + '</td><td class="r">' + (isSubject ? '—' : days(r)) + '</td></tr>';
+      '<td class="r">' + (isSubject ? sp.psf : (r.pricePerSqft == null ? '—' : '$' + r.pricePerSqft)) + '</td><td class="r">' + (r.sqft ? r.sqft.toLocaleString() : '—') + '</td><td class="r">' + (isSubject ? (SUBJECT.live ? days(SUBJECT.live) : '—') : days(r)) + '</td></tr>';
   }
   function render(rows, asOfIso){
     rows = rows.filter(function(r){ return r.listPrice; }).sort(function(a,b){ return (a.listPrice||0) - (b.listPrice||0); });
@@ -706,7 +706,7 @@ b.bayst{color:var(--fail);font-weight:600}
     var seen = {}, rows = [], asOf = null;
     ok.forEach(function(d){
       asOf = asOf || d.asOf;
-      d.rows.forEach(function(r){ if (seen[r.id]) return; if (r.postalCode && !/^34238/.test(r.postalCode)) return; seen[r.id] = 1; rows.push(r); });
+      d.rows.forEach(function(r){ if (r.id === SUBJECT.mls) { SUBJECT.live = r; return; } if (seen[r.id]) return; if (r.postalCode && !/^34238/.test(r.postalCode)) return; seen[r.id] = 1; rows.push(r); });
     });
     render(rows, asOf);
   }).catch(fail);
