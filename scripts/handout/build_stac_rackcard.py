@@ -122,19 +122,19 @@ front = f"""
   <div class="foot">Map data © OpenStreetMap contributors (ODbL). Directory checked Oct 2026; the Circle changes, call ahead.</div>
 </div>"""
 
-def tower(img, pos, status, name, blurb):
+def tower(img, pos, status, name, blurb, price):
     return (f'<div class="tw"><div class="ph" style="background-image:url(\'assets/{img}\');background-position:{pos}"></div><div class="b">'
-            f'<div class="p">{name}</div><div class="a">{blurb}</div><div class="pr">From $— <span>· {status}</span></div></div></div>')
+            f'<div class="p">{name}</div><div class="a">{blurb}</div><div class="pr">{price} <span>· {status}</span></div></div></div>')
 
 back = f"""
 <div class="page">
   <p class="kicker">From the office at 423, Gold quadrant</p>
   <h2>Curious what it costs to live a walk from here?</h2>
   <div class="intro"><p>I'm Ryan Adamson, in the Coldwell Banker window on the Circle. Three new buildings worth knowing, and the page that keeps you current on all of them: <b>adamsonfl.com/new-construction</b></p><img src="assets/qr-new-construction.png" alt="QR code"></div>
-  {tower('rosewood-residences-lido-hero.jpg', 'center', 'Move-ins 2026', 'Rosewood Residences Lido Key', '65 beachfront residences, a 10-minute walk from here.')}
-  {tower('ritz-carlton-residences-hero.jpg', 'center', 'Completing late 2026', 'The Ritz-Carlton Residences, Sarasota Bay', '78 bayfront residences at The Quay.')}
-  {tower('mira-mar-terrace.jpg', '55% 40%', 'Delivery 2028', 'Mira Mar Residences', '70 residences behind the restored 1922 Mira Mar, Palm Ave.')}
-  <p class="credit">Renderings courtesy of The Ronto Group, Kolter Urban and Seaward Development. Pricing and delivery change; scan for the current sheet.</p>
+  {tower('rosewood-residences-lido-hero.jpg', 'center', 'Owners moving in now', 'Rosewood Residences Lido Key', '65 beachfront residences, a 10-minute walk from here.', 'From $6.8M')}
+  {tower('ritz-carlton-residences-hero.jpg', 'center', 'Complete, closings underway', 'The Ritz-Carlton Residences, Sarasota Bay', '78 bayfront residences at The Quay.', 'From $4.1M')}
+  {tower('mira-mar-terrace.jpg', '55% 40%', 'Under construction, 2029', 'Mira Mar Residences', '70 residences behind the restored 1922 Mira Mar, Palm Ave.', 'From the high $3Ms')}
+  <p class="credit">Renderings courtesy of The Ronto Group, Kolter Urban and Seaward Development. Developer pricing as of Nov 2026; pricing and delivery change, scan for the current sheet.</p>
   <div class="band"><div class="top"><div class="big">Text my assistant anything about Sarasota.</div><div class="num">941-XXX-XXXX</div></div><div class="s">Prices on Longboat, which buildings allow rentals, where to eat tonight. Trained on my notes; hands you to me when it matters.</div></div>
   <div class="card"><h3>What does a condo cost here?</h3>
     <table class="mkt"><tr><th>&nbsp;</th><th>Median</th><th>$ / sq ft</th><th>Dues / mo</th><th>Supply</th></tr>
