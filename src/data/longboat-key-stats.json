@@ -2,7 +2,7 @@
   "areaSlug": "longboat-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-11-29T12:10:10.011500+00:00",
+  "lastUpdated": "2026-11-30T12:04:57.887116+00:00",
   "counts": {
     "sold": 1300,
     "pending": 36,
@@ -29,10 +29,10 @@
     "newConstructionCount": 28
   },
   "sold": {
-    "count": 90,
+    "count": 84,
     "medianPrice": "$950,000",
     "medianDom": 86,
-    "saleToListRatio": "88.3%",
+    "saleToListRatio": "88.2%",
     "windowDays": 90
   },
   "monthsOfSupply": {
@@ -139,10 +139,10 @@
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
       "activeCount": 155,
-      "avgPrice": "$847,988",
+      "avgPrice": "$847,956",
       "avgPricePerSqFt": "$623",
       "avgLivingSqFt": "1,361",
-      "avgDom": 137
+      "avgDom": 138
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$2,745,376",
       "avgPricePerSqFt": "$967",
       "avgLivingSqFt": "2,559",
-      "avgDom": 112
+      "avgDom": 113
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$5,661,250",
       "avgPricePerSqFt": "$1,509",
       "avgLivingSqFt": "3,687",
-      "avgDom": 99
+      "avgDom": 100
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$8,700,625",
       "avgPricePerSqFt": "$2,156",
       "avgLivingSqFt": "3,575",
-      "avgDom": 123
+      "avgDom": 124
     }
   ],
   "condoTiersScope": {
@@ -237,7 +237,7 @@
     "label": "balanced market",
     "activeCount": 288,
     "sold365Count": 506,
-    "sold90Count": 90,
+    "sold90Count": 84,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
@@ -262,7 +262,7 @@
     {
       "facet": "cost",
       "q": "What do properties cost on Longboat Key?",
-      "a": "Over the past 90 days, 90 properties have closed on Longboat Key. By property type, condos, villas and townhouses closed at a median $870,000 ($569/sq ft), while single-family homes closed around $1,850,000 ($696/sq ft). By location, Gulf-front and beachfront properties closed at a median $770 per square foot, compared with $554 for bay- and canal-front homes. These are blended medians \u2014 actual value varies widely with a property's build era, specific views, amenities and level of updating. For a precise valuation on an investment this significant, lean on Ryan Adamson's local market guidance."
+      "a": "Over the past 90 days, 84 properties have closed on Longboat Key. By property type, condos, villas and townhouses closed at a median $862,500 ($571/sq ft), while single-family homes closed around $1,887,500 ($706/sq ft). By location, Gulf-front and beachfront properties closed at a median $770 per square foot, compared with $600 for bay- and canal-front homes. These are blended medians \u2014 actual value varies widely with a property's build era, specific views, amenities and level of updating. For a precise valuation on an investment this significant, lean on Ryan Adamson's local market guidance."
     },
     {
       "facet": "balance",
@@ -272,7 +272,7 @@
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Longboat Key?",
-      "a": "Recently sold homes took a median 86 days on market and closed at 88.3% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 86 days on market and closed at 88.2% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
@@ -287,29 +287,29 @@
   ],
   "costBreakdown90": {
     "windowDays": 90,
-    "soldCount": 90,
+    "soldCount": 84,
     "byPropertyType": {
       "condo": {
-        "soldCount": 71,
-        "soldMedianPrice": "$870,000",
-        "soldMedianPricePerSqFt": "$569"
+        "soldCount": 66,
+        "soldMedianPrice": "$862,500",
+        "soldMedianPricePerSqFt": "$571"
       },
       "single_family": {
-        "soldCount": 19,
-        "soldMedianPrice": "$1,850,000",
-        "soldMedianPricePerSqFt": "$696"
+        "soldCount": 18,
+        "soldMedianPrice": "$1,887,500",
+        "soldMedianPricePerSqFt": "$706"
       }
     },
     "byWaterfront": {
       "gulf_beachfront": {
-        "soldCount": 38,
-        "soldMedianPrice": "$1,000,000",
+        "soldCount": 36,
+        "soldMedianPrice": "$1,050,000",
         "soldMedianPricePerSqFt": "$770"
       },
       "bay_canal": {
-        "soldCount": 28,
-        "soldMedianPrice": "$1,312,500",
-        "soldMedianPricePerSqFt": "$554"
+        "soldCount": 26,
+        "soldMedianPrice": "$1,474,500",
+        "soldMedianPricePerSqFt": "$600"
       }
     }
   }
