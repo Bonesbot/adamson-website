@@ -29,20 +29,37 @@ rows.sort(key=lambda r: r["listPrice"])
 others = [r for r in rows if r["id"] != SUBJ]
 below = sum(1 for r in others if r["listPrice"] < subj["listPrice"])
 
+GAR = {SUBJ: 2}   # MLS export shows 0 garage spaces for 5654; the home has a two-car garage
+def gar(r):
+    g = GAR.get(r["id"], r.get("garage"))
+    return g if g else None          # 0 / blank in the MLS = not reported
+
 def tr(r):
     me = r["id"] == SUBJ
     same = "promenade estates" in (r.get("subdivision") or "").lower()
     cls = "us" if me else ("same" if same else "")
     sub = (r.get("subdivision") or "").split(" Ph ")[0].replace(" On Palmer Ranch", "").replace(" At Palmer Ranch", "")
     badge = '<span class="b us">Your home</span>' if me else ('<span class="b pend">Pending</span>' if r["status"] == "Pending" else "")
-    lot = "Lake view" if me else (r.get("water") or "Interior")
     days = str(r["dom"]) + (f' ({r["cdom"]})' if r.get("cdom") and r["cdom"] != r["dom"] else "")
     return (f'<tr class="{cls}"><td class="a"><a href="{esc(r["idxUrl"])}">{esc(r["address"])}</a>{badge}'
-            f'<small>{esc(sub)} · {esc((r.get("listOffice") or "").title())}</small></td>'
-            f'<td>{esc(lot)}</td><td class="r">{r.get("yearBuilt") or "—"}</td><td class="r">{r["sqft"]:,}</td>'
-            f'<td class="r">{r.get("beds") or "—"} / {r.get("baths") or "—"}</td><td>{"Yes" if r.get("pool") else "No"}</td>'
+            f'<small>{esc(sub)}</small></td>'
+            f'<td class="r">{r.get("yearBuilt") or "—"}</td><td class="r">{r["sqft"]:,}</td>'
+            f'<td class="r">{r.get("beds") or "—"}</td><td class="r">{r.get("baths") or "—"}</td>'
+            f'<td class="r">{gar(r) or "—"}</td><td class="r">{"Yes" if r.get("pool") else "No"}</td>'
             f'<td class="r">{money(r["listPrice"])}</td><td class="r">${r["pricePerSqft"]}</td><td class="r">{days}</td>'
             f'<td class="r">{money(r.get("originalListPrice"))}</td></tr>')
+
+def stat_rows():
+    import statistics as st
+    cols = [("yearBuilt", lambda v: f"{round(v)}"), ("sqft", lambda v: f"{round(v):,}"), ("beds", lambda v: f"{v:.1f}".rstrip("0").rstrip(".")),
+            ("baths", lambda v: f"{v:.1f}".rstrip("0").rstrip(".")), ("garage", lambda v: f"{v:.1f}".rstrip("0").rstrip(".")), (None, None),
+            ("listPrice", money), ("pricePerSqft", lambda v: f"${round(v)}"), ("dom", lambda v: f"{round(v)}"), ("originalListPrice", money)]
+    def vals(k): return [float(v) for v in ((gar(r) if k == "garage" else r.get(k)) for r in rows) if v]
+    o = ""
+    for i, (name, fn) in enumerate((("Min", min), ("Median", st.median), ("Average", st.fmean), ("Max", max))):
+        o += f'<tr class="st{" first" if i == 0 else ""}"><td class="r lab">{name}</td>' + "".join(
+            '<td></td>' if k is None else f'<td class="r">{fmt(fn(vals(k)))}</td>' for k, fmt in cols) + "</tr>"
+    return o
 
 def bars(vals, labels, peak, color="#0A1F3C", w=330, h=120, note_idx=()):
     L, R, T, B = 6, w - 4, 14, h - 18
@@ -68,7 +85,7 @@ face = "".join(f'@font-face{{font-family:"{fam}";font-weight:{w};src:url("{(FONT
 css = face + """
 @page{size:8.5in 11in;margin:0}
 @page land{size:11in 8.5in;margin:0}
-.page.land{width:11in;height:8.5in;page:land;padding:.36in .55in .4in}
+.page.land{width:11in;height:8.5in;page:land;padding:.32in .55in .4in}
 *{box-sizing:border-box}
 body{margin:0;font:9.2pt/1.42 Inter,Arial,sans-serif;color:#1b2434;-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .page{width:8.5in;height:11in;padding:.5in .55in .45in;position:relative;page-break-after:always;overflow:hidden;background:#fff}
@@ -101,14 +118,16 @@ h2{font-size:14.5pt;margin:10px 0 3px}
 .chart .n{font-size:7.6pt;color:#5c6675;margin:0 0 2px}
 .les{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:8px}
 .les div{border:1px solid #e2dcd0;border-left:3px solid #C9A961;border-radius:5px;padding:6px 10px;font-size:8.2pt;line-height:1.4}
+.land .les div{font-size:7.7pt;line-height:1.34;padding:5px 9px}.land .lead{margin-bottom:6px;max-width:none}.land .foot{bottom:.26in}.land .cap{margin-top:4px}.land .les{margin-top:6px}
 table{width:100%;border-collapse:collapse;font-size:8.1pt;font-variant-numeric:tabular-nums}
 th{font-size:6.3pt;letter-spacing:.08em;text-transform:uppercase;color:#5c6675;text-align:left;padding:6px 5px;background:#efeadf;font-weight:600;white-space:nowrap}
-td{padding:3.1px 7px;border-bottom:1px solid #e2dcd0;vertical-align:top;white-space:nowrap}
+td{padding:2.1px 7px;border-bottom:1px solid #e2dcd0;vertical-align:top;white-space:nowrap}
 td.a{white-space:nowrap;border-left:3px solid transparent;font-weight:500}
 tr.same td{background:#faf6ec}tr.same td.a{border-left-color:#C9A961}
 tr.us td{background:#0A1F3C;color:#fff;font-weight:600}tr.us a{color:#fff}tr.us small{color:#B4BECD}
 td small{display:inline;font-weight:400;color:#5c6675;font-size:6.6pt;margin-left:7px}
 .r{text-align:right}
+tr.st td{background:#fff;border-bottom:1px solid #e2dcd0;font-weight:500;padding-top:2.1px;padding-bottom:2.1px}tr.st.first td{border-top:1.5px solid #0A1F3C}tr.st td.lab{font:600 6.6pt Inter;letter-spacing:.08em;text-transform:uppercase;color:#5c6675}tr.st:nth-child(even) td{background:#fbf9f5}
 .b{display:inline-block;font:600 5.8pt Inter;letter-spacing:.08em;text-transform:uppercase;border-radius:3px;padding:1.5px 5px;margin-left:6px;vertical-align:1.5px}
 .b.us{background:#C9A961;color:#0A1F3C}.b.pend{background:#f3e7c4;color:#6b5416}
 .cap{font-size:7.3pt;color:#5c6675;margin-top:7px;line-height:1.4}
@@ -153,18 +172,18 @@ page1 = f"""
 page2 = f"""
 <div class="page land">
  <div class="eye" style="color:#8a6d2b">5654 Woodland Sage Drive · November 30, 2026</div>
- <h2 style="margin-top:2px;font-size:18pt">Your competition, this morning</h2>
- <p class="lead">Every Promenade Estates listing, plus the Palmer Ranch homes a buyer at our size and price would also see. Lowest price first. {below} of the {len(others)} are priced below 5654. Tap any address to open the listing.</p>
- <table><thead><tr><th>Address</th><th>Lot</th><th class="r">Built</th><th class="r">Heated sf</th><th class="r">Bd / Ba</th><th>Pool</th><th class="r">List price</th><th class="r">Per sf</th><th class="r">Days</th><th class="r">Orig. list</th></tr></thead>
- <tbody>{"".join(tr(r) for r in rows)}</tbody></table>
- <p class="cap">Gold-edged rows are the other Promenade Estates listings, the truest comparison. Days are Stellar MLS days on market. Lot is the MLS water view or frontage. The live version of this table refreshes every morning at <a href="https://adamsonfl.com/mkt/5654-woodland-sage/#onmarket">adamsonfl.com/mkt/5654-woodland-sage</a>.</p>
+ <h2 style="margin-top:0;font-size:17pt">Your competition, this morning</h2>
+ <p class="lead">Every Promenade Estates listing, plus the Palmer Ranch homes a buyer at our size and price would also see, lowest price first. {below} of the {len(others)} are priced below 5654.</p>
+ <table><thead><tr><th>Address</th><th class="r">Built</th><th class="r">Heated sf</th><th class="r">Bed</th><th class="r">Bath</th><th class="r">Garage</th><th class="r">Pool</th><th class="r">List price</th><th class="r">Per sf</th><th class="r">Days</th><th class="r">Orig. list</th></tr></thead>
+ <tbody>{"".join(tr(r) for r in rows)}{stat_rows()}</tbody></table>
+ <p class="cap">Gold-edged rows are the other Promenade Estates listings, the truest comparison. Summary rows cover all 18 homes; a dash means the MLS reports no figure. Tap an address to open the listing.</p>
  <div class="les">
   <div><b>No contracts yet, at any price.</b> Of the six Promenade two-story homes without a pool, none went under contract in our first 17 days, including 5731, now $34,000 below us.</div>
   <div><b>Either side of our price.</b> For $34,000 less a buyer gets 195 more square feet at 5731; for $11,000 more, 746 more at Soft Skies. Neither has five bedrooms or our lot.</div>
-  <div><b>Our plan, twice.</b> 12760 Lateral Root is the same Hayden plan, three years newer, at $670,000 and unsold after 108 days. The last Hayden to close was 5655, on the Bay St wall, at $515,000 in August.</div>
+  <div><b>Our plan, twice.</b> 12760 Lateral Root is the same Hayden plan, three years newer, at $670,000, unsold after 108 days. The last Hayden to close: 5655, on the Bay St wall, $515,000 in August.</div>
  </div>
- <p class="cap" style="font-size:8.6pt;color:#1b2434;margin-top:7px"><b>What I am watching:</b> a contract or another cut at 5731 just below us, the first two weeks at Soft Skies just above us, and whether traffic picks back up after the holiday week. Let's talk through it this week: <a href="tel:+19417139234">941.713.9234</a> or <a href="mailto:Ryan@Adamson-Group.com">Ryan@Adamson-Group.com</a>.</p>
- <div class="foot"><b>The Adamson Group · Coldwell Banker Realty</b><br>Source: Stellar MLS active and pending listings as of the morning of November 30, 2026. Listings are offered by the brokerages named with each listing and are displayed under the Stellar MLS Internet Data Exchange program. Information is deemed reliable but not guaranteed and may have changed since this update. This is a market update prepared for the owners of 5654 Woodland Sage Drive, not an appraisal. Equal Housing Opportunity.</div>
+ <p class="cap" style="font-size:8.6pt;color:#1b2434;margin-top:7px"><b>What I am watching:</b> a contract or another cut at 5731 just below us, the first two weeks at Soft Skies just above us, and December traffic. Let\'s talk this week: <a href="tel:+19417139234">941.713.9234</a>.</p>
+ <div class="foot"><b>The Adamson Group · Coldwell Banker Realty</b><br>Source: Stellar MLS active and pending listings as of the morning of November 30, 2026. Listings are offered by their respective brokerages and are displayed under the Stellar MLS Internet Data Exchange program. Information is deemed reliable but not guaranteed and may have changed since this update. This is a market update prepared for the owners of 5654 Woodland Sage Drive, not an appraisal. Equal Housing Opportunity.</div>
 </div>"""
 doc = f'<!doctype html><html><head><meta charset="utf-8"><title>5654 Woodland Sage Drive: Market Update, November 30, 2026</title><style>{css}</style></head><body>{page1}{page2}</body></html>'
 pathlib.Path(out).with_suffix(".html").write_text(doc, encoding="utf-8")
