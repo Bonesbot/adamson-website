@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0A1F3C">
+<title>5654 Woodland Sage Drive: Market Update, November 30</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&display=swap">
+<style>
+/* Phone first. One navy hero, then short sand bands. Every number on this page comes
+   from Stellar MLS (closed history as of Nov 9, 2026), InfoSparks, or the live MLS feed. */
+:root{
+  --navy:#0A1F3C; --navy-2:#12305a; --gold:#C9A961; --gold-ink:#8a6d2b;
+  --bg:#F7F4EE; --panel:#FFFFFF; --fg:#1b2434; --muted:#5c6675; --line:#e2dcd0; --soft:#efeadf;
+  --navy-ink:#0A1F3C;
+  --display:"Playfair Display",Georgia,"Times New Roman",serif;
+  --body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0c1627; --panel:#132038; --fg:#eef0f4; --muted:#B4BECD; --line:#273553; --soft:#182a47; --gold-ink:#d9bd79; --navy-ink:#ffffff; color-scheme:dark}}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 var(--body)}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.01em;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.eyebrow{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.band{padding-block:40px}
+.band + .band{border-top:1px solid var(--line)}
+.num{font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}
+
+/* hero: still photo, text pinned to the bottom, fits one phone screen */
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;min-height:78svh;display:flex;align-items:flex-end}
+.hero picture,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,31,60,.08) 0%,rgba(10,31,60,.16) 36%,rgba(10,31,60,.72) 62%,rgba(10,31,60,.95) 100%)}
+.hero .wrap{position:relative;padding-block:96px max(36px,env(safe-area-inset-bottom,0px));width:100%}
+.hero h1{font-size:clamp(2.2rem,8vw,4rem);line-height:1.05;margin-top:8px}
+.hero .sub{font-size:1.05rem;color:#dfe5ee;max-width:36em;margin-top:14px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:20px;font-size:.86rem;color:#B4BECD}
+.hero .meta b{color:#fff;font-weight:600}
+@media (min-width:768px){.hero{min-height:clamp(540px,80vh,820px)}.hero .wrap{padding-block:120px 44px}.band{padding-block:56px}}
+
+/* tiles: 1 column on phones, 2 on tablets, 4 on desktop */
+.tiles{display:grid;grid-template-columns:1fr;gap:12px;margin-top:-22px;position:relative}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px 18px 16px;min-width:0;box-shadow:0 10px 30px rgba(10,31,60,.08)}
+.tile .k{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.tile .v{font-family:var(--display);font-size:1.7rem;line-height:1.1;margin-top:6px;color:var(--fg)}
+.tile .s{font-size:.86rem;color:var(--muted);margin-top:6px}
+.tile.gold .v{color:var(--gold-ink)}
+@media (min-width:560px){.tiles{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:900px){.tiles{grid-template-columns:repeat(4,1fr);margin-top:-34px}.tile .v{font-size:1.9rem}}
+
+/* section heads */
+.head{display:grid;gap:10px;margin-bottom:22px}
+.head h2{font-size:clamp(1.5rem,5vw,2.2rem);line-height:1.15}
+.head p{color:var(--muted);max-width:44em}
+@media (min-width:860px){.head{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px 48px;align-items:end;margin-bottom:28px}}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:1fr;gap:10px}
+.gallery figure{margin:0;border-radius:8px;overflow:hidden;background:var(--soft);aspect-ratio:4/3}
+.gallery img{display:block;width:100%;height:100%;object-fit:cover}
+@media (min-width:600px){.gallery{grid-template-columns:repeat(3,1fr)}}
+.caption{font-size:.84rem;color:var(--muted);margin-top:12px}
+
+/* tables (desktop) */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel);-webkit-overflow-scrolling:touch}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:11px 10px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap;vertical-align:top}
+th{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;background:var(--soft);position:sticky;top:0}
+td.r,th.r{text-align:right}
+tr:last-child td{border-bottom:0}
+td .sub{display:block;font-size:.78rem;color:var(--muted);white-space:normal;font-weight:400}
+td a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+:root[data-theme="dark"] td a{color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) td a{color:#fff}}
+tr.subject td{background:var(--soft);font-weight:600}
+tr.same td{background:rgba(201,169,97,.10)}
+tr.same td:first-child{box-shadow:inset 3px 0 0 var(--gold)}
+.card.same{border-color:var(--gold);box-shadow:inset 3px 0 0 var(--gold)}
+.badge.same{background:var(--gold);color:#0A1F3C}
+.legend{display:inline-block;width:12px;height:12px;border-radius:2px;background:rgba(201,169,97,.35);border-left:3px solid var(--gold);vertical-align:-1px;margin-right:6px}
+.badge{display:inline-block;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:3px;background:var(--navy);color:#fff;vertical-align:middle;margin-left:6px;white-space:nowrap}
+.badge.pend{background:#f3e6c4;color:#6b5420}
+.badge.snap{background:var(--soft);color:var(--muted);border:1px solid var(--line)}
+.badge.sold{background:#e3ecd9;color:#2f5b1f}
+.badge.off{background:var(--soft);color:var(--muted)}
+.pill{display:inline-block;font-size:.76rem;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--fg);background:var(--panel)}
+.pill.bay{border-color:var(--navy);color:var(--navy)}
+:root[data-theme="dark"] .pill.bay{border-color:#fff;color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pill.bay{border-color:#fff;color:#fff}}
+
+/* cards (phones): the same rows, stacked */
+.cards{display:grid;gap:10px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 14px 12px}
+.card.subject{background:var(--soft);border-color:var(--gold)}
+.card .top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.card .addr{font-weight:600;line-height:1.3}
+.card .addr a{color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+:root[data-theme="dark"] .card .addr a{color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .card .addr a{color:#fff}}
+.card .where{font-size:.8rem;color:var(--muted);margin-top:2px}
+.card .price{font-family:var(--display);font-size:1.25rem;white-space:nowrap;text-align:right}
+.card .price small{display:block;font-family:var(--body);font-size:.78rem;color:var(--muted);font-weight:400}
+.card .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px 6px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.card .facts div{min-width:0}
+.card .facts .k{display:block;font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.card .facts b{display:block;font-weight:600;font-size:.92rem;margin-top:2px;white-space:nowrap}
+.card .note{font-size:.82rem;color:var(--muted);margin-top:10px}
+.card .office{font-size:.72rem;color:var(--muted);margin-top:8px}
+.tablewrap.full{display:none}
+.tablewrap.compact{display:block}
+.tablewrap.compact table{font-size:.84rem}
+.tablewrap.compact th,.tablewrap.compact td{padding:9px 7px}
+.tablewrap.compact td:first-child{white-space:normal;min-width:120px;line-height:1.25}
+.tablewrap.compact td .sub{font-size:.7rem}
+.tablewrap.compact .badge{margin-left:0;margin-top:3px;display:inline-block}
+.expand{display:inline-block;margin-top:10px;font-size:.84rem;font-weight:600;color:var(--navy);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:9px 14px;cursor:pointer;font-family:inherit}
+:root[data-theme="dark"] .expand{color:#fff}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .expand{color:#fff}}
+.tablewrap.fs{position:fixed;inset:0;z-index:20;display:block;border:0;border-radius:0;overflow:auto;padding-top:48px;background:var(--panel)}
+.tablewrap.fs .fsbar{position:fixed;top:0;left:0;right:0;height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;background:var(--navy);color:#fff;font-size:.86rem;z-index:1}
+.tablewrap.fs .fsbar button{font:inherit;font-weight:600;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.5);border-radius:6px;padding:6px 12px}
+.tablewrap .fsbar{display:none}
+.tablewrap.fs .fsbar{display:flex}
+.tablewrap.fs table{min-width:900px}
+body.locked{overflow:hidden}
+@media (min-width:760px){.tablewrap.full{display:block}.tablewrap.compact,.expand{display:none}}
+@media (max-width:759px) and (orientation:landscape){.tablewrap.full{display:block}.tablewrap.compact,.expand{display:none}}
+.watch{display:grid;gap:10px;align-content:start}
+.watch .w{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:14px 16px}
+.watch .w b{display:block;color:var(--gold);font-family:var(--display);font-weight:600;font-size:1.05rem}
+.watch .w span{display:block;color:#dfe5ee;font-size:.92rem;margin-top:4px}
+
+/* stat strip under the live table */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-width:0}
+.stat .k{font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.stat .v{font-family:var(--display);font-size:1.3rem;margin-top:4px}
+.stat .s{font-size:.78rem;color:var(--muted);margin-top:2px}
+@media (min-width:760px){.stats{grid-template-columns:repeat(4,1fr)}}
+
+/* paths */
+.paths{display:grid;grid-template-columns:1fr;gap:12px}
+.path{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px 18px;min-width:0;display:flex;flex-direction:column;gap:8px}
+.path h3{font-size:1.2rem}
+.path .when{font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-ink)}
+.path p{color:var(--muted);font-size:.95rem}
+.path ul{margin:4px 0 0;padding-left:18px;font-size:.92rem;color:var(--fg)}
+.path li{margin:4px 0}
+@media (min-width:860px){.paths{grid-template-columns:repeat(3,1fr);gap:16px}}
+
+/* ask */
+.ask{background:var(--navy);color:#fff}
+.ask .wrap{display:grid;grid-template-columns:1fr;gap:28px}
+.ask h2{font-size:clamp(1.5rem,5vw,2.2rem);color:#fff;line-height:1.15}
+.ask p{color:#dfe5ee;margin-top:12px}
+.person{display:flex;gap:14px;align-items:center;margin-top:22px}
+.person .ring{width:48px;height:48px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-family:var(--display);color:var(--gold);font-size:1.1rem;flex:none}
+.person b{display:block;color:#fff}
+.person span{font-size:.9rem;color:#B4BECD}
+.person a{color:#fff;text-decoration:none}
+.form{background:#fff;color:#1b2434;border-radius:8px;padding:20px}
+.form label{display:block;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;color:#5c6675;margin:12px 0 4px}
+.form label:first-of-type{margin-top:0}
+.form input,.form textarea{width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid #d6d0c4;border-radius:6px;background:#fff;color:#1b2434}
+.form input:focus,.form textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.form .hint{font-size:.8rem;color:#5c6675;margin-top:4px}
+.form button{margin-top:16px;width:100%;font:inherit;font-weight:600;padding:14px 16px;border:0;border-radius:6px;background:var(--navy);color:#fff;cursor:pointer}
+.form .ok{display:none;padding:14px;border-radius:6px;background:#f1ecdf;color:#1b2434;margin-top:12px}
+.form .ok.show{display:block}
+.form .err{color:#9b2c2c;font-size:.88rem;margin-top:8px}
+.quiet{font-size:.8rem;color:#5c6675;margin-top:10px}
+@media (min-width:860px){.ask .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}}
+
+/* sticky call bar on phones */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:5;display:flex;gap:8px;padding:10px max(12px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));background:rgba(247,244,238,.94);backdrop-filter:saturate(1.4) blur(8px);border-top:1px solid var(--line)}
+.callbar a{flex:1;text-align:center;font-weight:600;padding:12px;border-radius:6px;text-decoration:none;font-size:.95rem}
+.callbar .call{background:var(--navy);color:#fff}
+.callbar .text{background:var(--panel);color:var(--navy);border:1px solid var(--line)}
+body{padding-bottom:72px}
+@media (min-width:760px){.callbar{display:none}body{padding-bottom:0}}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .callbar{background:rgba(12,22,39,.92)}:root:not([data-theme="light"]) .callbar .text{color:#fff}}
+
+footer{padding-block:28px 40px;font-size:.78rem;color:var(--muted)}
+footer .logos{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;margin-bottom:12px;font-family:var(--display);color:var(--fg);font-size:.95rem}
+footer p{max-width:72em;margin-top:8px}
+
+/* this page: hero is the street photo (house on the right on desktop, portrait crop on phones) */
+.hero img{object-position:78% 40%}
+@media (max-width:767px){.hero img{object-position:50% 20%}}
+/* charts: a desktop and a phone drawing of each, so labels stay legible */
+.chart{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 14px 10px}
+.chart svg{display:block}
+.chart svg text{font-family:var(--body)}
+.chart svg.m{display:none}
+@media (max-width:599px){.chart svg.d{display:none}.chart svg.m{display:block}.chart{padding:12px 8px 6px}}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.84rem;color:var(--muted);margin:2px 0 10px}
+.key i{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin-right:6px}
+.key .nopool{border:2px solid var(--navy-ink);background:var(--panel)}
+.key .pool{background:var(--gold)}
+.key .subj{width:14px;border-radius:2px;background:var(--gold);opacity:.35}
+.lesson{display:grid;gap:10px;margin-top:16px}
+.lesson div{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:6px;padding:12px 14px;font-size:.95rem}
+.lesson b{font-family:var(--display);font-weight:600}
+@media (min-width:860px){.lesson{grid-template-columns:repeat(3,1fr)}}
+.gallery.two{grid-template-columns:1fr}
+.gallery picture{display:block;width:100%;height:100%}
+@media (min-width:600px){.gallery.two{grid-template-columns:repeat(2,1fr)}}
+.badge.fail{background:#f6e0da;color:#8a2f1d}
+:root{--fail:#b4492f}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--fail:#e8907a}:root:not([data-theme="light"]) .badge.fail{background:#4a2a24;color:#f3c2b5}}
+.key .ksold{background:var(--navy-ink)}
+.key .kfail{width:auto;height:auto;border-radius:0;color:var(--fail);font-style:normal;font-weight:700;margin-right:5px}
+.key .kact{border:2px solid var(--muted);background:var(--panel)}
+.key .ksubj{width:18px;height:0;border-radius:0;border-top:3px dashed var(--gold);vertical-align:3px}
+.pill.bayst,.pill.ours{white-space:nowrap}
+.pill.bayst{border-color:var(--fail);color:var(--fail);font-weight:600}
+.pill.ours{border-color:var(--gold);color:var(--gold-ink);font-weight:600}
+b.bayst{color:var(--fail);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.chip{font:inherit;font-size:.86rem;padding:7px 13px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--fg);cursor:pointer}
+.chip span{opacity:.7}
+.chip.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chip.on{background:var(--gold);color:#0A1F3C;border-color:var(--gold)}}
+.chart.pp{position:relative}
+#ppChart text{font-family:var(--body)}
+#ppChart .ln{cursor:pointer;outline:none}
+#ppChart .addr{opacity:.55;pointer-events:none}
+#ppChart.picking .ln:not(.on){opacity:.2}
+#ppChart.picking .rl{opacity:.15}
+#ppChart .ln.on .vis{stroke-width:3.4}
+#ppChart .ln.on .addr{opacity:1;font-weight:600}
+#ppChart .ln:focus-visible .vis{stroke-width:3.6}
+.pop{position:absolute;z-index:3;width:min(330px,calc(100% - 16px));background:var(--panel);border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 32px rgba(10,31,60,.18);padding:14px 14px 12px;font-size:.88rem}
+.pop .px{position:absolute;top:4px;right:6px;border:0;background:none;font-size:1.4rem;line-height:1;color:var(--muted);cursor:pointer;padding:4px 6px}
+.pop .pt{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-right:22px}
+.pop .pt b{font-family:var(--display);font-size:1.05rem}
+.pop .pt .badge{margin-left:0}
+.pop .pw{color:var(--muted);font-size:.8rem;margin-top:2px}
+.pop .pf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.pop .pf span{display:block;font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.pop .pf b{font-weight:600}
+.pop .pf b span{display:inline;font-size:inherit;letter-spacing:0;text-transform:none;color:inherit}
+.pop .pf b span.bayst{color:var(--fail)}
+.pop p{margin-top:10px;color:var(--muted);font-size:.84rem}
+.pop a{display:inline-block;margin-top:8px;font-weight:600;color:var(--navy);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .pop a{color:#fff}:root:not([data-theme="light"]) .pop{box-shadow:0 12px 32px rgba(0,0,0,.45)}}
+@media (max-width:599px){.pop{position:relative;width:auto;margin-top:10px;box-shadow:none}}
+.pop .mls{display:block;margin-top:8px;font-size:.74rem;color:var(--muted)}
+</style>
+<style>
+.hero{min-height:56svh}
+@media (min-width:768px){.hero{min-height:clamp(400px,56vh,560px)}}
+.chg{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.chg li{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:grid;gap:4px}
+.chg b{font-weight:600}
+.chg .d{font-size:.9rem;color:var(--muted)}
+.tag{display:inline-block;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;border-radius:4px;padding:2px 7px;margin-right:8px;vertical-align:2px;background:var(--soft);color:var(--fg)}
+.tag.new{background:var(--navy);color:#fff}.tag.cut{background:var(--gold);color:#0A1F3C}
+h3.grp{font-size:1.1rem;margin:26px 0 10px}
+h3.grp:first-of-type{margin-top:0}
+table.pos{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;font-size:.92rem}
+table.pos th,table.pos td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.pos th{font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+table.pos .r{text-align:right;white-space:nowrap}
+table.pos tr:last-child td{border-bottom:0}
+table.pos tr.us td{background:var(--soft);font-weight:600}
+table.pos small{display:block;color:var(--muted);font-weight:400;font-size:.8rem}
+.posw{overflow-x:auto}
+.btn{display:inline-block;margin-top:18px;background:var(--gold);color:#0A1F3C;font-weight:600;text-decoration:none;padding:12px 18px;border-radius:6px}
+@media (max-width:599px){table.pos .hid{display:none}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <picture aria-hidden="true">
+    <source media="(max-width: 767px)" type="image/webp" srcset="../hero-mobile.webp">
+    <source media="(max-width: 767px)" srcset="../hero-mobile.jpg">
+    <source type="image/webp" srcset="../hero-desktop.webp">
+    <img src="../hero-desktop.jpg" alt="" fetchpriority="high">
+  </picture>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="eyebrow">Market update · November 30, 2026</p>
+    <h1>5654 Woodland Sage Drive</h1>
+    <p class="sub">Seventeen days on the market. What has changed around us since we listed on November 13, where that leaves our price, and who has been looking.</p>
+    <div class="meta">
+      <span>Prepared for the owners of 5654 Woodland Sage</span>
+      <span><b>Ryan Adamson</b>, Coldwell Banker Realty</span>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="tiles">
+    <div class="tile">
+      <div class="k">Our list price</div>
+      <div class="v num">$649,000</div>
+      <div class="s">Unchanged since we listed. $247 per sq ft on 2,631 sq ft.</div>
+    </div>
+    <div class="tile">
+      <div class="k">Days on market</div>
+      <div class="v num">17</div>
+      <div class="s">Listed November 13. The six Promenade two-story listings run 5 to 145 days.</div>
+    </div>
+    <div class="tile gold">
+      <div class="k">Promenade since Nov 13</div>
+      <div class="v num">0 contracts</div>
+      <div class="s">None of the homes competing with 5654 went under contract. Three cut their price and one new one arrived.</div>
+    </div>
+    <div class="tile">
+      <div class="k">Property page visitors</div>
+      <div class="v num">441</div>
+      <div class="s">People who opened 5654's own page on AdamsonFL.com, November 13 to 29.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="changes">
+  <div class="wrap">
+    <div class="head">
+      <h2>What changed since November 13</h2>
+      <p>Every price change, new listing, contract and closing among the homes a buyer would weigh against 5654. Promenade Estates first, then the wider Palmer Ranch set.</p>
+    </div>
+    <h3 class="grp">Promenade Estates</h3>
+    <ul class="chg">
+      <li><div><span class="tag new">New</span><b>5685 Soft Skies Dr at $660,000</b></div><div class="d">Active November 25. 3,377 sq ft, 4 bedrooms, built 2023, lake view: $195 per sq ft. It is the same plan as 5715 Woodland Sage, which sold for $623,638 in August after first asking $795,000.</div></li>
+      <li><div><span class="tag cut">Price cut</span><b>5731 Woodland Sage Dr, $635,000 to $615,000</b></div><div class="d">November 13, the day we listed. 2,826 sq ft, 4 bedrooms, built 2022, on the cul-de-sac with a pond view: $218 per sq ft. 38 days on the market.</div></li>
+      <li><div><span class="tag cut">Price cut</span><b>12704 Lateral Root Dr, now $545,000</b></div><div class="d">November 22; first asked $560,000. A smaller home (2,045 sq ft, 4 bedrooms), 54 days on the market.</div></li>
+      <li><div><span class="tag cut">Price cut</span><b>5740 Woodland Sage Dr, now $515,000</b></div><div class="d">November 20; first asked $549,000. A smaller home (2,045 sq ft, 3 bedrooms), 74 days on the market.</div></li>
+      <li><div><span class="tag">Pending</span><b>5542 Native Henna Ct, asking $978,000</b></div><div class="d">Under contract November 22 after 142 days. A three-car pool home on the M/I side of the community, so a different buyer from ours, and the only new contract in Promenade since we listed.</div></li>
+      <li><div><span class="tag">No change</span><b>No Promenade closings</b></div><div class="d">The last sale is still 5748 Woodland Sage, the lakefront two-story, at $613,000 on October 10.</div></li>
+    </ul>
+    <h3 class="grp">Palmer Ranch, similar size and price</h3>
+    <ul class="chg">
+      <li><div><span class="tag">Sold</span><b>5924 Mariposa Ln, Isles of Sarasota, $770,000</b></div><div class="d">Closed November 24, 24 days on the market, 97% of its $795,000 asking price. 2,521 sq ft, 4 bedrooms, with a pool.</div></li>
+      <li><div><span class="tag cut">Price cut</span><b>4510 Murcia Blvd #16, Prestancia, now $575,000</b></div><div class="d">November 17; first asked $700,000 and has been listed 304 days. 2,816 sq ft, 5 bedrooms, built 2005.</div></li>
+      <li><div><span class="tag">No change</span><b>No new contracts in this set</b></div><div class="d">Of the Palmer Ranch homes with 4 or more bedrooms, 2,200 to 3,100 sq ft, $450,000 to $800,000, seven are active (ours included) and one is pending, and that contract predates our listing.</div></li>
+    </ul>
+    <p class="caption">Source: Stellar MLS, as of the morning of November 30, 2026. Days on market are Stellar's count for the current listing.</p>
+  </div>
+</section>
+
+<section class="band" id="position">
+  <div class="wrap">
+    <div class="head">
+      <h2>Where that leaves $649,000</h2>
+      <p>The six Promenade two-story homes without a pool that are for sale this morning, lowest price first. 5654 is the second-lowest price and the newest listing but one.</p>
+    </div>
+    <div class="posw">
+    <table class="pos num">
+      <thead><tr><th>Address</th><th class="r">List price</th><th class="r">Per sq ft</th><th class="r hid">Sq ft</th><th class="r hid">Bed</th><th class="r">Days</th></tr></thead>
+      <tbody>
+        <tr><td>5731 Woodland Sage<small>Cut $20,000 on Nov 13</small></td><td class="r">$615,000</td><td class="r">$218</td><td class="r hid">2,826</td><td class="r hid">4</td><td class="r">38</td></tr>
+        <tr class="us"><td>5654 Woodland Sage<small>Your home</small></td><td class="r">$649,000</td><td class="r">$247</td><td class="r hid">2,631</td><td class="r hid">5</td><td class="r">17</td></tr>
+        <tr><td>5685 Soft Skies<small>New Nov 25</small></td><td class="r">$660,000</td><td class="r">$195</td><td class="r hid">3,377</td><td class="r hid">4</td><td class="r">5</td></tr>
+        <tr><td>12760 Lateral Root<small>Same plan as 5654, built 2023; first asked $785,000</small></td><td class="r">$670,000</td><td class="r">$255</td><td class="r hid">2,631</td><td class="r hid">5</td><td class="r">108</td></tr>
+        <tr><td>12664 Night View<small>First asked $795,000</small></td><td class="r">$749,000</td><td class="r">$206</td><td class="r hid">3,633</td><td class="r hid">5</td><td class="r">145</td></tr>
+        <tr><td>5728 Woodland Sage<small>First asked $779,000</small></td><td class="r">$764,900</td><td class="r">$211</td><td class="r hid">3,633</td><td class="r hid">5</td><td class="r">51</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="lesson">
+      <div><b>No contracts yet, at any price.</b> In our first 17 days, none of these six went under contract, including 5731, which is now $34,000 below us.</div>
+      <div><b>The neighbors on either side of our price.</b> For $34,000 less a buyer gets 195 more square feet at 5731; for $11,000 more, 746 more square feet at Soft Skies. Neither has five bedrooms or our lot.</div>
+      <div><b>Our plan, twice.</b> 12760 Lateral Root is the same Hayden plan, three years newer, at $670,000 and unsold after 108 days. The last Hayden to close was 5655, across the cul-de-sac on the Bay St wall, at $515,000 in August.</div>
+    </div>
+    <a class="btn" href="../#onmarket">See today's full competition table</a>
+    <p class="caption">That page refreshes from the MLS every morning and adds the wider Palmer Ranch set.</p>
+  </div>
+</section>
+
+<section class="band" id="interest">
+  <div class="wrap">
+    <div class="head">
+      <h2>Who has been looking</h2>
+      <p>Visitors to 5654's own property page on AdamsonFL.com since we went live. This counts people, not clicks, and leaves out search-engine robots and my own visits.</p>
+    </div>
+    <div class="stats" style="margin:0 0 14px">
+      <div class="stat"><div class="k">Visitors</div><div class="v num">441</div><div class="s">405 arrived from Facebook or Instagram</div></div>
+      <div class="stat"><div class="k">Stayed 30 seconds or more</div><div class="v num">247</div><div class="s">172 stayed over a minute</div></div>
+      <div class="stat"><div class="k">From Florida</div><div class="v num">327</div><div class="s">About 260 from Sarasota, Venice, Bradenton and nearby; Ohio next with 41</div></div>
+      <div class="stat"><div class="k">Reached out from the page</div><div class="v num">1</div><div class="s">One tap to call. No inquiry forms yet.</div></div>
+    </div>
+    <div class="chart">
+      <div class="key"><span>Visitors per day, November 13 to 29</span></div>
+      <svg viewBox="0 0 720 250" role="img" aria-label="Visitors to the 5654 Woodland Sage property page by day, November 13 to 29, 2026. Peak of 113 on November 19; one or two a day since November 26." style="width:100%;height:auto"><line x1="40" x2="712" y1="214.0" y2="214.0" stroke="var(--line)"/><text x="34" y="217.8" text-anchor="end" font-size="11" fill="var(--muted)">0</text><line x1="40" x2="712" y1="148.7" y2="148.7" stroke="var(--line)"/><text x="34" y="152.5" text-anchor="end" font-size="11" fill="var(--muted)">40</text><line x1="40" x2="712" y1="83.3" y2="83.3" stroke="var(--line)"/><text x="34" y="87.1" text-anchor="end" font-size="11" fill="var(--muted)">80</text><line x1="40" x2="712" y1="18.0" y2="18.0" stroke="var(--line)"/><text x="34" y="21.8" text-anchor="end" font-size="11" fill="var(--muted)">120</text><rect x="46.3" y="176.4" width="26.9" height="37.6" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 13: 23 visitors</title></rect><text x="59.8" y="171.4" text-anchor="middle" font-size="11" font-weight="600" fill="var(--fg)">23</text><text x="59.8" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">13</text><rect x="85.9" y="186.2" width="26.9" height="27.8" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 14: 17 visitors</title></rect><text x="99.3" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">14</text><rect x="125.4" y="209.1" width="26.9" height="4.9" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 15: 3 visitors</title></rect><text x="138.8" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">15</text><rect x="164.9" y="202.6" width="26.9" height="11.4" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 16: 7 visitors</title></rect><text x="178.4" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">16</text><rect x="204.4" y="71.9" width="26.9" height="142.1" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 17: 87 visitors</title></rect><text x="217.9" y="66.9" text-anchor="middle" font-size="11" font-weight="600" fill="var(--fg)">87</text><text x="217.9" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">17</text><rect x="244.0" y="119.3" width="26.9" height="94.7" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 18: 58 visitors</title></rect><text x="257.4" y="114.3" text-anchor="middle" font-size="11" font-weight="600" fill="var(--fg)">58</text><text x="257.4" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">18</text><rect x="283.5" y="29.4" width="26.9" height="184.6" rx="2" fill="var(--gold)" opacity="1"><title>Nov 19: 113 visitors</title></rect><text x="296.9" y="24.4" text-anchor="middle" font-size="11" font-weight="600" fill="var(--fg)">113</text><text x="296.9" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">19</text><rect x="323.0" y="117.6" width="26.9" height="96.4" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 20: 59 visitors</title></rect><text x="336.5" y="112.6" text-anchor="middle" font-size="11" font-weight="600" fill="var(--fg)">59</text><text x="336.5" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">20</text><rect x="362.6" y="125.8" width="26.9" height="88.2" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 21: 54 visitors</title></rect><text x="376.0" y="120.8" text-anchor="middle" font-size="11" font-weight="600" fill="var(--fg)">54</text><text x="376.0" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">21</text><rect x="402.1" y="186.2" width="26.9" height="27.8" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 22: 17 visitors</title></rect><text x="415.5" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">22</text><rect x="441.6" y="197.7" width="26.9" height="16.3" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 23: 10 visitors</title></rect><text x="455.1" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">23</text><rect x="481.1" y="205.8" width="26.9" height="8.2" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 24: 5 visitors</title></rect><text x="494.6" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">24</text><text x="534.1" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">25</text><rect x="560.2" y="210.7" width="26.9" height="3.3" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 26: 2 visitors</title></rect><text x="573.6" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">26</text><rect x="599.7" y="210.7" width="26.9" height="3.3" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 27: 2 visitors</title></rect><text x="613.2" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">27</text><rect x="639.3" y="212.4" width="26.9" height="1.6" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 28: 1 visitors</title></rect><text x="652.7" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">28</text><rect x="678.8" y="212.4" width="26.9" height="1.6" rx="2" fill="var(--navy-ink)" opacity="0.82"><title>Nov 29: 1 visitors</title></rect><text x="692.2" y="230" text-anchor="middle" font-size="10.5" fill="var(--muted)">29</text><text x="40" y="246" font-size="11" fill="var(--muted)">November</text></svg>
+    </div>
+    <div class="lesson">
+      <div><b>The social push worked.</b> Nine in ten visitors came from Facebook and Instagram, almost all on a phone, and 371 of the 441 came in the five days from November 17 to 21.</div>
+      <div><b>They looked properly.</b> More than half stayed at least 30 seconds and 13 came back on a second day.</div>
+      <div><b>It has gone quiet since.</b> Traffic fell to one or two visitors a day over Thanksgiving week. Looking has not yet turned into an inquiry from this page.</div>
+    </div>
+    <p class="caption">Source: first-party page analytics for adamsonfl.com/listings/5654-woodland-sage-dr, November 13 to 29, 2026. Views on Zillow, Realtor.com and the MLS itself are counted separately and are not in these figures.</p>
+  </div>
+</section>
+
+<!-- SHOWINGS: add a band here once Ryan supplies the ShowingTime count and feedback. Nothing is shown to the owners until then. -->
+
+<section class="band ask" id="ask">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Next</p>
+      <h2>Let's talk through it this week.</h2>
+      <p>The competition page keeps updating every morning between these notes. If one of the Promenade listings cuts again or goes under contract, you will hear from me that day.</p>
+      <div class="person"><div class="ring">R</div><div><b>Ryan Adamson, PA</b><span>Coldwell Banker Realty · <a href="tel:+19417139234">941.713.9234</a> · <a href="mailto:Ryan@Adamson-Group.com">Ryan@Adamson-Group.com</a></span></div></div>
+    </div>
+    <div class="watch">
+      <div class="w"><b>5731 Woodland Sage</b><span>The listing just below us. A contract there tells us where the buyer is; another cut widens the gap.</span></div>
+      <div class="w"><b>5685 Soft Skies</b><span>The new listing just above us. Its first two weeks show whether $660,000 draws showings for a bigger home.</span></div>
+      <div class="w"><b>December traffic</b><span>Whether page visits and showings pick back up once the holiday week is behind us.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logos"><span>The Adamson Group</span><span>·</span><span>Coldwell Banker Realty</span></div>
+    <p>Sources: Stellar MLS active, pending and closed listings as of November 30, 2026; page analytics for adamsonfl.com. Listings are offered by their respective brokerages and are displayed under the Stellar MLS Internet Data Exchange program. Information is deemed reliable but not guaranteed and may have changed since this update.</p>
+    <p>This is a market update prepared for the owners of 5654 Woodland Sage Drive, not an appraisal. Coldwell Banker Realty. Equal Housing Opportunity.</p>
+  </div>
+</footer>
+
+<div class="callbar" aria-label="Contact Ryan">
+  <a class="call" href="tel:+19417139234">Call Ryan</a>
+  <a class="text" href="sms:+19417139234">Text</a>
+</div>
+</body>
+</html>

@@ -274,7 +274,7 @@ b.bayst{color:var(--fail);font-weight:600}
     <div class="meta">
       <span>Prepared for the owners of 5654 Woodland Sage</span>
       <span><b>Ryan Adamson</b>, Coldwell Banker Realty</span>
-      <span id="heroDate">November 11, 2026</span>
+      <span id="heroDate">November 30, 2026</span>
     </div>
   </div>
 </section>
@@ -328,17 +328,17 @@ b.bayst{color:var(--fail);font-weight:600}
     <p class="caption">Lines run from each listing's first asking price to its sale price, or to its last asking price if it expired, was canceled or is still listed; price cuts in between are not drawn. Dotted links join a home's relistings. Tap a line, or tab to it, for the details.</p>
     <div class="lesson">
       <div><b>The ceiling.</b> No Promenade DR Horton two-story without a pool has sold for more than $623,638 in the last year. At $649,000, 5654 asks $25,362 more than that.</div>
-      <div><b>Above our price.</b> Seven listings have asked $649K or more. None sold: four expired or were canceled, and three are still on the market after 32 to 126 days.</div>
+      <div><b>Above our price.</b> Eight listings have asked $649K or more. None sold: four expired or were canceled, and four are still on the market, three of them after 51 to 145 days and one new on Nov 25.</div>
       <div><b>The lot is the difference.</b> 5655, the same Hayden plan across the cul-de-sac, backs to the Bay St wall and sold for $515,000 after 158 days. 5654 sits on the north side: a 60-foot driveway, a 140-foot-deep lot and a peekaboo lake view, with no Bay St behind it. The one lakefront two-story, 5748, sold for $613,000.</div>
     </div>
-    <p class="caption">Lot locations: Backs to Bay St comes from DR Horton's 2020 site plan (5655 is Lot 155, on the Bay St wall); the others are as each listing reports them in the MLS. Builder check: DR Horton's 2020 site plan for Promenade covers 255 of the community's 352 homesites, in its Express and Premium series, and shows 5654's lot, #152, as a Hayden; the courts it leaves out, Northern Juniper and Native Henna, hold M/I's three-car homes. Source: Stellar MLS closed, expired, canceled and active listings for Promenade Estates, November 12, 2025 to November 11, 2026.</p>
+    <p class="caption">Lot locations: Backs to Bay St comes from DR Horton's 2020 site plan (5655 is Lot 155, on the Bay St wall); the others are as each listing reports them in the MLS. Builder check: DR Horton's 2020 site plan for Promenade covers 255 of the community's 352 homesites, in its Express and Premium series, and shows 5654's lot, #152, as a Hayden; the courts it leaves out, Northern Juniper and Native Henna, hold M/I's three-car homes. Source: Stellar MLS closed, expired, canceled and active listings for Promenade Estates, December 1, 2025 to November 30, 2026.</p>
   </div>
 </section>
 <script>
 (function(){
   // Promenade Estates, DR Horton (2-car garage), 4+ bedrooms, no private pool, listed or closed in the last 365 days.
-  // One row per MLS listing; relists are separate rows. Stellar MLS via Supabase, as of Nov 11, 2026.
-  var TODAY = '2026-11-11', OUR = 649000, OUR_SF = 2631;
+  // One row per MLS listing; relists are separate rows. Stellar MLS via Supabase, as of Nov 30, 2026.
+  var TODAY = '2026-11-30', OUR = 649000, OUR_SF = 2631;
   var L = [
     {id:'A4668681',a:'5655 Woodland Sage',st:'Canceled',f:599900,p:599900,s:'2025-12-01',e:'2026-04-30',dom:111,cdom:111,sf:2631,bd:5,ba:'3',yb:2020,lot:'Backs to Bay St',bay:1,n:'Same Hayden plan as 5654. Canceled after 111 days, then relisted lower.'},
     {id:'A4683005',a:'5715 Woodland Sage',st:'Canceled',f:795000,p:775000,s:'2026-02-22',e:'2026-04-10',dom:44,cdom:44,sf:3377,bd:4,ba:'3',yb:2022,lot:'Water view',n:'First of three listings.'},
@@ -348,10 +348,11 @@ b.bayst{color:var(--fail);font-weight:600}
     {id:'TB8509031',a:'5655 Woodland Sage',st:'Sold',f:569000,p:515000,s:'2026-05-15',e:'2026-08-17',dom:47,cdom:158,sf:2631,bd:5,ba:'3',yb:2020,lot:'Backs to Bay St',bay:1,fin:'Conventional',n:'Same Hayden plan as 5654, across the cul-de-sac. Sold 14% below its first $599,900 ask.'},
     {id:'C7528581',a:'5715 Woodland Sage',st:'Sold',f:675000,p:623638,s:'2026-07-21',e:'2026-08-28',dom:25,cdom:153,sf:3377,bd:4,ba:'3',yb:2022,lot:'Water view',fin:'Cash',n:'Third listing. Sold 22% below the $795,000 it first asked in February.'},
     {id:'A4702609',a:'5748 Woodland Sage',st:'Sold',f:629000,p:613000,s:'2026-08-10',e:'2026-10-10',dom:46,cdom:46,sf:2970,bd:5,ba:'3',yb:2022,lot:'Lakefront',fin:'Conventional',n:'Priced near the market from day one; sold at 97% of its first ask.'},
-    {id:'O6417741',a:'12664 Night View',st:'Active',f:795000,p:749000,s:'2026-06-18',e:TODAY,dom:126,cdom:126,sf:3633,bd:5,ba:'3.5',yb:2020,lot:'Lake view, oversized lot',n:'Cut from $795,000; latest cut Nov 10.'},
-    {id:'A4701716',a:'12760 Lateral Root',st:'Active',f:785000,p:670000,s:'2026-07-30',e:TODAY,dom:103,cdom:103,sf:2631,bd:5,ba:'3',yb:2023,lot:'Interior',n:'Same Hayden plan as 5654, built 2023. Cut from $785,000.'},
-    {id:'A4708580',a:'5728 Woodland Sage',st:'Active',f:779000,p:764900,s:'2026-10-03',e:TODAY,dom:32,cdom:32,sf:3633,bd:5,ba:'3.5',yb:2023,lot:'Lake view',n:'Cut from $779,000 on Nov 10.'},
-    {id:'N6146289',a:'5731 Woodland Sage',st:'Active',f:635000,p:635000,s:'2026-10-22',e:TODAY,dom:19,cdom:19,sf:2826,bd:4,ba:'3',yb:2022,lot:'Cul-de-sac, pond view',n:'On the market since Oct 22, no cuts.'}
+    {id:'O6417741',a:'12664 Night View',st:'Active',f:795000,p:749000,s:'2026-06-18',e:TODAY,dom:145,cdom:145,sf:3633,bd:5,ba:'3.5',yb:2020,lot:'Lake view, oversized lot',n:'Cut from $795,000; latest cut Nov 10.'},
+    {id:'A4701716',a:'12760 Lateral Root',st:'Active',f:785000,p:670000,s:'2026-07-30',e:TODAY,dom:108,cdom:108,sf:2631,bd:5,ba:'3',yb:2023,lot:'Interior',n:'Same Hayden plan as 5654, built 2023. Cut from $785,000.'},
+    {id:'A4708580',a:'5728 Woodland Sage',st:'Active',f:779000,p:764900,s:'2026-10-03',e:TODAY,dom:51,cdom:51,sf:3633,bd:5,ba:'3.5',yb:2023,lot:'Lake view',n:'Cut from $779,000 on Nov 10.'},
+    {id:'N6146289',a:'5731 Woodland Sage',st:'Active',f:635000,p:615000,s:'2026-10-22',e:TODAY,dom:38,cdom:38,sf:2826,bd:4,ba:'3',yb:2022,lot:'Cul-de-sac, pond view',n:'Cut from $635,000 to $615,000 on Nov 13.'},
+    {id:'A4710936',a:'5685 Soft Skies',st:'Active',f:660000,p:660000,s:'2026-11-25',e:TODAY,dom:5,cdom:5,sf:3377,bd:4,ba:'3',yb:2023,lot:'Lake view',n:'New on Nov 25. Same 3,377 sf plan as 5715 Woodland Sage, which sold for $623,638 in August.'}
   ];
   var IDX = 'https://adamsonfl.com/idx/details/listing/d003/';
   var NS = 'http://www.w3.org/2000/svg';
@@ -593,7 +594,7 @@ b.bayst{color:var(--fail);font-weight:600}
 <footer>
   <div class="wrap">
     <div class="logos"><span>The Adamson Group</span><span>·</span><span>Coldwell Banker Realty</span></div>
-    <p>Sources: Stellar MLS active and pending listings, refreshed each morning (date shown under the competition table); Promenade Estates closed, expired, canceled and active listings from Stellar MLS as of November 11, 2026; Palmer Ranch (34238) single-family statistics from Stellar MLS InfoSparks, rolling 12 months through October 2026. Figures are reported as published and not re-derived.</p>
+    <p>Sources: Stellar MLS active and pending listings, refreshed each morning (date shown under the competition table); Promenade Estates closed, expired, canceled and active listings from Stellar MLS as of November 30, 2026; Palmer Ranch (34238) single-family statistics from Stellar MLS InfoSparks, rolling 12 months through October 2026. Figures are reported as published and not re-derived.</p>
     <p>Listings in the competition table are offered by the brokerages named with each listing and are displayed under the Stellar MLS Internet Data Exchange program. Information is deemed reliable but not guaranteed and may have changed since the last update.</p>
     <p>This is a market overview prepared for the owners of 5654 Woodland Sage Drive, not an appraisal. Values are estimates for discussion; an opinion of value for lending or legal purposes requires a licensed appraiser. Coldwell Banker Realty. Equal Housing Opportunity.</p>
   </div>
