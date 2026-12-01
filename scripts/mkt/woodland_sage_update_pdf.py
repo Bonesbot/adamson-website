@@ -176,10 +176,10 @@ page1 = f"""
  </div></div>
  <h2>Who has been looking</h2>
  <div class="charts">
-  <div class="chart"><div class="k">Listing views per day, all sites · 1,525 total</div><p class="n">Peaked at 267 on our second day; about 25 to 35 a day now. Zillow 598 · MLS and agent portals 272 · Realtor.com 127 · Trulia 102 · broker sites 426.</p>{bars(LT, D, 267, h=86)}</div>
-  <div class="chart"><div class="k">Our property page, visitors per day · 442 total</div><p class="n">406 came from Facebook and Instagram, 371 of them November 17 to 21. 248 stayed 30 seconds or more.</p>{bars(PG, D + ['30'], 113, h=86)}</div>
+  <div class="chart"><div class="k">Listing views per day, all sites · 1,525 total</div><p class="n">Peaked at 267 on our second day; about 25 to 35 a day now. Zillow 598 · MLS and agent portals 272 · Realtor.com 127 · Trulia 102 · broker sites 426.</p>{bars(LT, D, 267, h=80)}</div>
+  <div class="chart"><div class="k">Our property page, visitors per day · 442 total</div><p class="n">406 came from Facebook and Instagram, 371 of them November 17 to 21. 248 stayed 30 seconds or more.</p>{bars(PG, D + ['30'], 113, h=80)}</div>
  </div>
- <p class="cap" style="font-size:8.4pt;color:#1b2434"><b>Looking, not yet acting.</b> Four buyers have saved the listing and one tapped to call from our page. No written inquiries yet.</p>
+ <p class="cap" style="font-size:8.4pt;color:#1b2434"><b>Agents have seen it too.</b> Our open-house email to area agents on November 20 was opened 851 times. <b>Looking, not yet acting.</b> Four buyers have saved the listing and one tapped to call from our page. No written inquiries yet.</p>
  <div class="foot">Views: ListTrac for Stellar MLS, November 13 to December 1, 2026; the daily chart runs to November 29 because Zillow, Realtor.com and Trulia report a day or two late. Property page: adamsonfl.com analytics, November 13 to 30, counting people and excluding robots. November dates on both charts.</div>
 </div>"""
 page2 = f"""
