@@ -2,43 +2,43 @@
   "areaSlug": "west-of-trail-south",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-11-30T12:05:03.133205+00:00",
+  "lastUpdated": "2026-12-01T11:49:58.293917+00:00",
   "counts": {
-    "sold": 348,
+    "sold": 349,
     "pending": 20,
-    "active": 122,
-    "total": 368
+    "active": 119,
+    "total": 369
   },
   "metrics": {
-    "avgPrice": "$641,730",
-    "avgPricePerSqFt": "$327",
+    "avgPrice": "$649,448",
+    "avgPricePerSqFt": "$329",
     "avgYearBuilt": 1980,
-    "avgLivingSqFt": "1,766",
+    "avgLivingSqFt": "1,770",
     "avgLotSqFt": null,
-    "avgDom": 77
+    "avgDom": 79
   },
   "range": {
     "minPrice": "$95,000",
     "maxPrice": "$7,199,000"
   },
   "active": {
-    "count": 122,
-    "medianPrice": "$503,900",
+    "count": 119,
+    "medianPrice": "$497,800",
     "medianPricePerSqFt": "$326",
-    "waterfrontCount": 36,
+    "waterfrontCount": 35,
     "newConstructionCount": 2
   },
   "sold": {
-    "count": 70,
-    "medianPrice": "$421,725",
+    "count": 71,
+    "medianPrice": "$416,000",
     "medianDom": 44,
     "saleToListRatio": "88.3%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 5.8,
-    "sfhVilla": 5.9,
-    "blended": 5.8,
+    "condo": 5.7,
+    "sfhVilla": 5.6,
+    "blended": 5.7,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,19 +54,32 @@
     }
   },
   "priceBands": {
-    "under900k": 90,
-    "band900kTo1_5m": 10,
-    "band1_5mTo3m": 15,
-    "band3mPlus": 7
+    "under900k": 89,
+    "band900kTo1_5m": 9,
+    "band1_5mTo3m": 16,
+    "band3mPlus": 5
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 122
+      "count": 119
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4703660",
+      "address": "1840 RITA ST",
+      "subdivision": "MEAD HELEN D",
+      "soldPrice": "$335,000",
+      "soldDate": "2026-11-30",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,039",
+      "yearBuilt": 1989,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4692347",
       "address": "1720 KESTRAL PARK WAY S #49",
@@ -118,19 +131,6 @@
       "yearBuilt": 2004,
       "propertyType": "Residential",
       "isWaterfront": true
-    },
-    {
-      "listingId": "A4707433",
-      "address": "6741 AVENUE D",
-      "subdivision": "BAY VIEW ACRES",
-      "soldPrice": "$850,000",
-      "soldDate": "2026-11-19",
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,651",
-      "yearBuilt": 1985,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,10 +138,10 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 59,
-      "avgPrice": "$368,812",
-      "avgPricePerSqFt": "$290",
-      "avgLivingSqFt": "1,268",
+      "activeCount": 57,
+      "avgPrice": "$362,840",
+      "avgPricePerSqFt": "$289",
+      "avgLivingSqFt": "1,250",
       "avgDom": 96
     },
     {
@@ -152,7 +152,7 @@
       "avgPrice": "$1,028,375",
       "avgPricePerSqFt": "$460",
       "avgLivingSqFt": "2,058",
-      "avgDom": 70
+      "avgDom": 71
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$940,975",
       "avgPricePerSqFt": "$448",
       "avgLivingSqFt": "1,942",
-      "avgDom": 174
+      "avgDom": 176
     },
     {
       "tier": "2020plus",
@@ -196,7 +196,7 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 32,
+      "activeCount": 31,
       "soldCount": 73,
       "soldMedianPricePerSqFt": "$370",
       "soldMedianPrice": "$495,000",
@@ -223,46 +223,46 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 74,
-      "soldCount": 220,
+      "activeCount": 72,
+      "soldCount": 221,
       "soldMedianPricePerSqFt": "$286",
-      "soldMedianPrice": "$423,750",
+      "soldMedianPrice": "$422,500",
       "lowSample": false
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 5.8,
-    "monthsOfSupplyCondo": 5.8,
-    "monthsOfSupplySfhVilla": 5.9,
+    "monthsOfSupply": 5.7,
+    "monthsOfSupplyCondo": 5.7,
+    "monthsOfSupplySfhVilla": 5.6,
     "label": "balanced market",
-    "activeCount": 122,
-    "sold365Count": 251,
-    "sold90Count": 70,
+    "activeCount": 119,
+    "sold365Count": 252,
+    "sold90Count": 71,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 179,
-      "activeCount": 51,
+      "soldCount": 180,
+      "activeCount": 50,
       "soldMedianPrice": "$535,000",
       "soldMedianPricePerSqFt": "$327"
     },
     "condo": {
       "soldCount": 169,
-      "activeCount": 71,
+      "activeCount": 69,
       "soldMedianPrice": "$335,000",
       "soldMedianPricePerSqFt": "$253"
     }
   },
   "boating": {
     "activeWithDock": 20,
-    "activeWaterfront": 36
+    "activeWaterfront": 35
   },
   "marketQuestions": [
     {
       "facet": "balance",
       "q": "Is West Of Trail South a buyer's or seller's market right now?",
-      "a": "With 122 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 5.8 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 119 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 5.7 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -272,7 +272,7 @@
     {
       "facet": "range",
       "q": "What's the price range on West Of Trail South?",
-      "a": "Active listings run from $95,000 to $7,199,000, with a median asking price of $503,900."
+      "a": "Active listings run from $95,000 to $7,199,000, with a median asking price of $497,800."
     },
     {
       "facet": "speed",
@@ -282,7 +282,7 @@
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many West Of Trail South homes have a dock?",
-      "a": "Of 36 active waterfront listings, 20 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 35 active waterfront listings, 20 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",

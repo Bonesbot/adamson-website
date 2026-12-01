@@ -2,15 +2,15 @@
   "areaSlug": "st-armands-lido",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-11-30T12:04:58.805761+00:00",
+  "lastUpdated": "2026-12-01T11:49:53.900149+00:00",
   "counts": {
-    "sold": 780,
-    "pending": 16,
+    "sold": 781,
+    "pending": 15,
     "active": 81,
     "total": 796
   },
   "metrics": {
-    "avgPrice": "$1,678,501",
+    "avgPrice": "$1,678,457",
     "avgPricePerSqFt": "$703",
     "avgYearBuilt": 1982,
     "avgLivingSqFt": "1,935",
@@ -29,16 +29,16 @@
     "newConstructionCount": 21
   },
   "sold": {
-    "count": 54,
-    "medianPrice": "$6,600,000",
+    "count": 55,
+    "medianPrice": "$6,500,000",
     "medianDom": 2,
-    "saleToListRatio": "93.9%",
+    "saleToListRatio": "94.0%",
     "windowDays": 90
   },
   "monthsOfSupply": {
     "condo": 4.6,
     "sfhVilla": 15.5,
-    "blended": 7.1,
+    "blended": 7.0,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -67,6 +67,19 @@
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4704790",
+      "address": "1300 BENJAMIN FRANKLIN DR #908",
+      "subdivision": "THE BEACH RESIDENCES",
+      "soldPrice": "$3,464,000",
+      "soldDate": "2026-11-30",
+      "bedrooms": 2,
+      "bathrooms": 3.0,
+      "livingSqFt": "3,330",
+      "yearBuilt": 2005,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "A4672116",
       "address": "41 S ADAMS DR",
@@ -118,19 +131,6 @@
       "yearBuilt": 1970,
       "propertyType": "Residential",
       "isWaterfront": true
-    },
-    {
-      "listingId": "A4577900",
-      "address": "1000 BENJAMIN FRANKLIN DR #1007",
-      "subdivision": "ROSEWOOD RESIDENCES LIDO KEY",
-      "soldPrice": "$8,900,000",
-      "soldDate": "2026-11-05",
-      "bedrooms": 4,
-      "bathrooms": 4.5,
-      "livingSqFt": "4,482",
-      "yearBuilt": 2026,
-      "propertyType": "Residential",
-      "isWaterfront": true
     }
   ],
   "condoTiers": [
@@ -139,10 +139,10 @@
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
       "activeCount": 30,
-      "avgPrice": "$808,055",
-      "avgPricePerSqFt": "$724",
+      "avgPrice": "$806,922",
+      "avgPricePerSqFt": "$722",
       "avgLivingSqFt": "1,084",
-      "avgDom": 143
+      "avgDom": 144
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$5,252,500",
       "avgPricePerSqFt": "$1,187",
       "avgLivingSqFt": "4,260",
-      "avgDom": 121
+      "avgDom": 122
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$2,825,000",
       "avgPricePerSqFt": "$1,148",
       "avgLivingSqFt": "2,460",
-      "avgDom": 19
+      "avgDom": 20
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$9,637,500",
       "avgPricePerSqFt": "$2,244",
       "avgLivingSqFt": "4,214",
-      "avgDom": 701
+      "avgDom": 702
     }
   ],
   "condoTiersScope": {
@@ -188,9 +188,9 @@
       "segment": "gulf_beachfront",
       "label": "Gulf / Beachfront",
       "activeCount": 24,
-      "soldCount": 544,
-      "soldMedianPricePerSqFt": "$580",
-      "soldMedianPrice": "$835,000",
+      "soldCount": 545,
+      "soldMedianPricePerSqFt": "$581",
+      "soldMedianPrice": "$840,000",
       "lowSample": false
     },
     {
@@ -222,13 +222,13 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 7.1,
+    "monthsOfSupply": 7.0,
     "monthsOfSupplyCondo": 4.6,
     "monthsOfSupplySfhVilla": 15.5,
-    "label": "buyer's market",
+    "label": "balanced market",
     "activeCount": 81,
-    "sold365Count": 137,
-    "sold90Count": 54,
+    "sold365Count": 138,
+    "sold90Count": 55,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
@@ -239,7 +239,7 @@
       "soldMedianPricePerSqFt": "$951"
     },
     "condo": {
-      "soldCount": 737,
+      "soldCount": 738,
       "activeCount": 41,
       "soldMedianPrice": "$760,000",
       "soldMedianPricePerSqFt": "$562"
@@ -253,12 +253,12 @@
     {
       "facet": "waterfront",
       "q": "How much more does beachfront cost than bayfront on St Armands Lido?",
-      "a": "Gulf-front / beachfront homes sell at a median $580 per sq ft versus $1,037 for bay- or canal-front \u2014 about a -44% waterfront premium (Stellar MLS, recent closed sales)."
+      "a": "Gulf-front / beachfront homes sell at a median $581 per sq ft versus $1,037 for bay- or canal-front \u2014 about a -44% waterfront premium (Stellar MLS, recent closed sales)."
     },
     {
       "facet": "balance",
       "q": "Is St Armands Lido a buyer's or seller's market right now?",
-      "a": "With 81 active listings and roughly 11 closed sales a month (trailing 12 months), St Armands Lido has about 7.1 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 81 active listings and roughly 12 closed sales a month (trailing 12 months), St Armands Lido has about 7.0 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -273,7 +273,7 @@
     {
       "facet": "speed",
       "q": "How quickly do homes sell on St Armands Lido?",
-      "a": "Recently sold homes took a median 2 days on market and closed at 93.9% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 2 days on market and closed at 94.0% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",

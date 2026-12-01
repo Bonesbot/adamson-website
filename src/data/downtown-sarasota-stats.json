@@ -2,43 +2,43 @@
   "areaSlug": "downtown-sarasota",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-11-30T12:05:00.696348+00:00",
+  "lastUpdated": "2026-12-01T11:49:55.853887+00:00",
   "counts": {
-    "sold": 326,
+    "sold": 328,
     "pending": 73,
-    "active": 210,
-    "total": 399
+    "active": 206,
+    "total": 401
   },
   "metrics": {
-    "avgPrice": "$1,939,022",
-    "avgPricePerSqFt": "$824",
+    "avgPrice": "$1,945,800",
+    "avgPricePerSqFt": "$825",
     "avgYearBuilt": 2003,
-    "avgLivingSqFt": "2,101",
+    "avgLivingSqFt": "2,107",
     "avgLotSqFt": null,
-    "avgDom": 99
+    "avgDom": 98
   },
   "range": {
     "minPrice": "$260,000",
     "maxPrice": "$14,450,000"
   },
   "active": {
-    "count": 210,
+    "count": 206,
     "medianPrice": "$1,950,000",
-    "medianPricePerSqFt": "$906",
+    "medianPricePerSqFt": "$904",
     "waterfrontCount": 56,
-    "newConstructionCount": 85
+    "newConstructionCount": 83
   },
   "sold": {
-    "count": 50,
-    "medianPrice": "$1,325,000",
-    "medianDom": 53,
-    "saleToListRatio": "89.6%",
+    "count": 51,
+    "medianPrice": "$1,400,000",
+    "medianDom": 50,
+    "saleToListRatio": "90.1%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 10.0,
+    "condo": 9.7,
     "sfhVilla": 13.5,
-    "blended": 10.2,
+    "blended": 10.0,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,19 +54,45 @@
     }
   },
   "priceBands": {
-    "under900k": 51,
+    "under900k": 50,
     "band900kTo1_5m": 35,
-    "band1_5mTo3m": 56,
+    "band1_5mTo3m": 53,
     "band3mPlus": 68
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 210
+      "count": 206
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4706583",
+      "address": "750 N TAMIAMI TRL #517",
+      "subdivision": "RENAISSANCE 1",
+      "soldPrice": "$600,000",
+      "soldDate": "2026-11-30",
+      "bedrooms": 2,
+      "bathrooms": 1.0,
+      "livingSqFt": "990",
+      "yearBuilt": 2001,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
+      "listingId": "A4634993",
+      "address": "555 QUAY COMMONS #402",
+      "subdivision": "RITZ CARLTON RESIDENCES SARASOTA",
+      "soldPrice": "$4,420,754",
+      "soldDate": "2026-11-26",
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "livingSqFt": "3,984",
+      "yearBuilt": 2024,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "A4714240",
       "address": "555 QUAY COMMONS #703",
@@ -105,32 +131,6 @@
       "yearBuilt": 2024,
       "propertyType": "Residential",
       "isWaterfront": true
-    },
-    {
-      "listingId": "A4712229",
-      "address": "325 GOLDEN GATE PT #902",
-      "subdivision": "THE OWEN GOLDEN GATE POINT",
-      "soldPrice": "$3,050,000",
-      "soldDate": "2026-11-20",
-      "bedrooms": 3,
-      "bathrooms": 3.5,
-      "livingSqFt": "2,263",
-      "yearBuilt": 2026,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "J1007533",
-      "address": "435 S GULFSTREAM AVE #1004",
-      "subdivision": "REGENCY HOUSE",
-      "soldPrice": "$730,000",
-      "soldDate": "2026-11-20",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,829",
-      "yearBuilt": 1972,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,41 +138,41 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 49,
-      "avgPrice": "$1,167,359",
+      "activeCount": 47,
+      "avgPrice": "$1,168,545",
       "avgPricePerSqFt": "$675",
-      "avgLivingSqFt": "1,610",
+      "avgLivingSqFt": "1,609",
       "avgDom": 143
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
-      "activeCount": 31,
-      "avgPrice": "$2,059,296",
-      "avgPricePerSqFt": "$750",
-      "avgLivingSqFt": "2,389",
-      "avgDom": 83
+      "activeCount": 30,
+      "avgPrice": "$2,034,343",
+      "avgPricePerSqFt": "$744",
+      "avgLivingSqFt": "2,356",
+      "avgDom": 80
     },
     {
       "tier": "2006to2019",
       "label": "2006 \u2013 2019",
       "rangeLabel": "2006 through 2019",
-      "activeCount": 40,
-      "avgPrice": "$1,705,922",
-      "avgPricePerSqFt": "$788",
-      "avgLivingSqFt": "2,031",
+      "activeCount": 41,
+      "avgPrice": "$1,679,924",
+      "avgPricePerSqFt": "$779",
+      "avgLivingSqFt": "2,017",
       "avgDom": 90
     },
     {
       "tier": "2020plus",
       "label": "2020 & Newer",
       "rangeLabel": "2020 or newer",
-      "activeCount": 83,
-      "avgPrice": "$4,286,024",
-      "avgPricePerSqFt": "$1,385",
-      "avgLivingSqFt": "2,961",
-      "avgDom": 193
+      "activeCount": 81,
+      "avgPrice": "$4,356,852",
+      "avgPricePerSqFt": "$1,402",
+      "avgLivingSqFt": "2,989",
+      "avgDom": 196
     }
   ],
   "condoTiersScope": {
@@ -197,18 +197,18 @@
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
       "activeCount": 55,
-      "soldCount": 73,
-      "soldMedianPricePerSqFt": "$726",
-      "soldMedianPrice": "$1,300,000",
+      "soldCount": 74,
+      "soldMedianPricePerSqFt": "$730",
+      "soldMedianPrice": "$1,347,500",
       "lowSample": false
     },
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 90,
-      "soldCount": 158,
+      "activeCount": 86,
+      "soldCount": 159,
       "soldMedianPricePerSqFt": "$791",
-      "soldMedianPrice": "$1,462,500",
+      "soldMedianPrice": "$1,450,000",
       "lowSample": false
     },
     {
@@ -222,13 +222,13 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 10.2,
-    "monthsOfSupplyCondo": 10.0,
+    "monthsOfSupply": 10.0,
+    "monthsOfSupplyCondo": 9.7,
     "monthsOfSupplySfhVilla": 13.5,
     "label": "buyer's market",
-    "activeCount": 210,
-    "sold365Count": 246,
-    "sold90Count": 50,
+    "activeCount": 206,
+    "sold365Count": 248,
+    "sold90Count": 51,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
@@ -239,8 +239,8 @@
       "soldMedianPricePerSqFt": "$563"
     },
     "condo": {
-      "soldCount": 313,
-      "activeCount": 203,
+      "soldCount": 315,
+      "activeCount": 199,
       "soldMedianPrice": "$1,225,000",
       "soldMedianPricePerSqFt": "$720"
     }
@@ -253,7 +253,7 @@
     {
       "facet": "balance",
       "q": "Is Downtown Sarasota a buyer's or seller's market right now?",
-      "a": "With 210 active listings and roughly 20 closed sales a month (trailing 12 months), Downtown Sarasota has about 10.2 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 206 active listings and roughly 21 closed sales a month (trailing 12 months), Downtown Sarasota has about 10.0 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -268,7 +268,7 @@
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Downtown Sarasota?",
-      "a": "Recently sold homes took a median 53 days on market and closed at 89.6% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 50 days on market and closed at 90.1% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
