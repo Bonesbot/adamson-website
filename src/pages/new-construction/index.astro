@@ -46,7 +46,7 @@ const kpis = [
 ];
 
 const description =
-  "Sarasota new construction: 8 active luxury condo projects downtown, on Golden Gate Point and the barrier islands, with pricing and completion dates.";
+  "Sarasota new construction: 12 luxury condo projects downtown, at The Quay, on Golden Gate Point and Lido Key, with pricing and completion dates.";
 
 const jsonLd: Record<string, any>[] = [
   {
@@ -110,7 +110,7 @@ const jsonLd: Record<string, any>[] = [
   <Hero
     eyebrow="New Construction Hub"
     headline="Sarasota's Luxury New Construction — From Pre-Construction to Move-In Ready"
-    subhead="Eight active luxury projects, one honest scorecard — current pricing, completion timelines, and the release calendars the sales galleries don't publish, tracked by Ryan Adamson."
+    subhead="Twelve active luxury projects, one honest scorecard: current pricing, completion timelines, and the release calendars the sales galleries don't publish, tracked by Ryan Adamson."
     primaryCtaLabel="Book a Private Tour"
     primaryCtaHref="#schedule"
     secondaryCtaLabel="Join the VIP List"
@@ -133,7 +133,7 @@ const jsonLd: Record<string, any>[] = [
   <AreaSection
     eyebrow="Downtown Sarasota"
     heading="Downtown Sarasota"
-    intro="Downtown Sarasota is in the largest luxury building cycle in its history. As of November 2026, seven projects are active in the core — from The Gallery's under-$1M Rosemary District residences to the Ritz-Carlton's $4.1M+ bayfront tower at The Quay, with Golden Gate Point's boutique buildings (The Owen, SIX88, Amara) in between. Three are complete and closing, two are finishing construction, and Mira Mar and Amara carry the pipeline toward 2029. Buyers choose downtown for walkability, amenity depth, and the widest price range in the market."
+    intro="Downtown Sarasota is in the largest luxury building cycle in its history. As of December 2026, eleven projects are active in the core, from Saravela and The Gallery under $1M to the Ritz-Carlton at The Quay and the Waldorf Astoria on Main Street, with Golden Gate Point's boutique buildings (The Owen, SIX88, Amara) in between. Three are complete and closing, three are finishing construction, and five more carry the pipeline toward 2029. Buyers choose downtown for walkability, amenity depth, and the widest price range in the market."
     projects={downtownProjects.slice(0, 3)}
     viewAllHref="/new-construction/downtown-sarasota/"
     variant="dark"
@@ -149,15 +149,15 @@ const jsonLd: Record<string, any>[] = [
     variant="elevated"
   />
 
-  <!-- 5. Active listings: IDX Broker showcase widget 50188 (all 8 tracked projects, ZIP 34236) -->
+  <!-- 5. Active listings: IDX Broker showcase widget 50188 (the original 8 projects, ZIP 34236; add the 4 pipeline subdivisions in the IDX control panel). View-all link covers all 12. -->
   <IdxAreaShowcase
     widgetId="50188"
     scriptSrc="https://adamsonfl.idxbroker.com/idx/customshowcasejs.php?widgetid=50188"
     areaName="Sarasota New Construction"
     label="Currently available"
     heading="Currently Listed Across Sarasota's New Towers"
-    intro="Live Stellar MLS listings from the eight projects tracked on this page: Mira Mar, The Owen, The Ritz-Carlton Residences, Rosewood Lido Key, Amara, The Edge, The Gallery and SIX88."
-    viewAllUrl="/idx/results/listings?idxID=d003&pt=1&ccz=zipcode&zipcode[]=34236&a_subdivision[]=Mira+Mar&a_subdivision[]=The+Owen+Golden+Gate+Point&a_subdivision[]=Ritz-carlton+Residences%2C+Sarasota+Bay&a_subdivision[]=Ritz-carlton+Residences%2C+Sarasota&a_subdivision[]=Ritz+Carlton+Residences+Sarasota&a_subdivision[]=Ritz+Carlton+Residences+Quay+Sarasota&a_subdivision[]=Rosewood+Residences+Lido+Key&a_subdivision[]=Amara+On+Sarasota+Bay&a_subdivision[]=The+Edge+Sarasota&a_subdivision[]=The+Gallery+Sarasota&a_subdivision[]=Six88+Sarasota&per=100"
+    intro="Live Stellar MLS listings from the new-construction towers tracked on this page, from Mira Mar and the Ritz-Carlton Residences to Rosewood Lido Key, One Park and 1000 Boulevard of the Arts."
+    viewAllUrl="/idx/results/listings?idxID=d003&pt=1&ccz=zipcode&zipcode[]=34236&a_subdivision[]=Mira+Mar&a_subdivision[]=The+Owen+Golden+Gate+Point&a_subdivision[]=Ritz-carlton+Residences%2C+Sarasota+Bay&a_subdivision[]=Ritz-carlton+Residences%2C+Sarasota&a_subdivision[]=Ritz+Carlton+Residences+Sarasota&a_subdivision[]=Ritz+Carlton+Residences+Quay+Sarasota&a_subdivision[]=Rosewood+Residences+Lido+Key&a_subdivision[]=Amara+On+Sarasota+Bay&a_subdivision[]=The+Edge+Sarasota&a_subdivision[]=The+Gallery+Sarasota&a_subdivision[]=Six88+Sarasota&a_subdivision[]=1000+Boulevard+Of+The+Arts&a_subdivision[]=One+Park+Residences&a_subdivision[]=Waldorf+Astoria+Residences+Sarasota&a_subdivision[]=Waldorf+Astoria&a_subdivision[]=Saravela+Sarasota&per=100"
     viewAllLabel="View every new-construction listing"
     offMarketText="Developer releases and pre-construction reservations usually never reach the MLS. Tell Ryan what you are looking for and he will source it across every sales gallery in town."
   />

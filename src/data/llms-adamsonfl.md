@@ -29,6 +29,10 @@
 - [The Edge](https://adamsonfl.com/new-construction/the-edge-sarasota): 27 oversized residences at Cocoanut & Fruitville, completing late 2026
 - [The Gallery](https://adamsonfl.com/new-construction/the-gallery-sarasota): 60 residences in the Rosemary District from under $1M, occupancy fall 2026
 - [Mira Mar Residences](https://adamsonfl.com/new-construction/mira-mar-sarasota): 70 estate residences behind the restored 1922 Mira Mar on Palm Avenue, est. late 2028
+- [One Park Residences](https://adamsonfl.com/new-construction/one-park-residences-sarasota/): 86 condominiums and 4 townhomes at The Quay, delivering early 2027
+- [1000 Boulevard of the Arts](https://adamsonfl.com/new-construction/1000-boulevard-of-the-arts-sarasota/): 117 residences above a Hyatt Centric hotel at The Quay, from about $1.5M, projected Q3 2028
+- [Waldorf Astoria Residences Sarasota](https://adamsonfl.com/new-construction/waldorf-astoria-residences-sarasota/): 86 branded residences at Five Points on Main Street, from $2.2M, expected 2029
+- [Saravela](https://adamsonfl.com/new-construction/saravela-sarasota/): 282 residences on North Tamiami Trail from under $1M, pre-construction
 - [SIX88](https://adamsonfl.com/new-construction/six88-sarasota): 10 residences with private marina on Golden Gate Point, occupancy 2026
 - [Off-Market Properties](https://adamsonfl.com/find-my-dream-home): Tell Ryan what you're looking for — matched against off-market and pre-list opportunities
 - [Market Reports](https://adamsonfl.com/market-reports): Monthly and quarterly market analysis with MLS-sourced data
