@@ -46,7 +46,7 @@ def tr(r):
             f'<td class="r">{r.get("yearBuilt") or "—"}</td><td class="r">{r["sqft"]:,}</td>'
             f'<td class="r">{r.get("beds") or "—"}</td><td class="r">{r.get("baths") or "—"}</td>'
             f'<td class="r">{gar(r) or "—"}</td><td class="r">{"Yes" if r.get("pool") else "No"}</td>'
-            f'<td class="r">{money(r["listPrice"])}</td><td class="r">${r["pricePerSqft"]}</td><td class="r">{days}</td>'
+            f'<td class="r lp">{money(r["listPrice"])}</td><td class="r">${r["pricePerSqft"]}</td><td class="r">{days}</td>'
             f'<td class="r">{money(r.get("originalListPrice"))}</td></tr>')
 
 def stat_rows():
@@ -132,6 +132,8 @@ tr.same td{background:#faf6ec}tr.same td.a{border-left-color:#C9A961}
 tr.us td{background:#0A1F3C;color:#fff;font-weight:600}tr.us a{color:#fff}tr.us small{color:#B4BECD}
 td small{display:inline;font-weight:400;color:#5c6675;font-size:6.6pt;margin-left:7px}
 .r{text-align:right}
+td.lp{font-weight:700}th.lp{color:#1b2434}
+i.up{display:inline-block;width:0;height:0;border-left:3.6px solid transparent;border-right:3.6px solid transparent;border-bottom:6px solid #1b2434;margin-left:5px;vertical-align:.5px}
 .watch{margin-top:10px;border:1px solid #e2dcd0;border-left:4px solid #C9A961;border-radius:6px;background:#fbf9f5;padding:8px 14px}.watch b{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:12pt}.watch p{margin:2px 0 0;font-size:10pt;line-height:1.45}
 tr.sp td{border:0;padding:4px 0;background:#fff}
 tr.st td{border:0;background:#fff;padding:3.4px 7px}
@@ -185,7 +187,7 @@ page2 = f"""
  <div class="eye" style="color:#8a6d2b">5654 Woodland Sage Drive · November 30, 2026</div>
  <h2 style="margin-top:0;font-size:17pt">Current Competition</h2>
  <p class="lead">Every Promenade Estates listing, plus the Palmer Ranch homes a buyer at our size and price would also see, lowest price first. {below} of the {len(others)} are priced below 5654.</p>
- <table><thead><tr><th>Address</th><th class="r">Built</th><th class="r">Heated sf</th><th class="r">Bed</th><th class="r">Bath</th><th class="r">Garage</th><th class="r">Pool</th><th class="r">List price</th><th class="r">Per sf</th><th class="r">Days</th><th class="r">Orig. list</th></tr></thead>
+ <table><thead><tr><th>Address</th><th class="r">Built</th><th class="r">Heated sf</th><th class="r">Bed</th><th class="r">Bath</th><th class="r">Garage</th><th class="r">Pool</th><th class="r lp">List price<i class="up" title="Sorted low to high"></i></th><th class="r">Per sf</th><th class="r">Days</th><th class="r">Orig. list</th></tr></thead>
  <tbody>{"".join(tr(r) for r in rows)}{stat_rows()}</tbody></table>
  <p class="cap">Gold-edged rows are the other Promenade Estates listings. The summary covers all 18 homes. A dash means the MLS reports no garage figure. Tap an address to open the listing.</p>
  <div class="watch"><b>What we are watching</b><p>{lk("A4710936","5685 Soft Skies Dr")}, the larger home that just launched above us at $660,000 but a much lower $195 per sq ft against our $247; a contract or another cut at {lk("N6146289","5731 Woodland Sage Dr")} just below us; and December traffic.</p></div>
