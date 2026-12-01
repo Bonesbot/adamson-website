@@ -351,7 +351,7 @@ b.bayst{color:var(--fail);font-weight:600}
     {id:'O6417741',a:'12664 Night View',st:'Active',f:795000,p:749000,s:'2026-06-18',e:TODAY,dom:145,cdom:145,sf:3633,bd:5,ba:'3.5',yb:2020,lot:'Lake view, oversized lot',n:'Cut from $795,000; latest cut Nov 10.'},
     {id:'A4701716',a:'12760 Lateral Root',st:'Active',f:785000,p:670000,s:'2026-07-30',e:TODAY,dom:108,cdom:108,sf:2631,bd:5,ba:'3',yb:2023,lot:'Interior',n:'Same Hayden plan as 5654, built 2023. Cut from $785,000.'},
     {id:'A4708580',a:'5728 Woodland Sage',st:'Active',f:779000,p:764900,s:'2026-10-03',e:TODAY,dom:51,cdom:51,sf:3633,bd:5,ba:'3.5',yb:2023,lot:'Lake view',n:'Cut from $779,000 on Nov 10.'},
-    {id:'N6146289',a:'5731 Woodland Sage',st:'Active',f:635000,p:615000,s:'2026-10-22',e:TODAY,dom:38,cdom:38,sf:2826,bd:4,ba:'3',yb:2022,lot:'Cul-de-sac, pond view',n:'Cut from $635,000 to $615,000 on Nov 13.'},
+    {id:'N6146289',a:'5731 Woodland Sage',st:'Active',f:635000,p:615000,s:'2026-10-22',e:TODAY,dom:38,cdom:38,sf:2826,bd:4,ba:'3',yb:2022,lot:'Backs to Bay St',n:'Cut from $635,000 to $615,000 on Nov 13.'},
     {id:'A4710936',a:'5685 Soft Skies',st:'Active',f:660000,p:660000,s:'2026-11-25',e:TODAY,dom:5,cdom:5,sf:3377,bd:4,ba:'3',yb:2023,lot:'Lake view',n:'New on Nov 25. Same 3,377 sf plan as 5715 Woodland Sage, which sold for $623,638 in August.'}
   ];
   var IDX = 'https://adamsonfl.com/idx/details/listing/d003/';
@@ -646,9 +646,10 @@ b.bayst{color:var(--fail);font-weight:600}
     return { price: lo === hi ? money(lo) : k(lo) + ' to ' + k(hi), short: lo === hi ? k(lo) : k(lo) + ' to ' + k(hi), psf: lo === hi ? '$' + Math.round(lo/SUBJECT.sqft) : '$' + Math.round(lo/SUBJECT.sqft) + ' to $' + Math.round(hi/SUBJECT.sqft) };
   }
   function cls(r, isSubject){ return isSubject ? ' class="subject"' : (isSame(r) ? ' class="same"' : ''); }
+  var LOT_FIX = { 'N6146289': '' };  // 5731 Woodland Sage backs to Bay St; the MLS 'pond view' is across the road
   function row(r, isSubject){
     var sp = isSubject ? subjectPrice() : null;
-    var lot = isSubject ? SUBJECT.lot : r.water;
+    var lot = isSubject ? SUBJECT.lot : (LOT_FIX[r.id] !== undefined ? LOT_FIX[r.id] : r.water);  // LOT_FIX: Ryan's on-the-ground correction where the MLS view field overstates the lot
     return '<tr' + cls(r, isSubject) + '><td style="white-space:normal;min-width:200px">' + addr(r, isSubject) + '</td><td>' + lotPill(lot) + '</td>' +
       '<td class="r">' + esc(r.yearBuilt || '—') + '</td><td class="r">' + (r.sqft ? r.sqft.toLocaleString() : '—') + '</td><td class="r">' + esc(r.beds || '—') + ' / ' + esc(r.baths || '—') + '</td>' +
       '<td>' + (r.pool ? 'Yes' : 'No') + '</td>' +
