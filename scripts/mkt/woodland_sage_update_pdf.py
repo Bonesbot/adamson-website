@@ -164,7 +164,7 @@ page1 = f"""
  <p class="lead">Every price change, new listing, contract and closing among the homes a buyer would weigh against 5654.</p>
  <div class="cols"><div><div class="grp">Promenade Estates</div>
   {chg("New","new",lk("A4710936","5685 Soft Skies Dr") + " at $660,000","Active Nov 25. 3,377 sq ft, 4 bedrooms, built 2023, lake view: $195 per sq ft. Same plan as 5715 Woodland Sage, which sold for $623,638 in August.")}
-  {chg("Price cut","cut",lk("N6146289","5731 Woodland Sage Dr") + ", $635,000 to $615,000","Nov 13, the day we listed. 2,826 sq ft, 4 bedrooms, built 2022, cul-de-sac with a pond view: $218 per sq ft. 39 days on the market.")}
+  {chg("Price cut","cut",lk("N6146289","5731 Woodland Sage Dr") + ", $635,000 to $615,000","Nov 13, the day we listed. 2,826 sq ft, 4 bedrooms, built 2022, backs to Bay St: $218 per sq ft. 39 days on the market.")}
   {chg("Price cut","cut",lk("A4708679","12704 Lateral Root Dr") + ", now $545,000","Nov 22; first asked $560,000. A smaller home: 2,045 sq ft, 4 bedrooms, 55 days.")}
   {chg("Price cut","cut",lk("A4703360","5740 Woodland Sage Dr") + ", now $515,000","Nov 20; first asked $549,000. A smaller home: 2,045 sq ft, 3 bedrooms, 75 days.")}
   {chg("Pending","",lk("A4698664","5542 Native Henna Ct") + ", asking $978,000","Under contract Nov 22 after 142 days. A three-car pool home, a different buyer from ours, and the only new contract in Promenade since we listed.")}
