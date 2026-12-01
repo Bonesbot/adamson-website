@@ -1,4 +1,4 @@
-"""One-off: Nov 30, 2026 seller market update for 5654 Woodland Sage Dr as a 2-page Letter PDF.
+"""One-off: Dec 1, 2026 seller market update (first issued Nov 30) for 5654 Woodland Sage Dr as a 2-page Letter PDF.
 
 Usage: python3 scripts/mkt/woodland_sage_update_pdf.py <prom.json> <criteria.json> <out.pdf>
   prom.json / criteria.json are saved responses from the active-comps function
@@ -75,7 +75,7 @@ def bars(vals, labels, peak, color="#0A1F3C", w=330, h=120, note_idx=()):
 
 D = [str(d) for d in range(13, 30)]
 LT = [163, 267, 186, 137, 117, 83, 67, 66, 57, 59, 53, 38, 43, 30, 35, 26, 24]      # ListTrac views per day, Nov 13-29
-PG = [23, 17, 3, 7, 87, 58, 113, 59, 54, 17, 10, 5, 0, 2, 2, 1, 1]                 # property-page visitors per day
+PG = [23, 17, 3, 7, 87, 58, 113, 59, 54, 17, 10, 5, 0, 2, 2, 1, 1, 4]                 # property-page visitors per day
 
 IDX = "https://adamsonfl.com/idx/details/listing/d003/"
 def lk(mls, text):
@@ -151,49 +151,49 @@ tr.st:last-child td.lab span{bottom:-1px}
 """
 page1 = f"""
 <div class="page">
- <div class="top"><div class="eye">Market update · November 30, 2026</div><h1>5654 Woodland Sage Drive</h1>
-  <p>Seventeen days on the market. What has changed around us since we listed on November 13, who has been looking, and where that leaves our price.</p>
+ <div class="top"><div class="eye">Market update · December 1, 2026</div><h1>5654 Woodland Sage Drive</h1>
+  <p>Eighteen days on the market. What has changed around us since we listed on November 13, who has been looking, and where that leaves our price.</p>
   <div class="by">Prepared for the owners of 5654 Woodland Sage · Ryan Adamson, PA, Coldwell Banker Realty · 941.713.9234</div></div>
  <div class="tiles">
   <div class="tile"><div class="k">Our list price</div><div class="v">$649,000</div><div class="s">Unchanged since we listed. $247 per sq ft on 2,631 sq ft.</div></div>
-  <div class="tile"><div class="k">Days on market</div><div class="v">17</div><div class="s">Listed November 13. The six Promenade two-story listings run 5 to 145 days.</div></div>
+  <div class="tile"><div class="k">Days on market</div><div class="v">18</div><div class="s">Listed November 13. The six Promenade two-story listings run 6 to 146 days.</div></div>
   <div class="tile g"><div class="k">Promenade since Nov 13</div><div class="v">0 contracts</div><div class="s">Among the homes competing with 5654. Three price cuts and one new listing.</div></div>
-  <div class="tile"><div class="k">Online views</div><div class="v">1,459</div><div class="s">Zillow, Realtor.com, Trulia, the MLS and broker sites, plus 441 visitors to our own property page.</div></div>
+  <div class="tile"><div class="k">Online views</div><div class="v">1,525</div><div class="s">Zillow, Realtor.com, Trulia, the MLS and broker sites, plus 442 visitors to our own property page.</div></div>
  </div>
  <h2>What changed since November 13</h2>
  <p class="lead">Every price change, new listing, contract and closing among the homes a buyer would weigh against 5654.</p>
  <div class="cols"><div><div class="grp">Promenade Estates</div>
   {chg("New","new",lk("A4710936","5685 Soft Skies Dr") + " at $660,000","Active Nov 25. 3,377 sq ft, 4 bedrooms, built 2023, lake view: $195 per sq ft. Same plan as 5715 Woodland Sage, which sold for $623,638 in August.")}
-  {chg("Price cut","cut",lk("N6146289","5731 Woodland Sage Dr") + ", $635,000 to $615,000","Nov 13, the day we listed. 2,826 sq ft, 4 bedrooms, built 2022, cul-de-sac with a pond view: $218 per sq ft. 38 days on the market.")}
-  {chg("Price cut","cut",lk("A4708679","12704 Lateral Root Dr") + ", now $545,000","Nov 22; first asked $560,000. A smaller home: 2,045 sq ft, 4 bedrooms, 54 days.")}
-  {chg("Price cut","cut",lk("A4703360","5740 Woodland Sage Dr") + ", now $515,000","Nov 20; first asked $549,000. A smaller home: 2,045 sq ft, 3 bedrooms, 74 days.")}
+  {chg("Price cut","cut",lk("N6146289","5731 Woodland Sage Dr") + ", $635,000 to $615,000","Nov 13, the day we listed. 2,826 sq ft, 4 bedrooms, built 2022, cul-de-sac with a pond view: $218 per sq ft. 39 days on the market.")}
+  {chg("Price cut","cut",lk("A4708679","12704 Lateral Root Dr") + ", now $545,000","Nov 22; first asked $560,000. A smaller home: 2,045 sq ft, 4 bedrooms, 55 days.")}
+  {chg("Price cut","cut",lk("A4703360","5740 Woodland Sage Dr") + ", now $515,000","Nov 20; first asked $549,000. A smaller home: 2,045 sq ft, 3 bedrooms, 75 days.")}
   {chg("Pending","",lk("A4698664","5542 Native Henna Ct") + ", asking $978,000","Under contract Nov 22 after 142 days. A three-car pool home, a different buyer from ours, and the only new contract in Promenade since we listed.")}
  </div><div><div class="grp">Palmer Ranch, similar size and price</div>
   {chg("Sold","","5924 Mariposa Ln, $770,000","Isles of Sarasota. Closed Nov 24 after 24 days at 97% of its $795,000 asking price. 2,521 sq ft, 4 bedrooms, with a pool.")}
-  {chg("Price cut","cut",lk("TB8466603","4510 Murcia Blvd #16") + ", now $575,000","Prestancia. Nov 17; first asked $700,000, listed 304 days. 2,816 sq ft, 5 bedrooms. An older home (built 2005) with HOA dues over $1,000 a month.")}
+  {chg("Price cut","cut",lk("TB8466603","4510 Murcia Blvd #16") + ", now $565,000","Prestancia. Cut again Nov 30, its second cut in two weeks; first asked $700,000, listed 305 days. An older home (built 2005) with HOA dues over $1,000 a month.")}
   {chg("No change","","No new contracts in this set","4+ bedrooms, 2,200 to 3,100 sq ft, $450,000 to $800,000: seven active (ours included), one pending from before we listed.")}
   {chg("No change","","No Promenade closings","The last sale is still 5748 Woodland Sage, the lakefront two-story, at $613,000 on October 10.")}
  </div></div>
  <h2>Who has been looking</h2>
  <div class="charts">
-  <div class="chart"><div class="k">Listing views per day, all sites · 1,459 total</div><p class="n">Peaked at 267 on our second day; about 25 to 35 a day now. Zillow 573 · MLS and agent portals 257 · Realtor.com 122 · Trulia 102 · broker sites 396.</p>{bars(LT, D, 267, h=86)}</div>
-  <div class="chart"><div class="k">Our property page, visitors per day · 441 total</div><p class="n">405 came from Facebook and Instagram, 371 of them November 17 to 21. 247 stayed 30 seconds or more.</p>{bars(PG, D, 113, h=86)}</div>
+  <div class="chart"><div class="k">Listing views per day, all sites · 1,525 total</div><p class="n">Peaked at 267 on our second day; about 25 to 35 a day now. Zillow 598 · MLS and agent portals 272 · Realtor.com 127 · Trulia 102 · broker sites 426.</p>{bars(LT, D, 267, h=86)}</div>
+  <div class="chart"><div class="k">Our property page, visitors per day · 442 total</div><p class="n">406 came from Facebook and Instagram, 371 of them November 17 to 21. 248 stayed 30 seconds or more.</p>{bars(PG, D + ['30'], 113, h=86)}</div>
  </div>
- <p class="cap" style="font-size:8.4pt;color:#1b2434"><b>Looking, not yet acting.</b> Three buyers have saved the listing and one tapped to call from our page. No written inquiries yet.</p>
- <div class="foot">Views: ListTrac for Stellar MLS, November 13 to 30, 2026 (Zillow, Realtor.com and Trulia report a day or two late). Property page: adamsonfl.com analytics, November 13 to 29, counting people and excluding robots. November dates on both charts.</div>
+ <p class="cap" style="font-size:8.4pt;color:#1b2434"><b>Looking, not yet acting.</b> Four buyers have saved the listing and one tapped to call from our page. No written inquiries yet.</p>
+ <div class="foot">Views: ListTrac for Stellar MLS, November 13 to December 1, 2026; the daily chart runs to November 29 because Zillow, Realtor.com and Trulia report a day or two late. Property page: adamsonfl.com analytics, November 13 to 30, counting people and excluding robots. November dates on both charts.</div>
 </div>"""
 page2 = f"""
 <div class="page land">
- <div class="eye" style="color:#8a6d2b">5654 Woodland Sage Drive · November 30, 2026</div>
+ <div class="eye" style="color:#8a6d2b">5654 Woodland Sage Drive · December 1, 2026</div>
  <h2 style="margin-top:0;font-size:17pt">Current Competition</h2>
  <p class="lead">Every Promenade Estates listing, plus the Palmer Ranch homes a buyer at our size and price would also see, lowest price first. {below} of the {len(others)} are priced below 5654.</p>
  <table><thead><tr><th>Address</th><th class="r">Built</th><th class="r">Heated sf</th><th class="r">Bed</th><th class="r">Bath</th><th class="r">Garage</th><th class="r">Pool</th><th class="r lp">List price<i class="up" title="Sorted low to high"></i></th><th class="r">Per sf</th><th class="r">Days</th><th class="r">Orig. list</th></tr></thead>
  <tbody>{"".join(tr(r) for r in rows)}{stat_rows()}</tbody></table>
  <p class="cap">Gold-edged rows are the other Promenade Estates listings. The summary covers all 18 homes. A dash means the MLS reports no garage figure. Tap an address to open the listing.</p>
  <div class="watch"><b>What we are watching</b><p>{lk("A4710936","5685 Soft Skies Dr")}, the larger home that just launched above us at $660,000 but a much lower $195 per sq ft against our $247; a contract or another cut at {lk("N6146289","5731 Woodland Sage Dr")} just below us; and December traffic.</p></div>
- <div class="foot"><b>The Adamson Group · Coldwell Banker Realty</b><br>Source: Stellar MLS active and pending listings as of the morning of November 30, 2026. Listings are offered by their respective brokerages and are displayed under the Stellar MLS Internet Data Exchange program. Information is deemed reliable but not guaranteed and may have changed since this update. This is a market update prepared for the owners of 5654 Woodland Sage Drive, not an appraisal. Equal Housing Opportunity.</div>
+ <div class="foot"><b>The Adamson Group · Coldwell Banker Realty</b><br>Source: Stellar MLS active and pending listings as of the morning of December 1, 2026. Listings are offered by their respective brokerages and are displayed under the Stellar MLS Internet Data Exchange program. Information is deemed reliable but not guaranteed and may have changed since this update. This is a market update prepared for the owners of 5654 Woodland Sage Drive, not an appraisal. Equal Housing Opportunity.</div>
 </div>"""
-doc = f'<!doctype html><html><head><meta charset="utf-8"><title>5654 Woodland Sage Drive: Market Update, November 30, 2026</title><style>{css}</style></head><body>{page1}{page2}</body></html>'
+doc = f'<!doctype html><html><head><meta charset="utf-8"><title>5654 Woodland Sage Drive: Market Update, December 1, 2026</title><style>{css}</style></head><body>{page1}{page2}</body></html>'
 pathlib.Path(out).with_suffix(".html").write_text(doc, encoding="utf-8")
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page()
