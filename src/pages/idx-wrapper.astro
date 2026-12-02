@@ -386,6 +386,9 @@ const description = "Live Stellar MLS property search for Sarasota, Longboat Key
     #IDX-main.IDX-category-details .ag-summary__facts { grid-template-columns: repeat(5, auto); column-gap: 34px; }
     #IDX-main.IDX-category-details .ag-summary__fact--dues, #IDX-main.IDX-category-details .ag-summary__fact--sub { grid-column: auto; }
   }
+
+  /* Agent email under the photo reads as a clear link */
+  #IDX-main.IDX-category-details .IDX-contact__agentEmail a { font-weight: 600; text-decoration: underline; color: var(--color-cbgl-blue, #0a2540); }
 </style>
 <script is:inline>
   // IDX photo gallery: "Return to Previous Page" is an empty link that relies on history.
@@ -773,5 +776,43 @@ const description = "Live Stellar MLS property search for Sarasota, Longboat Key
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
     window.addEventListener('load', init);
     setTimeout(init, 1600); setTimeout(init, 3200);
+  })();
+</script>
+
+<script is:inline>
+  (function () {
+    // IDX Broker serves its pages through Cloudflare, which scrambles every email address and
+    // points the link at /cdn-cgi/l/email-protection. That path does not exist on adamsonfl.com,
+    // so the link 404s and the text reads "[email protected]". Decode them back into mailto links.
+    function decode(hex) {
+      var out = '', key = parseInt(hex.substr(0, 2), 16);
+      for (var i = 2; i < hex.length; i += 2) out += String.fromCharCode(parseInt(hex.substr(i, 2), 16) ^ key);
+      try { return decodeURIComponent(escape(out)); } catch (e) { return out; }
+    }
+    function init() {
+      [].forEach.call(document.querySelectorAll('a[href*="/cdn-cgi/l/email-protection"]'), function (a) {
+        var hash = (a.getAttribute('href').split('#')[1] || '');
+        var span = a.querySelector('.__cf_email__, [data-cfemail]');
+        var full = hash ? decode(hash) : (span ? decode(span.getAttribute('data-cfemail')) : '');
+        if (!full || full.indexOf('@') < 0) return;
+        var addr = full.split('?')[0], query = full.indexOf('?') > -1 ? full.slice(full.indexOf('?') + 1) : '';
+        var qs = query.split('&').filter(Boolean).map(function (kv) {
+          var i = kv.indexOf('='); return i < 0 ? kv : kv.slice(0, i) + '=' + encodeURIComponent(kv.slice(i + 1));
+        }).join('&');
+        a.setAttribute('href', 'mailto:' + addr + (qs ? '?' + qs : ''));
+        if (span) {
+          var inAgentBox = a.closest && a.closest('.IDX-contact__agentEmail');
+          span.textContent = inAgentBox ? 'Email Ryan' : addr;
+          span.removeAttribute('data-cfemail'); span.className = '';
+        }
+      });
+      [].forEach.call(document.querySelectorAll('span.__cf_email__[data-cfemail]'), function (s) {
+        var v = decode(s.getAttribute('data-cfemail'));
+        if (v.indexOf('@') > -1) { s.textContent = v; s.removeAttribute('data-cfemail'); s.className = ''; }
+      });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+    window.addEventListener('load', init);
+    setTimeout(init, 1500);
   })();
 </script>
