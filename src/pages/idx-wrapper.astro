@@ -621,6 +621,10 @@ const description = "Live Stellar MLS property search for Sarasota, Longboat Key
       var f = e.target;
       if (!f || !f.matches) return;
       if (!f.matches('form.IDX-contactForm, form[action*="idxbroker.com"], form[id^="IDX-"]')) return;
+      /* Never capture a property search (basic, advanced, address, listing ID, AI Smart Search):
+         those must run. Only forms that ask for an email are lead forms. */
+      if (f.matches('.IDX-searchForm, [id*="earchForm"], [action*="/results"], [action*="ai-search"]')) return;
+      if (!f.querySelector('input[type="email"], input[name*="mail"]')) return;
       e.preventDefault(); e.stopImmediatePropagation();
       var val = function (sel) { var el = f.querySelector(sel); return el ? el.value : ''; };
       var fields = {};
