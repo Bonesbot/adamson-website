@@ -2,18 +2,18 @@
   "areaSlug": "siesta-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-01T11:49:54.911867+00:00",
+  "lastUpdated": "2026-12-02T11:53:29.815934+00:00",
   "counts": {
-    "sold": 781,
-    "pending": 43,
-    "active": 300,
+    "sold": 783,
+    "pending": 41,
+    "active": 301,
     "total": 824
   },
   "metrics": {
-    "avgPrice": "$1,338,774",
+    "avgPrice": "$1,337,372",
     "avgPricePerSqFt": "$694",
     "avgYearBuilt": 1979,
-    "avgLivingSqFt": "1,769",
+    "avgLivingSqFt": "1,768",
     "avgLotSqFt": null,
     "avgDom": 100
   },
@@ -22,23 +22,23 @@
     "maxPrice": "$26,000,000"
   },
   "active": {
-    "count": 300,
-    "medianPrice": "$1,099,500",
-    "medianPricePerSqFt": "$741",
-    "waterfrontCount": 177,
+    "count": 301,
+    "medianPrice": "$1,100,000",
+    "medianPricePerSqFt": "$737",
+    "waterfrontCount": 178,
     "newConstructionCount": 45
   },
   "sold": {
-    "count": 90,
+    "count": 88,
     "medianPrice": "$987,500",
     "medianDom": 80,
-    "saleToListRatio": "89.0%",
+    "saleToListRatio": "88.8%",
     "windowDays": 90
   },
   "monthsOfSupply": {
     "condo": 8.0,
-    "sfhVilla": 7.6,
-    "blended": 7.8,
+    "sfhVilla": 7.7,
+    "blended": 7.9,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -56,17 +56,43 @@
   "priceBands": {
     "under900k": 138,
     "band900kTo1_5m": 46,
-    "band1_5mTo3m": 52,
-    "band3mPlus": 64
+    "band1_5mTo3m": 54,
+    "band3mPlus": 63
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 300
+      "count": 301
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4706491",
+      "address": "500 VENICE LN",
+      "subdivision": "SIESTAS BAYSIDE WATERSIDE EAST",
+      "soldPrice": "$2,200,000",
+      "soldDate": "2026-12-01",
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "livingSqFt": "2,510",
+      "yearBuilt": 1972,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
+    {
+      "listingId": "A4664460",
+      "address": "225 HOURGLASS WAY #103",
+      "subdivision": "WHISPERING SANDS",
+      "soldPrice": "$500,000",
+      "soldDate": "2026-12-01",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,271",
+      "yearBuilt": 1969,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "A4700807",
       "address": "801 EDGEMERE LN",
@@ -105,32 +131,6 @@
       "yearBuilt": 1966,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4713706",
-      "address": "135 AVENIDA VENECCIA",
-      "subdivision": "MIRA MAR BEACH",
-      "soldPrice": "$4,900,000",
-      "soldDate": "2026-11-20",
-      "bedrooms": 8,
-      "bathrooms": 8.5,
-      "livingSqFt": "4,380",
-      "yearBuilt": 2024,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4700902",
-      "address": "4114 ROBERTS POINT CIR",
-      "subdivision": "ROBERTS POINT",
-      "soldPrice": "$995,000",
-      "soldDate": "2026-11-19",
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "livingSqFt": "2,165",
-      "yearBuilt": 1982,
-      "propertyType": "Residential",
-      "isWaterfront": true
     }
   ],
   "condoTiers": [
@@ -139,9 +139,9 @@
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
       "activeCount": 174,
-      "avgPrice": "$796,137",
-      "avgPricePerSqFt": "$691",
-      "avgLivingSqFt": "1,152",
+      "avgPrice": "$797,718",
+      "avgPricePerSqFt": "$687",
+      "avgLivingSqFt": "1,162",
       "avgDom": 120
     },
     {
@@ -152,17 +152,17 @@
       "avgPrice": "$1,491,112",
       "avgPricePerSqFt": "$735",
       "avgLivingSqFt": "2,084",
-      "avgDom": 145
+      "avgDom": 146
     },
     {
       "tier": "2006to2019",
       "label": "2006 \u2013 2019",
       "rangeLabel": "2006 through 2019",
       "activeCount": 6,
-      "avgPrice": "$2,689,000",
-      "avgPricePerSqFt": "$1,042",
+      "avgPrice": "$2,672,333",
+      "avgPricePerSqFt": "$1,038",
       "avgLivingSqFt": "2,557",
-      "avgDom": 89
+      "avgDom": 90
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$4,826,111",
       "avgPricePerSqFt": "$1,456",
       "avgLivingSqFt": "3,417",
-      "avgDom": 228
+      "avgDom": 229
     }
   ],
   "condoTiersScope": {
@@ -187,7 +187,7 @@
     {
       "segment": "gulf_beachfront",
       "label": "Gulf / Beachfront",
-      "activeCount": 82,
+      "activeCount": 83,
       "soldCount": 276,
       "soldMedianPricePerSqFt": "$755",
       "soldMedianPrice": "$1,000,000",
@@ -197,7 +197,7 @@
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
       "activeCount": 91,
-      "soldCount": 240,
+      "soldCount": 242,
       "soldMedianPricePerSqFt": "$582",
       "soldMedianPrice": "$1,115,000",
       "lowSample": false
@@ -231,32 +231,32 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 7.8,
+    "monthsOfSupply": 7.9,
     "monthsOfSupplyCondo": 8.0,
-    "monthsOfSupplySfhVilla": 7.6,
+    "monthsOfSupplySfhVilla": 7.7,
     "label": "buyer's market",
-    "activeCount": 300,
-    "sold365Count": 460,
-    "sold90Count": 90,
+    "activeCount": 301,
+    "sold365Count": 458,
+    "sold90Count": 88,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 238,
-      "activeCount": 103,
-      "soldMedianPrice": "$1,526,000",
-      "soldMedianPricePerSqFt": "$668"
+      "soldCount": 239,
+      "activeCount": 104,
+      "soldMedianPrice": "$1,527,000",
+      "soldMedianPricePerSqFt": "$669"
     },
     "condo": {
-      "soldCount": 543,
+      "soldCount": 544,
       "activeCount": 197,
-      "soldMedianPrice": "$795,000",
-      "soldMedianPricePerSqFt": "$628"
+      "soldMedianPrice": "$792,500",
+      "soldMedianPricePerSqFt": "$627"
     }
   },
   "boating": {
     "activeWithDock": 81,
-    "activeWaterfront": 177
+    "activeWaterfront": 178
   },
   "marketQuestions": [
     {
@@ -267,27 +267,27 @@
     {
       "facet": "balance",
       "q": "Is Siesta Key a buyer's or seller's market right now?",
-      "a": "With 300 active listings and roughly 38 closed sales a month (trailing 12 months), Siesta Key has about 7.8 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 301 active listings and roughly 38 closed sales a month (trailing 12 months), Siesta Key has about 7.9 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on Siesta Key?",
-      "a": "Single-family homes sell around $1,526,000 ($668/sq ft), while condos, villas and townhouses sell around $795,000 ($628/sq ft)."
+      "a": "Single-family homes sell around $1,527,000 ($669/sq ft), while condos, villas and townhouses sell around $792,500 ($627/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on Siesta Key?",
-      "a": "Active listings run from $225,000 to $26,000,000, with a median asking price of $1,099,500."
+      "a": "Active listings run from $225,000 to $26,000,000, with a median asking price of $1,100,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Siesta Key?",
-      "a": "Recently sold homes took a median 80 days on market and closed at 89.0% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 80 days on market and closed at 88.8% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Siesta Key homes have a dock?",
-      "a": "Of 177 active waterfront listings, 81 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 178 active waterfront listings, 81 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",

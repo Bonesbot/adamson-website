@@ -2,15 +2,15 @@
   "areaSlug": "palmer-ranch",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-01T11:49:59.891130+00:00",
+  "lastUpdated": "2026-12-02T11:53:34.492099+00:00",
   "counts": {
-    "sold": 1015,
-    "pending": 59,
-    "active": 229,
+    "sold": 1019,
+    "pending": 55,
+    "active": 232,
     "total": 1074
   },
   "metrics": {
-    "avgPrice": "$557,955",
+    "avgPrice": "$557,914",
     "avgPricePerSqFt": "$262",
     "avgYearBuilt": 2001,
     "avgLivingSqFt": "2,039",
@@ -22,51 +22,103 @@
     "maxPrice": "$3,199,000"
   },
   "active": {
-    "count": 229,
-    "medianPrice": "$430,000",
-    "medianPricePerSqFt": "$250",
+    "count": 232,
+    "medianPrice": "$432,000",
+    "medianPricePerSqFt": "$251",
     "waterfrontCount": 41,
-    "newConstructionCount": 38
+    "newConstructionCount": 39
   },
   "sold": {
-    "count": 149,
-    "medianPrice": "$475,000",
-    "medianDom": 55,
-    "saleToListRatio": "92.4%",
+    "count": 152,
+    "medianPrice": "$478,500",
+    "medianDom": 52,
+    "saleToListRatio": "92.5%",
     "windowDays": 90
   },
   "monthsOfSupply": {
     "condo": 6.2,
     "sfhVilla": 3.1,
-    "blended": 3.8,
+    "blended": 3.9,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
     "medianMonthlyAssociation": "$471",
-    "medianMonthlyCondoFee": "$560",
+    "medianMonthlyCondoFee": "$559",
     "minMonthlyCondoFee": "$211",
     "maxMonthlyCondoFee": "$1,192",
     "condoFeeRange": {
       "min": 211,
-      "median": 560,
+      "median": 559,
       "max": 1192
     }
   },
   "priceBands": {
-    "under900k": 214,
-    "band900kTo1_5m": 14,
+    "under900k": 216,
+    "band900kTo1_5m": 15,
     "band1_5mTo3m": 1,
     "band3mPlus": 0
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 229
+      "count": 232
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4708810",
+      "address": "8319 NICE WAY",
+      "subdivision": "TURTLE ROCK PRCL G",
+      "soldPrice": "$687,500",
+      "soldDate": "2026-12-01",
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "livingSqFt": "2,016",
+      "yearBuilt": 1998,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
+      "listingId": "A4708134",
+      "address": "6256 DONNINGTON CT",
+      "subdivision": "THE HAMPTONS",
+      "soldPrice": "$640,000",
+      "soldDate": "2026-12-01",
+      "bedrooms": 4,
+      "bathrooms": 2.0,
+      "livingSqFt": "2,638",
+      "yearBuilt": 1999,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
+      "listingId": "A4704810",
+      "address": "4132 BROOKPOINTE CT",
+      "subdivision": "WILLOWBROOK",
+      "soldPrice": "$599,000",
+      "soldDate": "2026-12-01",
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "livingSqFt": "2,268",
+      "yearBuilt": 2001,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
+      "listingId": "A4707854",
+      "address": "6218 DRAW LN #5 BLD",
+      "subdivision": "SUNRISE GOLF CLUB",
+      "soldPrice": "$212,500",
+      "soldDate": "2026-12-01",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,374",
+      "yearBuilt": 1974,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4706626",
       "address": "12422 WOOD FERN CT",
@@ -77,58 +129,6 @@
       "bathrooms": 2.0,
       "livingSqFt": "1,996",
       "yearBuilt": 2021,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "N6146255",
-      "address": "5941 LONG SHORE LOOP",
-      "subdivision": "SUNRISE PRESERVE",
-      "soldPrice": "$630,000",
-      "soldDate": "2026-11-30",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "2,298",
-      "yearBuilt": 2021,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "N6146299",
-      "address": "5389 CAMBIAGO ST",
-      "subdivision": "VILLAGEWALK",
-      "soldPrice": "$480,000",
-      "soldDate": "2026-11-30",
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "livingSqFt": "1,846",
-      "yearBuilt": 2004,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4706509",
-      "address": "7621 QUINTO DR",
-      "subdivision": "VILLAGEWALK",
-      "soldPrice": "$400,000",
-      "soldDate": "2026-11-30",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,693",
-      "yearBuilt": 2003,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4706954",
-      "address": "6482 APPROACH RD #34",
-      "subdivision": "WESTWOODS AT SUNRISE",
-      "soldPrice": "$215,000",
-      "soldDate": "2026-11-30",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,275",
-      "yearBuilt": 1985,
       "propertyType": "Residential",
       "isWaterfront": false
     }
@@ -142,37 +142,37 @@
       "avgPrice": "$326,874",
       "avgPricePerSqFt": "$197",
       "avgLivingSqFt": "1,654",
-      "avgDom": 124
+      "avgDom": 125
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
       "activeCount": 75,
-      "avgPrice": "$282,575",
-      "avgPricePerSqFt": "$221",
-      "avgLivingSqFt": "1,270",
+      "avgPrice": "$282,241",
+      "avgPricePerSqFt": "$222",
+      "avgLivingSqFt": "1,268",
       "avgDom": 131
     },
     {
       "tier": "2006to2019",
       "label": "2006 \u2013 2019",
       "rangeLabel": "2006 through 2019",
-      "activeCount": 10,
-      "avgPrice": "$400,870",
-      "avgPricePerSqFt": "$243",
-      "avgLivingSqFt": "1,663",
-      "avgDom": 62
+      "activeCount": 11,
+      "avgPrice": "$403,518",
+      "avgPricePerSqFt": "$242",
+      "avgLivingSqFt": "1,680",
+      "avgDom": 58
     },
     {
       "tier": "2020plus",
       "label": "2020 & Newer",
       "rangeLabel": "2020 or newer",
       "activeCount": 14,
-      "avgPrice": "$394,625",
+      "avgPrice": "$393,769",
       "avgPricePerSqFt": "$247",
       "avgLivingSqFt": "1,597",
-      "avgDom": 61
+      "avgDom": 62
     }
   ],
   "condoTiersScope": {
@@ -196,9 +196,9 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 47,
-      "soldCount": 233,
-      "soldMedianPricePerSqFt": "$259",
+      "activeCount": 48,
+      "soldCount": 235,
+      "soldMedianPricePerSqFt": "$258",
       "soldMedianPrice": "$475,000",
       "lowSample": false
     },
@@ -214,33 +214,33 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 141,
-      "soldCount": 563,
+      "activeCount": 143,
+      "soldCount": 565,
       "soldMedianPricePerSqFt": "$243",
-      "soldMedianPrice": "$435,000",
+      "soldMedianPrice": "$440,000",
       "lowSample": false
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 3.8,
+    "monthsOfSupply": 3.9,
     "monthsOfSupplyCondo": 6.2,
     "monthsOfSupplySfhVilla": 3.1,
     "label": "seller's market",
-    "activeCount": 229,
-    "sold365Count": 716,
-    "sold90Count": 149,
+    "activeCount": 232,
+    "sold365Count": 718,
+    "sold90Count": 152,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 576,
-      "activeCount": 95,
+      "soldCount": 579,
+      "activeCount": 97,
       "soldMedianPrice": "$650,000",
       "soldMedianPricePerSqFt": "$289"
     },
     "condo": {
-      "soldCount": 439,
-      "activeCount": 134,
+      "soldCount": 440,
+      "activeCount": 135,
       "soldMedianPrice": "$325,000",
       "soldMedianPricePerSqFt": "$211"
     }
@@ -253,7 +253,7 @@
     {
       "facet": "balance",
       "q": "Is Palmer Ranch a buyer's or seller's market right now?",
-      "a": "With 229 active listings and roughly 60 closed sales a month (trailing 12 months), Palmer Ranch has about 3.8 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 232 active listings and roughly 60 closed sales a month (trailing 12 months), Palmer Ranch has about 3.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -263,12 +263,12 @@
     {
       "facet": "range",
       "q": "What's the price range on Palmer Ranch?",
-      "a": "Active listings run from $110,000 to $3,199,000, with a median asking price of $430,000."
+      "a": "Active listings run from $110,000 to $3,199,000, with a median asking price of $432,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Palmer Ranch?",
-      "a": "Recently sold homes took a median 55 days on market and closed at 92.4% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 52 days on market and closed at 92.5% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
@@ -278,7 +278,7 @@
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on Palmer Ranch?",
-      "a": "The median monthly condo fee is $560 and the median monthly association fee is $471."
+      "a": "The median monthly condo fee is $559 and the median monthly association fee is $471."
     }
   ],
   "costBreakdown90": null
