@@ -297,6 +297,51 @@ const description = "Live Stellar MLS property search for Sarasota, Longboat Key
   .idx-cta-panel--below { margin-top:1.5rem; }
   .idx-wrapper-shell button.idx-fields-toggle { display:block; width:100%; text-align:center; margin:1rem 0; padding:.7rem; border:1px dashed rgba(10,37,64,.35) !important; border-radius:10px !important; background-color:#fff !important; color:var(--color-cbgl-blue,#0a2540) !important; font-weight:600; cursor:pointer; }
   .idx-wrapper-shell button.idx-fields-toggle:hover { background-color:#f6f1e4 !important; }
+
+  /* ---- Precision Listings details template: phone layout (2026-12-02) ---- */
+  @media (max-width: 767px) {
+    /* Address header: scroll with the page (sticky version covered the site nav) */
+    #IDX-main.IDX-category-details #IDX-detailsHeader { position: static !important; }
+    /* Main photo: arrows + counter added by the script below (the template's own slider is desktop-only) */
+    #IDX-main.IDX-category-details #IDX-primaryPhotoStatic { position: relative; }
+    #IDX-main.IDX-category-details #IDX-primaryPhotoStatic img { display: block; width: 100%; }
+    #IDX-main.IDX-category-details .ag-photo-nav {
+      position: absolute; top: 50%; transform: translateY(-50%); z-index: 5;
+      width: 40px; height: 40px; border: 0; border-radius: 50%; padding: 0;
+      background: rgba(0,0,0,.72) !important; background-color: rgba(0,0,0,.72) !important; border: 0 !important; display: flex; align-items: center; justify-content: center; cursor: pointer;
+    }
+    #IDX-main.IDX-category-details .ag-photo-nav--prev { left: 8px; }
+    #IDX-main.IDX-category-details .ag-photo-nav--next { right: 8px; }
+    #IDX-main.IDX-category-details .ag-photo-nav::after {
+      content: ""; display: block; width: 10px; height: 10px;
+      border-top: 2.5px solid #fff; border-right: 2.5px solid #fff;
+    }
+    #IDX-main.IDX-category-details .ag-photo-nav--prev::after { transform: rotate(-135deg); margin-left: 4px; }
+    #IDX-main.IDX-category-details .ag-photo-nav--next::after { transform: rotate(45deg); margin-right: 4px; }
+    #IDX-main.IDX-category-details .ag-photo-count {
+      position: absolute; right: 8px; bottom: 8px; z-index: 5; background: rgba(0,0,0,.72); color: #fff;
+      font-size: 12px; line-height: 1; padding: 5px 8px; border-radius: 3px;
+    }
+    /* Photos / Tour: two equal black buttons */
+    #IDX-main.IDX-category-details #IDX-detailsSlidesActions { background: none !important; padding: 8px 0 0 !important; }
+    #IDX-main.IDX-category-details #IDX-detailsSlidesActions .IDX-inline-buttons { display: flex !important; gap: 8px; }
+    #IDX-main.IDX-category-details #IDX-detailsSlidesActions .IDX-tooltip-wrapper { flex: 1 1 0; min-width: 0; }
+    #IDX-main.IDX-category-details #IDX-detailsSlidesActions .IDX-btn {
+      display: flex !important; align-items: center; justify-content: center; width: 100% !important;
+      background: #0a0a0a !important; color: #fff !important; padding: 14px 8px !important; margin: 0 !important; text-align: center;
+    }
+    #IDX-main.IDX-category-details #IDX-detailsSlidesActions .IDX-sr-only-mobile { position: static !important; width: auto !important; height: auto !important; clip: auto !important; overflow: visible !important; margin: 0 !important; }
+    /* Contact button: centered label */
+    #IDX-main.IDX-category-details #IDX-detailsContactLink { display: flex !important; align-items: center; justify-content: center; width: 100%; text-align: center; padding: 14px 20px !important; }
+    #IDX-main.IDX-category-details #IDX-detailsContactLink { justify-content: center !important; position: relative; }
+    #IDX-main.IDX-category-details #IDX-detailsContactLink span { flex: 0 0 auto; text-align: center; }
+    #IDX-main.IDX-category-details #IDX-detailsContactLink::after { position: absolute; right: 18px; }
+    /* Bottom action bar: both buttons fit */
+    #IDX-main.IDX-category-details #IDX-detailsHeaderActions .IDX-inline-buttons { display: flex !important; }
+    #IDX-main.IDX-category-details #IDX-detailsHeaderActions .IDX-btn { flex: 1 1 0; min-width: 0; font-size: 12px !important; letter-spacing: .06em; padding: 14px 6px !important; white-space: nowrap; display: flex !important; align-items: center; justify-content: center; }
+    /* Audio buttons: room for the play icon */
+    #IDX-main.IDX-category-details #audioStreamPlayer .eng-play, #IDX-main.IDX-category-details #audioStreamPlayer .esp-play { padding-right: 26px !important; }
+  }
 </style>
 <script is:inline>
   // IDX photo gallery: "Return to Previous Page" is an empty link that relies on history.
@@ -539,5 +584,54 @@ const description = "Live Stellar MLS property search for Sarasota, Longboat Key
     }, true);
 
     run(); setTimeout(run, 1200); setTimeout(run, 3000);
+  })();
+</script>
+
+<script is:inline>
+  (function () {
+    // Mobile photo arrows for the Precision Listings details page. The template only starts its
+    // slider on wider screens, so on phones step the main photo through the listing's photo list.
+    function init() {
+      if (!window.matchMedia('(max-width: 767px)').matches) return;
+      var box = document.querySelector('#IDX-primaryPhotoStatic');
+      var img = box && box.querySelector('img');
+      if (!img || box.querySelector('.ag-photo-nav')) return;
+      if (document.querySelector('#IDX-primaryPhoto .swiper-slide-active')) return;
+      var urls = [].map.call(document.querySelectorAll('#IDX-primaryPhoto .swiper-slide img'), function (i) {
+        return (i.getAttribute('data-src') || i.getAttribute('src') || '').trim();
+      }).filter(Boolean);
+      if (urls.length < 2) return;
+      var n = 0;
+      var count = document.createElement('div');
+      count.className = 'ag-photo-count';
+      function show(k) {
+        n = (k + urls.length) % urls.length;
+        img.src = urls[n];
+        count.textContent = (n + 1) + ' / ' + urls.length;
+        new Image().src = urls[(n + 1) % urls.length];
+      }
+      function btn(dir, label) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'ag-photo-nav ag-photo-nav--' + dir;
+        b.setAttribute('aria-label', label);
+        b.addEventListener('click', function (e) { e.preventDefault(); show(n + (dir === 'next' ? 1 : -1)); });
+        box.appendChild(b);
+      }
+      btn('prev', 'Previous photo');
+      btn('next', 'Next photo');
+      box.appendChild(count);
+      count.textContent = '1 / ' + urls.length;
+      var x0 = null;
+      box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      box.addEventListener('touchend', function (e) {
+        if (x0 === null) return;
+        var dx = e.changedTouches[0].clientX - x0; x0 = null;
+        if (Math.abs(dx) > 40) show(n + (dx < 0 ? 1 : -1));
+      }, { passive: true });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+    window.addEventListener('load', init);
+    setTimeout(init, 1500);
   })();
 </script>
