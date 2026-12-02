@@ -405,6 +405,13 @@ const description = "Live Stellar MLS property search for Sarasota, Longboat Key
     #IDX-main.IDX-category-details #IDX-detailsContactInformation.ag-has-quick .IDX-detailsContactInformation__agentInfo > div:not(.IDX-contact__agentEmail):not(.ag-quick) { display: none !important; }
     #IDX-main.IDX-category-details #IDX-detailsContactInformation.ag-has-quick .ag-quick__num { font-size: 15px; color: #4a5560; margin: 2px 0 0; }
   }
+
+  /* ---- Details page, desktop agent block beside the photo (2026-12-02) ---- */
+  #IDX-main.IDX-category-details #IDX-contactInfo.ag-agent { text-align: left; font-size: 16px; line-height: 1.5; color: #1f2933; }
+  #IDX-main.IDX-category-details .ag-agent__name { font-family: "Playfair Display", Georgia, serif; font-size: 22px; font-weight: 600; line-height: 1.25; color: var(--color-cbgl-blue, #0a2540); margin: 0 0 6px; }
+  #IDX-main.IDX-category-details .ag-agent__line a { color: var(--color-cbgl-blue, #0a2540); font-weight: 600; text-decoration: underline; }
+  #IDX-main.IDX-category-details .ag-agent__office { margin-top: 12px; color: #4a5560; }
+  #IDX-main.IDX-category-details .ag-agent__office strong { display: block; color: #1f2933; font-weight: 600; }
 </style>
 <script is:inline>
   // IDX photo gallery: "Return to Previous Page" is an empty link that relies on history.
@@ -870,6 +877,40 @@ const description = "Live Stellar MLS property search for Sarasota, Longboat Key
       info.insertBefore(num, row);
       if (!mail) row.style.gridTemplateColumns = 'repeat(2, minmax(0, 1fr))';
       box.classList.add('ag-has-quick');
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+    window.addEventListener('load', init);
+    setTimeout(init, 1700); setTimeout(init, 3400);
+  })();
+</script>
+
+<script is:inline>
+  (function () {
+    // Details page (desktop): rebuild the agent block beside the photo as
+    // name / email / phone, then the brokerage and its address on two lines.
+    var NAME = 'Ryan Adamson, PA', OFFICE = 'Coldwell Banker Realty';
+    function init() {
+      var box = document.querySelector('#IDX-main.IDX-category-details #IDX-contactInfo');
+      if (!box || box.classList.contains('ag-agent')) return;
+      var mail = box.querySelector('a[href^="mailto:"]');
+      if (box.querySelector('a[href*="email-protection"]')) return; // email not decoded yet, retry later
+      var tel = box.querySelector('a[href^="tel:"]');
+      var lines = [], on = false;
+      [].forEach.call(box.childNodes, function (n) {
+        if (n.nodeType === 1 && /^\s*Address:/i.test(n.textContent)) { on = true; return; }
+        if (n.nodeType === 1 && /^\s*Phone:/i.test(n.textContent)) { on = false; return; }
+        if (on && n.nodeType === 3) {
+          var t = n.textContent.replace(/\s+/g, ' ').trim();
+          if (t && !/^united states$/i.test(t)) lines.push(t);
+        }
+      });
+      var esc = function (s) { return String(s).replace(/[<>&"]/g, ''); };
+      var html = '<div class="ag-agent__name">' + NAME + '</div>';
+      if (mail) html += '<div class="ag-agent__line"><a href="' + mail.getAttribute('href').replace(/"/g, '%22') + '">' + esc(mail.textContent.trim()) + '</a></div>';
+      if (tel) html += '<div class="ag-agent__line"><a href="' + tel.getAttribute('href').replace(/"/g, '') + '">' + esc(tel.textContent.trim()) + '</a></div>';
+      html += '<div class="ag-agent__office"><strong>' + OFFICE + '</strong>' + lines.slice(0, 2).map(esc).join('<br>') + '</div>';
+      box.innerHTML = html;
+      box.classList.add('ag-agent');
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
     window.addEventListener('load', init);
