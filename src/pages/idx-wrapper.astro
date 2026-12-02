@@ -367,6 +367,25 @@ const description = "Live Stellar MLS property search for Sarasota, Longboat Key
   /* "Map" under the description is a plain link, not a gold button */
   .idx-wrapper-shell button#IDX-detailsDescriptionActionsMap,
   .idx-wrapper-shell button#IDX-detailsDescriptionActionsMap:hover { background: none !important; background-color: transparent !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; color: inherit !important; padding: 0 !important; font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer; }
+
+  /* ---- Details page, round 3 (2026-12-02): dues + subdivision share a row, audio below the photo, edge-to-edge photo on phones ---- */
+  #IDX-main.IDX-category-details .ag-summary__facts { grid-template-columns: max-content minmax(0, 1fr) minmax(0, 1fr); column-gap: 22px; }
+  #IDX-main.IDX-category-details .ag-summary__label { white-space: nowrap; }
+  #IDX-main.IDX-category-details .ag-summary__fact--dues { grid-column: 1 / 2; }
+  #IDX-main.IDX-category-details .ag-summary__fact--sub { grid-column: 2 / -1; }
+  #IDX-main.IDX-category-details .ag-audio-moved { margin: 14px 0 4px; }
+  @media (max-width: 767px) {
+    #IDX-main.IDX-category-details .ag-summary { margin-bottom: 4px; }
+    .idx-wrapper-section .container:has(#IDX-main.IDX-category-details) { padding-left: 0 !important; padding-right: 0 !important; }
+    .idx-wrapper-shell:has(#IDX-main.IDX-category-details) { border-radius: 0 !important; }
+    #IDX-main.IDX-category-details #IDX-detailsPageContainer { overflow: visible !important; }
+    #IDX-main.IDX-category-details #IDX-primaryPhoto { margin-left: -16px !important; margin-right: -16px !important; width: calc(100% + 32px) !important; max-width: none !important; }
+    #IDX-main.IDX-category-details #IDX-primaryPhotoStatic img { width: 100% !important; max-width: none !important; height: auto !important; }
+  }
+  @media (min-width: 768px) {
+    #IDX-main.IDX-category-details .ag-summary__facts { grid-template-columns: repeat(5, auto); column-gap: 34px; }
+    #IDX-main.IDX-category-details .ag-summary__fact--dues, #IDX-main.IDX-category-details .ag-summary__fact--sub { grid-column: auto; }
+  }
 </style>
 <script is:inline>
   // IDX photo gallery: "Return to Previous Page" is an empty link that relies on history.
@@ -722,5 +741,37 @@ const description = "Live Stellar MLS property search for Sarasota, Longboat Key
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
     window.addEventListener('load', init);
     setTimeout(init, 1500);
+  })();
+</script>
+
+<script is:inline>
+  (function () {
+    // Details page: tag the dues / subdivision facts so they share a row, and move the
+    // audio description buttons from above the photo to below the photo buttons.
+    function init() {
+      var facts = document.querySelectorAll('#IDX-main.IDX-category-details .ag-summary__fact');
+      var dues = null, sub = null;
+      [].forEach.call(facts, function (f) {
+        var l = f.querySelector('.ag-summary__label');
+        var t = l ? l.textContent.trim().toLowerCase() : '';
+        if (t === 'monthly dues') dues = f;
+        if (t === 'subdivision') sub = f;
+      });
+      if (dues && sub) {
+        dues.classList.remove('ag-summary__fact--wide'); dues.classList.add('ag-summary__fact--dues');
+        sub.classList.remove('ag-summary__fact--wide'); sub.classList.add('ag-summary__fact--sub');
+      }
+      var audio = document.querySelector('#IDX-main.IDX-category-details #audioStreamPlayer');
+      var after = document.querySelector('#IDX-main.IDX-category-details #IDX-detailsSlidesActions');
+      if (audio && after && !audio.classList.contains('ag-audio-moved')) {
+        var ctr = document.getElementById('audioStreamPlayer_audioCtr');
+        after.parentNode.insertBefore(audio, after.nextSibling);
+        if (ctr) audio.parentNode.insertBefore(ctr, audio);
+        audio.classList.add('ag-audio-moved');
+      }
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+    window.addEventListener('load', init);
+    setTimeout(init, 1600); setTimeout(init, 3200);
   })();
 </script>
