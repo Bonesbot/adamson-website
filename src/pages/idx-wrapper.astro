@@ -342,6 +342,31 @@ const description = "Live Stellar MLS property search for Sarasota, Longboat Key
     /* Audio buttons: room for the play icon */
     #IDX-main.IDX-category-details #audioStreamPlayer .eng-play, #IDX-main.IDX-category-details #audioStreamPlayer .esp-play { padding-right: 26px !important; }
   }
+
+  /* ---- Details page: quick summary above the photos (2026-12-02) ---- */
+  #IDX-main.IDX-category-details #IDX-detailsHeader.ag-has-summary #IDX-detailsAddressStreet,
+  #IDX-main.IDX-category-details #IDX-detailsHeader.ag-has-summary #IDX-detailsAddressRegion { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  #IDX-main.IDX-category-details .ag-summary { text-align: left; color: #1f2933; margin: 0 0 14px; }
+  #IDX-main.IDX-category-details .ag-summary__city, #IDX-main.IDX-category-details .ag-summary__value, #IDX-main.IDX-category-details .ag-summary__value small { text-transform: none; letter-spacing: 0; }
+  #IDX-main.IDX-category-details .ag-summary__addr { font-family: "Playfair Display", Georgia, serif; font-size: 26px; line-height: 1.2; font-weight: 600; color: var(--color-cbgl-blue, #0a2540); margin: 0; text-transform: none; letter-spacing: 0; }
+  #IDX-main.IDX-category-details .ag-summary__city { font-size: 17px; line-height: 1.35; color: #4a5560; margin: 4px 0 0; }
+  #IDX-main.IDX-category-details .ag-summary__price { font-size: 30px; line-height: 1.15; font-weight: 700; color: #111; margin: 12px 0 0; }
+  #IDX-main.IDX-category-details .ag-summary__facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 14px; margin: 14px 0 0; padding: 14px 0 0; border-top: 1px solid #d9dde2; }
+  #IDX-main.IDX-category-details .ag-summary__fact { min-width: 0; }
+  #IDX-main.IDX-category-details .ag-summary__fact--wide { grid-column: 1 / -1; }
+  #IDX-main.IDX-category-details .ag-summary__label { display: block; font-size: 13px; line-height: 1.2; letter-spacing: .06em; text-transform: uppercase; color: #5b6670; }
+  #IDX-main.IDX-category-details .ag-summary__value { display: block; font-size: 20px; line-height: 1.25; font-weight: 600; color: #111; margin-top: 2px; }
+  #IDX-main.IDX-category-details .ag-summary__value small { font-size: 15px; font-weight: 400; color: #4a5560; }
+  @media (min-width: 768px) {
+    #IDX-main.IDX-category-details .ag-summary__addr { font-size: 30px; }
+    #IDX-main.IDX-category-details .ag-summary__facts { grid-template-columns: repeat(5, auto); justify-content: start; gap: 10px 34px; }
+    #IDX-main.IDX-category-details .ag-summary__fact--wide { grid-column: auto; }
+    #IDX-main.IDX-category-details .ag-summary__label, #IDX-main.IDX-category-details .ag-summary__value { white-space: nowrap; }
+    #IDX-main.IDX-category-details .ag-summary { overflow: visible; }
+  }
+  /* "Map" under the description is a plain link, not a gold button */
+  .idx-wrapper-shell button#IDX-detailsDescriptionActionsMap,
+  .idx-wrapper-shell button#IDX-detailsDescriptionActionsMap:hover { background: none !important; background-color: transparent !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; color: inherit !important; padding: 0 !important; font: inherit; font-weight: 600; text-decoration: underline; cursor: pointer; }
 </style>
 <script is:inline>
   // IDX photo gallery: "Return to Previous Page" is an empty link that relies on history.
@@ -629,6 +654,70 @@ const description = "Live Stellar MLS property search for Sarasota, Longboat Key
         var dx = e.changedTouches[0].clientX - x0; x0 = null;
         if (Math.abs(dx) > 40) show(n + (dx < 0 ? 1 : -1));
       }, { passive: true });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+    window.addEventListener('load', init);
+    setTimeout(init, 1500);
+  })();
+</script>
+
+<script is:inline>
+  (function () {
+    // Details page: a large, plain summary above the photos (address, price, beds, baths,
+    // size, subdivision, monthly dues), read from the fields already on the page.
+    function field(label) {
+      var els = document.querySelectorAll('#IDX-main .IDX-field');
+      for (var i = 0; i < els.length; i++) {
+        var l = els[i].querySelector('.IDX-label'), t = els[i].querySelector('.IDX-text');
+        if (l && t && l.textContent.replace(/\s+/g, ' ').trim().toLowerCase() === label) {
+          var v = t.textContent.replace(/\s+/g, ' ').trim();
+          if (v) return v;
+        }
+      }
+      return '';
+    }
+    function money(v) {
+      var n = parseFloat(String(v).replace(/[^0-9.]/g, ''));
+      return n > 0 ? '$' + Math.round(n).toLocaleString('en-US') : '';
+    }
+    function init() {
+      var hdr = document.querySelector('#IDX-main.IDX-category-details #IDX-detailsHeader');
+      var street = hdr && hdr.querySelector('#IDX-detailsAddressStreet');
+      var region = hdr && hdr.querySelector('#IDX-detailsAddressRegion');
+      if (!street || !region || hdr.querySelector('.ag-summary')) return;
+      var txt = function (el) { return el.textContent.replace(/\s+/g, ' ').trim(); };
+      var parts = [], cur = '';
+      [].forEach.call(region.childNodes, function (n) {
+        if (n.nodeType === 1 && /divider/.test(n.className || '')) { parts.push(cur); cur = ''; }
+        else cur += n.textContent;
+      });
+      parts.push(cur);
+      parts = parts.map(function (s) { return s.replace(/\s+/g, ' ').trim(); });
+      var city = parts[0] || '', price = '';
+      parts.forEach(function (s) { if (/^\$/.test(s)) price = s; });
+      var beds = field('bedrooms'), baths = field('total baths'), sqft = field('sqft');
+      var sub = field('subdivision'), dues = money(field('total monthly fees'));
+      var facts = [];
+      if (beds) facts.push(['Bedrooms', beds]);
+      if (baths) facts.push(['Baths', baths]);
+      if (sqft) facts.push(['Sq Ft', sqft]);
+      if (dues) facts.push(['Monthly Dues', dues + '<small> /mo</small>', true]);
+      if (sub) facts.push(['Subdivision', sub.replace(/[<>&]/g, ''), true]);
+      var esc = function (s) { return String(s).replace(/[<>&]/g, ''); };
+      var html = '<p class="ag-summary__addr">' + esc(txt(street)) + '</p>' +
+        (city ? '<p class="ag-summary__city">' + esc(city) + '</p>' : '') +
+        (price ? '<p class="ag-summary__price">' + esc(price) + '</p>' : '');
+      if (facts.length) {
+        html += '<div class="ag-summary__facts">' + facts.map(function (f) {
+          return '<div class="ag-summary__fact' + (f[2] ? ' ag-summary__fact--wide' : '') + '"><span class="ag-summary__label">' + f[0] +
+            '</span><span class="ag-summary__value">' + (f[0] === 'Monthly Dues' ? f[1] : esc(f[1])) + '</span></div>';
+        }).join('') + '</div>';
+      }
+      var box = document.createElement('div');
+      box.className = 'ag-summary';
+      box.innerHTML = html;
+      street.parentNode.insertBefore(box, street);
+      hdr.classList.add('ag-has-summary');
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
     window.addEventListener('load', init);
