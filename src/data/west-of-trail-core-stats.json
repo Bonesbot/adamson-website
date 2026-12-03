@@ -2,18 +2,18 @@
   "areaSlug": "west-of-trail-core",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-02T11:53:31.385665+00:00",
+  "lastUpdated": "2026-12-03T12:10:02.955444+00:00",
   "counts": {
-    "sold": 296,
-    "pending": 18,
-    "active": 110,
-    "total": 314
+    "sold": 297,
+    "pending": 16,
+    "active": 113,
+    "total": 313
   },
   "metrics": {
-    "avgPrice": "$2,089,550",
-    "avgPricePerSqFt": "$660",
+    "avgPrice": "$2,093,849",
+    "avgPricePerSqFt": "$661",
     "avgYearBuilt": 1982,
-    "avgLivingSqFt": "2,746",
+    "avgLivingSqFt": "2,748",
     "avgLotSqFt": null,
     "avgDom": 106
   },
@@ -22,23 +22,23 @@
     "maxPrice": "$28,000,000"
   },
   "active": {
-    "count": 110,
-    "medianPrice": "$2,347,000",
-    "medianPricePerSqFt": "$792",
+    "count": 113,
+    "medianPrice": "$2,395,000",
+    "medianPricePerSqFt": "$793",
     "waterfrontCount": 25,
-    "newConstructionCount": 31
+    "newConstructionCount": 32
   },
   "sold": {
     "count": 46,
     "medianPrice": "$1,800,000",
     "medianDom": 51,
-    "saleToListRatio": "88.0%",
+    "saleToListRatio": "88.3%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 5.6,
-    "sfhVilla": 6.2,
-    "blended": 6.2,
+    "condo": 6.0,
+    "sfhVilla": 6.4,
+    "blended": 6.4,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,19 +54,32 @@
     }
   },
   "priceBands": {
-    "under900k": 25,
+    "under900k": 26,
     "band900kTo1_5m": 14,
     "band1_5mTo3m": 23,
-    "band3mPlus": 48
+    "band3mPlus": 50
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 110
+      "count": 113
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4704619",
+      "address": "1960 BOYCE ST",
+      "subdivision": "HARTSDALE",
+      "soldPrice": "$3,650,000",
+      "soldDate": "2026-12-02",
+      "bedrooms": 4,
+      "bathrooms": 4.5,
+      "livingSqFt": "3,674",
+      "yearBuilt": 2023,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "TB8494655",
       "address": "3700 S OSPREY AVE #205",
@@ -118,19 +131,6 @@
       "yearBuilt": 1995,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4688029",
-      "address": "1714 WALDEMERE ST",
-      "subdivision": "HUDSON BAYOU",
-      "soldPrice": "$1,450,000",
-      "soldDate": "2026-11-17",
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "livingSqFt": "2,003",
-      "yearBuilt": 2000,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -142,7 +142,7 @@
       "avgPrice": "$483,429",
       "avgPricePerSqFt": "$392",
       "avgLivingSqFt": "1,215",
-      "avgDom": 130
+      "avgDom": 131
     },
     {
       "tier": "1990to2005",
@@ -214,29 +214,29 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 84,
-      "soldCount": 248,
-      "soldMedianPricePerSqFt": "$575",
-      "soldMedianPrice": "$1,480,000",
+      "activeCount": 87,
+      "soldCount": 249,
+      "soldMedianPricePerSqFt": "$577",
+      "soldMedianPrice": "$1,485,000",
       "lowSample": false
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 6.2,
-    "monthsOfSupplyCondo": 5.6,
-    "monthsOfSupplySfhVilla": 6.2,
+    "monthsOfSupply": 6.4,
+    "monthsOfSupplyCondo": 6.0,
+    "monthsOfSupplySfhVilla": 6.4,
     "label": "balanced market",
-    "activeCount": 110,
-    "sold365Count": 213,
+    "activeCount": 113,
+    "sold365Count": 212,
     "sold90Count": 46,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 274,
-      "activeCount": 103,
-      "soldMedianPrice": "$1,607,500",
-      "soldMedianPricePerSqFt": "$645"
+      "soldCount": 275,
+      "activeCount": 106,
+      "soldMedianPrice": "$1,615,000",
+      "soldMedianPricePerSqFt": "$646"
     },
     "condo": {
       "soldCount": 22,
@@ -253,22 +253,22 @@
     {
       "facet": "balance",
       "q": "Is West Of Trail Core a buyer's or seller's market right now?",
-      "a": "With 110 active listings and roughly 18 closed sales a month (trailing 12 months), West Of Trail Core has about 6.2 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 113 active listings and roughly 18 closed sales a month (trailing 12 months), West Of Trail Core has about 6.4 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on West Of Trail Core?",
-      "a": "Single-family homes sell around $1,607,500 ($645/sq ft), while condos, villas and townhouses sell around $313,000 ($306/sq ft)."
+      "a": "Single-family homes sell around $1,615,000 ($646/sq ft), while condos, villas and townhouses sell around $313,000 ($306/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on West Of Trail Core?",
-      "a": "Active listings run from $1,000 to $28,000,000, with a median asking price of $2,347,000."
+      "a": "Active listings run from $1,000 to $28,000,000, with a median asking price of $2,395,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on West Of Trail Core?",
-      "a": "Recently sold homes took a median 51 days on market and closed at 88.0% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 51 days on market and closed at 88.3% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",

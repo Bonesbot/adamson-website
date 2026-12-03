@@ -2,15 +2,15 @@
   "areaSlug": "siesta-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-02T11:53:29.815934+00:00",
+  "lastUpdated": "2026-12-03T12:10:01.310135+00:00",
   "counts": {
-    "sold": 783,
-    "pending": 41,
+    "sold": 785,
+    "pending": 39,
     "active": 301,
     "total": 824
   },
   "metrics": {
-    "avgPrice": "$1,337,372",
+    "avgPrice": "$1,337,289",
     "avgPricePerSqFt": "$694",
     "avgYearBuilt": 1979,
     "avgLivingSqFt": "1,768",
@@ -23,21 +23,21 @@
   },
   "active": {
     "count": 301,
-    "medianPrice": "$1,100,000",
-    "medianPricePerSqFt": "$737",
+    "medianPrice": "$1,099,000",
+    "medianPricePerSqFt": "$726",
     "waterfrontCount": 178,
-    "newConstructionCount": 45
+    "newConstructionCount": 44
   },
   "sold": {
     "count": 88,
     "medianPrice": "$987,500",
-    "medianDom": 80,
-    "saleToListRatio": "88.8%",
+    "medianDom": 78,
+    "saleToListRatio": "89.3%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 8.0,
-    "sfhVilla": 7.7,
+    "condo": 8.1,
+    "sfhVilla": 7.6,
     "blended": 7.9,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
@@ -54,10 +54,10 @@
     }
   },
   "priceBands": {
-    "under900k": 138,
+    "under900k": 139,
     "band900kTo1_5m": 46,
     "band1_5mTo3m": 54,
-    "band3mPlus": 63
+    "band3mPlus": 62
   },
   "propertyTypes": [
     {
@@ -67,6 +67,19 @@
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4708261",
+      "address": "4822 OCEAN BLVD #8B",
+      "subdivision": "SIESTA TOWERS",
+      "soldPrice": "$610,000",
+      "soldDate": "2026-12-02",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,435",
+      "yearBuilt": 1973,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "A4706491",
       "address": "500 VENICE LN",
@@ -94,6 +107,19 @@
       "isWaterfront": true
     },
     {
+      "listingId": "A4702254",
+      "address": "6006 MIDNIGHT PASS RD #60",
+      "subdivision": "CASA MAR",
+      "soldPrice": "$450,000",
+      "soldDate": "2026-11-30",
+      "bedrooms": 1,
+      "bathrooms": 1.0,
+      "livingSqFt": "708",
+      "yearBuilt": 1960,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
       "listingId": "A4700807",
       "address": "801 EDGEMERE LN",
       "subdivision": "SIESTA BEACH",
@@ -105,32 +131,6 @@
       "yearBuilt": 1969,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4651929",
-      "address": "6713 MIDNIGHT PASS RD #4",
-      "subdivision": "CASA SIESTA",
-      "soldPrice": "$305,000",
-      "soldDate": "2026-11-24",
-      "bedrooms": 1,
-      "bathrooms": 1.0,
-      "livingSqFt": "598",
-      "yearBuilt": 1974,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4699270",
-      "address": "5451 SHADOW LAWN DR",
-      "subdivision": "SIESTA ISLES",
-      "soldPrice": "$740,000",
-      "soldDate": "2026-11-23",
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "livingSqFt": "2,172",
-      "yearBuilt": 1966,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,11 +138,11 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 174,
-      "avgPrice": "$797,718",
+      "activeCount": 175,
+      "avgPrice": "$795,211",
       "avgPricePerSqFt": "$687",
-      "avgLivingSqFt": "1,162",
-      "avgDom": 120
+      "avgLivingSqFt": "1,159",
+      "avgDom": 121
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$1,491,112",
       "avgPricePerSqFt": "$735",
       "avgLivingSqFt": "2,084",
-      "avgDom": 146
+      "avgDom": 147
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$2,672,333",
       "avgPricePerSqFt": "$1,038",
       "avgLivingSqFt": "2,557",
-      "avgDom": 90
+      "avgDom": 91
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$4,826,111",
       "avgPricePerSqFt": "$1,456",
       "avgLivingSqFt": "3,417",
-      "avgDom": 229
+      "avgDom": 230
     }
   ],
   "condoTiersScope": {
@@ -188,8 +188,8 @@
       "segment": "gulf_beachfront",
       "label": "Gulf / Beachfront",
       "activeCount": 83,
-      "soldCount": 276,
-      "soldMedianPricePerSqFt": "$755",
+      "soldCount": 277,
+      "soldMedianPricePerSqFt": "$753",
       "soldMedianPrice": "$1,000,000",
       "lowSample": false
     },
@@ -224,33 +224,33 @@
       "segment": "none",
       "label": "No water",
       "activeCount": 75,
-      "soldCount": 154,
-      "soldMedianPricePerSqFt": "$575",
-      "soldMedianPrice": "$773,125",
+      "soldCount": 155,
+      "soldMedianPricePerSqFt": "$576",
+      "soldMedianPrice": "$771,250",
       "lowSample": false
     }
   ],
   "marketBalance": {
     "monthsOfSupply": 7.9,
-    "monthsOfSupplyCondo": 8.0,
-    "monthsOfSupplySfhVilla": 7.7,
+    "monthsOfSupplyCondo": 8.1,
+    "monthsOfSupplySfhVilla": 7.6,
     "label": "buyer's market",
     "activeCount": 301,
-    "sold365Count": 458,
+    "sold365Count": 457,
     "sold90Count": 88,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 239,
-      "activeCount": 104,
+      "activeCount": 103,
       "soldMedianPrice": "$1,527,000",
       "soldMedianPricePerSqFt": "$669"
     },
     "condo": {
-      "soldCount": 544,
-      "activeCount": 197,
-      "soldMedianPrice": "$792,500",
+      "soldCount": 546,
+      "activeCount": 198,
+      "soldMedianPrice": "$790,000",
       "soldMedianPricePerSqFt": "$627"
     }
   },
@@ -262,7 +262,7 @@
     {
       "facet": "waterfront",
       "q": "How much more does beachfront cost than bayfront on Siesta Key?",
-      "a": "Gulf-front / beachfront homes sell at a median $755 per sq ft versus $582 for bay- or canal-front \u2014 about a 30% waterfront premium (Stellar MLS, recent closed sales)."
+      "a": "Gulf-front / beachfront homes sell at a median $753 per sq ft versus $582 for bay- or canal-front \u2014 about a 29% waterfront premium (Stellar MLS, recent closed sales)."
     },
     {
       "facet": "balance",
@@ -272,17 +272,17 @@
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on Siesta Key?",
-      "a": "Single-family homes sell around $1,527,000 ($669/sq ft), while condos, villas and townhouses sell around $792,500 ($627/sq ft)."
+      "a": "Single-family homes sell around $1,527,000 ($669/sq ft), while condos, villas and townhouses sell around $790,000 ($627/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on Siesta Key?",
-      "a": "Active listings run from $225,000 to $26,000,000, with a median asking price of $1,100,000."
+      "a": "Active listings run from $225,000 to $26,000,000, with a median asking price of $1,099,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Siesta Key?",
-      "a": "Recently sold homes took a median 80 days on market and closed at 88.8% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 78 days on market and closed at 89.3% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",

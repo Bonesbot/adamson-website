@@ -2,18 +2,18 @@
   "areaSlug": "downtown-sarasota",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-02T11:53:30.628444+00:00",
+  "lastUpdated": "2026-12-03T12:10:02.130786+00:00",
   "counts": {
-    "sold": 329,
-    "pending": 72,
-    "active": 206,
-    "total": 401
+    "sold": 336,
+    "pending": 67,
+    "active": 209,
+    "total": 403
   },
   "metrics": {
-    "avgPrice": "$1,945,553",
-    "avgPricePerSqFt": "$825",
+    "avgPrice": "$1,955,900",
+    "avgPricePerSqFt": "$826",
     "avgYearBuilt": 2003,
-    "avgLivingSqFt": "2,107",
+    "avgLivingSqFt": "2,114",
     "avgLotSqFt": null,
     "avgDom": 98
   },
@@ -22,29 +22,29 @@
     "maxPrice": "$14,450,000"
   },
   "active": {
-    "count": 206,
-    "medianPrice": "$1,974,500",
-    "medianPricePerSqFt": "$904",
+    "count": 209,
+    "medianPrice": "$1,950,000",
+    "medianPricePerSqFt": "$897",
     "waterfrontCount": 57,
     "newConstructionCount": 83
   },
   "sold": {
-    "count": 50,
-    "medianPrice": "$1,412,500",
-    "medianDom": 44,
-    "saleToListRatio": "90.1%",
+    "count": 56,
+    "medianPrice": "$1,472,500",
+    "medianDom": 33,
+    "saleToListRatio": "91.0%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 9.7,
+    "condo": 9.6,
     "sfhVilla": 13.5,
-    "blended": 9.9,
+    "blended": 9.8,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
     "medianMonthlyAssociation": "$1,833",
-    "medianMonthlyCondoFee": "$1,969",
+    "medianMonthlyCondoFee": "$1,975",
     "minMonthlyCondoFee": "$173",
     "maxMonthlyCondoFee": "$11,729",
     "condoFeeRange": {
@@ -54,19 +54,45 @@
     }
   },
   "priceBands": {
-    "under900k": 49,
+    "under900k": 51,
     "band900kTo1_5m": 35,
-    "band1_5mTo3m": 54,
+    "band1_5mTo3m": 55,
     "band3mPlus": 68
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 206
+      "count": 209
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4684092",
+      "address": "555 QUAY COMMONS #405",
+      "subdivision": "RITZ-CARLTON RESIDENCES, SARASOTA BAY",
+      "soldPrice": "$4,029,000",
+      "soldDate": "2026-12-02",
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "livingSqFt": "4,001",
+      "yearBuilt": 2024,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
+    {
+      "listingId": "A4676712",
+      "address": "555 QUAY COMMONS #804",
+      "subdivision": "RITZ-CARLTON RESIDENCES, SARASOTA BAY",
+      "soldPrice": "$4,483,952",
+      "soldDate": "2026-12-01",
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "livingSqFt": "3,556",
+      "yearBuilt": 2024,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "A4690889",
       "address": "35 WATERGATE DR #1203",
@@ -81,56 +107,30 @@
       "isWaterfront": false
     },
     {
-      "listingId": "A4706583",
-      "address": "750 N TAMIAMI TRL #517",
-      "subdivision": "RENAISSANCE 1",
-      "soldPrice": "$600,000",
-      "soldDate": "2026-11-30",
+      "listingId": "A4712932",
+      "address": "988 BLVD OF THE ARTS #1517",
+      "subdivision": "CONDO ON THE BAY TOWER II",
+      "soldPrice": "$2,250,000",
+      "soldDate": "2026-12-01",
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "livingSqFt": "2,315",
+      "yearBuilt": 1982,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
+    {
+      "listingId": "A4708825",
+      "address": "1350 MAIN ST #1208",
+      "subdivision": "1350 MAIN RESIDENTIAL",
+      "soldPrice": "$1,005,000",
+      "soldDate": "2026-12-01",
       "bedrooms": 2,
-      "bathrooms": 1.0,
-      "livingSqFt": "990",
-      "yearBuilt": 2001,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,336",
+      "yearBuilt": 2007,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4634993",
-      "address": "555 QUAY COMMONS #402",
-      "subdivision": "RITZ CARLTON RESIDENCES SARASOTA",
-      "soldPrice": "$4,420,754",
-      "soldDate": "2026-11-26",
-      "bedrooms": 3,
-      "bathrooms": 3.5,
-      "livingSqFt": "3,984",
-      "yearBuilt": 2024,
-      "propertyType": "Residential",
-      "isWaterfront": true
-    },
-    {
-      "listingId": "A4714240",
-      "address": "555 QUAY COMMONS #703",
-      "subdivision": "RITZ-CARLTON RESIDENCES, SARASOTA BAY",
-      "soldPrice": "$4,278,906",
-      "soldDate": "2026-11-24",
-      "bedrooms": 3,
-      "bathrooms": 3.5,
-      "livingSqFt": "3,838",
-      "yearBuilt": 2024,
-      "propertyType": "Residential",
-      "isWaterfront": true
-    },
-    {
-      "listingId": "A4714142",
-      "address": "555 QUAY CMNS #604",
-      "subdivision": "RITZ-CARLTON RESIDENCES, SARASOTA BAY",
-      "soldPrice": "$3,553,503",
-      "soldDate": "2026-11-24",
-      "bedrooms": 3,
-      "bathrooms": 3.5,
-      "livingSqFt": "3,556",
-      "yearBuilt": 2024,
-      "propertyType": "Residential",
-      "isWaterfront": true
     }
   ],
   "condoTiers": [
@@ -138,10 +138,10 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 46,
-      "avgPrice": "$1,185,252",
-      "avgPricePerSqFt": "$683",
-      "avgLivingSqFt": "1,616",
+      "activeCount": 48,
+      "avgPrice": "$1,151,575",
+      "avgPricePerSqFt": "$670",
+      "avgLivingSqFt": "1,596",
       "avgDom": 143
     },
     {
@@ -149,20 +149,20 @@
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
       "activeCount": 31,
-      "avgPrice": "$2,036,461",
+      "avgPrice": "$2,035,654",
       "avgPricePerSqFt": "$744",
       "avgLivingSqFt": "2,371",
-      "avgDom": 79
+      "avgDom": 80
     },
     {
       "tier": "2006to2019",
       "label": "2006 \u2013 2019",
       "rangeLabel": "2006 through 2019",
-      "activeCount": 41,
-      "avgPrice": "$1,679,924",
+      "activeCount": 42,
+      "avgPrice": "$1,694,569",
       "avgPricePerSqFt": "$779",
-      "avgLivingSqFt": "2,017",
-      "avgDom": 91
+      "avgLivingSqFt": "2,040",
+      "avgDom": 90
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$4,356,852",
       "avgPricePerSqFt": "$1,402",
       "avgLivingSqFt": "2,989",
-      "avgDom": 197
+      "avgDom": 198
     }
   ],
   "condoTiersScope": {
@@ -197,15 +197,15 @@
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
       "activeCount": 56,
-      "soldCount": 74,
-      "soldMedianPricePerSqFt": "$730",
-      "soldMedianPrice": "$1,347,500",
+      "soldCount": 79,
+      "soldMedianPricePerSqFt": "$749",
+      "soldMedianPrice": "$1,495,000",
       "lowSample": false
     },
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 86,
+      "activeCount": 88,
       "soldCount": 160,
       "soldMedianPricePerSqFt": "$791",
       "soldMedianPrice": "$1,462,500",
@@ -214,21 +214,21 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 63,
-      "soldCount": 88,
+      "activeCount": 64,
+      "soldCount": 90,
       "soldMedianPricePerSqFt": "$548",
       "soldMedianPrice": "$739,500",
       "lowSample": false
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 9.9,
-    "monthsOfSupplyCondo": 9.7,
+    "monthsOfSupply": 9.8,
+    "monthsOfSupplyCondo": 9.6,
     "monthsOfSupplySfhVilla": 13.5,
     "label": "buyer's market",
-    "activeCount": 206,
-    "sold365Count": 249,
-    "sold90Count": 50,
+    "activeCount": 209,
+    "sold365Count": 255,
+    "sold90Count": 56,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
@@ -239,10 +239,10 @@
       "soldMedianPricePerSqFt": "$563"
     },
     "condo": {
-      "soldCount": 316,
-      "activeCount": 199,
-      "soldMedianPrice": "$1,225,000",
-      "soldMedianPricePerSqFt": "$720"
+      "soldCount": 323,
+      "activeCount": 202,
+      "soldMedianPrice": "$1,230,000",
+      "soldMedianPricePerSqFt": "$723"
     }
   },
   "boating": {
@@ -253,22 +253,22 @@
     {
       "facet": "balance",
       "q": "Is Downtown Sarasota a buyer's or seller's market right now?",
-      "a": "With 206 active listings and roughly 21 closed sales a month (trailing 12 months), Downtown Sarasota has about 9.9 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 209 active listings and roughly 21 closed sales a month (trailing 12 months), Downtown Sarasota has about 9.8 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on Downtown Sarasota?",
-      "a": "Single-family homes sell around $885,000 ($563/sq ft), while condos, villas and townhouses sell around $1,225,000 ($720/sq ft)."
+      "a": "Single-family homes sell around $885,000 ($563/sq ft), while condos, villas and townhouses sell around $1,230,000 ($723/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on Downtown Sarasota?",
-      "a": "Active listings run from $260,000 to $14,450,000, with a median asking price of $1,974,500."
+      "a": "Active listings run from $260,000 to $14,450,000, with a median asking price of $1,950,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Downtown Sarasota?",
-      "a": "Recently sold homes took a median 44 days on market and closed at 90.1% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 33 days on market and closed at 91.0% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
@@ -278,7 +278,7 @@
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on Downtown Sarasota?",
-      "a": "The median monthly condo fee is $1,969 and the median monthly association fee is $1,833."
+      "a": "The median monthly condo fee is $1,975 and the median monthly association fee is $1,833."
     }
   ],
   "costBreakdown90": null

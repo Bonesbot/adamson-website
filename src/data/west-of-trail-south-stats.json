@@ -2,11 +2,11 @@
   "areaSlug": "west-of-trail-south",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-02T11:53:32.927277+00:00",
+  "lastUpdated": "2026-12-03T12:10:05.127483+00:00",
   "counts": {
     "sold": 350,
     "pending": 19,
-    "active": 123,
+    "active": 125,
     "total": 369
   },
   "metrics": {
@@ -22,10 +22,10 @@
     "maxPrice": "$7,199,000"
   },
   "active": {
-    "count": 123,
+    "count": 125,
     "medianPrice": "$495,000",
     "medianPricePerSqFt": "$325",
-    "waterfrontCount": 36,
+    "waterfrontCount": 37,
     "newConstructionCount": 2
   },
   "sold": {
@@ -36,9 +36,9 @@
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.0,
-    "sfhVilla": 5.7,
-    "blended": 5.9,
+    "condo": 6.1,
+    "sfhVilla": 5.9,
+    "blended": 6.0,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 92,
+    "under900k": 94,
     "band900kTo1_5m": 9,
     "band1_5mTo3m": 17,
     "band3mPlus": 5
@@ -62,7 +62,7 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 123
+      "count": 125
     }
   ],
   "buildingClasses": [],
@@ -138,10 +138,10 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 60,
-      "avgPrice": "$357,698",
+      "activeCount": 61,
+      "avgPrice": "$356,562",
       "avgPricePerSqFt": "$286",
-      "avgLivingSqFt": "1,242",
+      "avgLivingSqFt": "1,238",
       "avgDom": 92
     },
     {
@@ -152,7 +152,7 @@
       "avgPrice": "$1,028,375",
       "avgPricePerSqFt": "$460",
       "avgLivingSqFt": "2,058",
-      "avgDom": 72
+      "avgDom": 73
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$940,975",
       "avgPricePerSqFt": "$448",
       "avgLivingSqFt": "1,942",
-      "avgDom": 176
+      "avgDom": 178
     },
     {
       "tier": "2020plus",
@@ -196,7 +196,7 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 32,
+      "activeCount": 33,
       "soldCount": 73,
       "soldMedianPricePerSqFt": "$370",
       "soldMedianPrice": "$495,000",
@@ -223,7 +223,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 74,
+      "activeCount": 75,
       "soldCount": 221,
       "soldMedianPricePerSqFt": "$286",
       "soldMedianPrice": "$422,500",
@@ -231,38 +231,38 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 5.9,
-    "monthsOfSupplyCondo": 6.0,
-    "monthsOfSupplySfhVilla": 5.7,
+    "monthsOfSupply": 6.0,
+    "monthsOfSupplyCondo": 6.1,
+    "monthsOfSupplySfhVilla": 5.9,
     "label": "balanced market",
-    "activeCount": 123,
-    "sold365Count": 252,
+    "activeCount": 125,
+    "sold365Count": 251,
     "sold90Count": 71,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 181,
-      "activeCount": 51,
+      "activeCount": 52,
       "soldMedianPrice": "$535,000",
       "soldMedianPricePerSqFt": "$327"
     },
     "condo": {
       "soldCount": 169,
-      "activeCount": 72,
+      "activeCount": 73,
       "soldMedianPrice": "$335,000",
       "soldMedianPricePerSqFt": "$253"
     }
   },
   "boating": {
     "activeWithDock": 21,
-    "activeWaterfront": 36
+    "activeWaterfront": 37
   },
   "marketQuestions": [
     {
       "facet": "balance",
       "q": "Is West Of Trail South a buyer's or seller's market right now?",
-      "a": "With 123 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 5.9 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 125 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 6.0 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -282,7 +282,7 @@
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many West Of Trail South homes have a dock?",
-      "a": "Of 36 active waterfront listings, 21 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 37 active waterfront listings, 21 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",
