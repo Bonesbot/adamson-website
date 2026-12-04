@@ -2,18 +2,18 @@
   "areaSlug": "west-of-trail-south",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-03T12:10:05.127483+00:00",
+  "lastUpdated": "2026-12-04T12:08:28.063799+00:00",
   "counts": {
     "sold": 350,
-    "pending": 19,
-    "active": 125,
-    "total": 369
+    "pending": 20,
+    "active": 128,
+    "total": 370
   },
   "metrics": {
-    "avgPrice": "$648,378",
+    "avgPrice": "$650,396",
     "avgPricePerSqFt": "$329",
     "avgYearBuilt": 1980,
-    "avgLivingSqFt": "1,770",
+    "avgLivingSqFt": "1,773",
     "avgLotSqFt": null,
     "avgDom": 79
   },
@@ -22,47 +22,47 @@
     "maxPrice": "$7,199,000"
   },
   "active": {
-    "count": 125,
-    "medianPrice": "$495,000",
+    "count": 128,
+    "medianPrice": "$489,500",
     "medianPricePerSqFt": "$325",
-    "waterfrontCount": 37,
+    "waterfrontCount": 40,
     "newConstructionCount": 2
   },
   "sold": {
-    "count": 71,
-    "medianPrice": "$427,450",
-    "medianDom": 44,
-    "saleToListRatio": "88.2%",
+    "count": 70,
+    "medianPrice": "$431,669",
+    "medianDom": 38,
+    "saleToListRatio": "88.1%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.1,
-    "sfhVilla": 5.9,
-    "blended": 6.0,
+    "condo": 6.3,
+    "sfhVilla": 6.0,
+    "blended": 6.1,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
     "medianMonthlyAssociation": "$842",
-    "medianMonthlyCondoFee": "$933",
+    "medianMonthlyCondoFee": "$934",
     "minMonthlyCondoFee": "$160",
     "maxMonthlyCondoFee": "$1,710",
     "condoFeeRange": {
       "min": 160,
-      "median": 933,
+      "median": 934,
       "max": 1710
     }
   },
   "priceBands": {
-    "under900k": 94,
-    "band900kTo1_5m": 9,
+    "under900k": 98,
+    "band900kTo1_5m": 8,
     "band1_5mTo3m": 17,
     "band3mPlus": 5
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 125
+      "count": 128
     }
   ],
   "buildingClasses": [],
@@ -138,11 +138,11 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 61,
-      "avgPrice": "$356,562",
-      "avgPricePerSqFt": "$286",
-      "avgLivingSqFt": "1,238",
-      "avgDom": 92
+      "activeCount": 64,
+      "avgPrice": "$364,817",
+      "avgPricePerSqFt": "$288",
+      "avgLivingSqFt": "1,255",
+      "avgDom": 89
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$1,028,375",
       "avgPricePerSqFt": "$460",
       "avgLivingSqFt": "2,058",
-      "avgDom": 73
+      "avgDom": 74
     },
     {
       "tier": "2006to2019",
@@ -196,7 +196,7 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 33,
+      "activeCount": 35,
       "soldCount": 73,
       "soldMedianPricePerSqFt": "$370",
       "soldMedianPrice": "$495,000",
@@ -214,7 +214,7 @@
     {
       "segment": "other_wf",
       "label": "Other waterfront",
-      "activeCount": 4,
+      "activeCount": 5,
       "soldCount": 14,
       "soldMedianPricePerSqFt": "$317",
       "soldMedianPrice": "$622,500",
@@ -231,13 +231,13 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 6.0,
-    "monthsOfSupplyCondo": 6.1,
-    "monthsOfSupplySfhVilla": 5.9,
+    "monthsOfSupply": 6.1,
+    "monthsOfSupplyCondo": 6.3,
+    "monthsOfSupplySfhVilla": 6.0,
     "label": "balanced market",
-    "activeCount": 125,
+    "activeCount": 128,
     "sold365Count": 251,
-    "sold90Count": 71,
+    "sold90Count": 70,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
@@ -249,20 +249,20 @@
     },
     "condo": {
       "soldCount": 169,
-      "activeCount": 73,
+      "activeCount": 76,
       "soldMedianPrice": "$335,000",
       "soldMedianPricePerSqFt": "$253"
     }
   },
   "boating": {
     "activeWithDock": 21,
-    "activeWaterfront": 37
+    "activeWaterfront": 40
   },
   "marketQuestions": [
     {
       "facet": "balance",
       "q": "Is West Of Trail South a buyer's or seller's market right now?",
-      "a": "With 125 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 6.0 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 128 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 6.1 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -272,22 +272,22 @@
     {
       "facet": "range",
       "q": "What's the price range on West Of Trail South?",
-      "a": "Active listings run from $95,000 to $7,199,000, with a median asking price of $495,000."
+      "a": "Active listings run from $95,000 to $7,199,000, with a median asking price of $489,500."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on West Of Trail South?",
-      "a": "Recently sold homes took a median 44 days on market and closed at 88.2% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 38 days on market and closed at 88.1% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many West Of Trail South homes have a dock?",
-      "a": "Of 37 active waterfront listings, 21 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 40 active waterfront listings, 21 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on West Of Trail South?",
-      "a": "The median monthly condo fee is $933 and the median monthly association fee is $842."
+      "a": "The median monthly condo fee is $934 and the median monthly association fee is $842."
     }
   ],
   "costBreakdown90": null
