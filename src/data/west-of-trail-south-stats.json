@@ -2,71 +2,97 @@
   "areaSlug": "west-of-trail-south",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-04T12:08:28.063799+00:00",
+  "lastUpdated": "2026-12-08T13:22:49.098752+00:00",
   "counts": {
-    "sold": 350,
-    "pending": 20,
-    "active": 128,
-    "total": 370
+    "sold": 352,
+    "pending": 23,
+    "active": 126,
+    "total": 375
   },
   "metrics": {
-    "avgPrice": "$650,396",
+    "avgPrice": "$647,113",
     "avgPricePerSqFt": "$329",
     "avgYearBuilt": 1980,
-    "avgLivingSqFt": "1,773",
+    "avgLivingSqFt": "1,768",
     "avgLotSqFt": null,
-    "avgDom": 79
+    "avgDom": 78
   },
   "range": {
     "minPrice": "$95,000",
     "maxPrice": "$7,199,000"
   },
   "active": {
-    "count": 128,
-    "medianPrice": "$489,500",
-    "medianPricePerSqFt": "$325",
+    "count": 126,
+    "medianPrice": "$481,900",
+    "medianPricePerSqFt": "$323",
     "waterfrontCount": 40,
     "newConstructionCount": 2
   },
   "sold": {
-    "count": 70,
-    "medianPrice": "$431,669",
-    "medianDom": 38,
+    "count": 69,
+    "medianPrice": "$435,888",
+    "medianDom": 33,
     "saleToListRatio": "88.1%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.3,
-    "sfhVilla": 6.0,
-    "blended": 6.1,
+    "condo": 6.2,
+    "sfhVilla": 5.9,
+    "blended": 6.0,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
     "medianMonthlyAssociation": "$842",
-    "medianMonthlyCondoFee": "$934",
+    "medianMonthlyCondoFee": "$937",
     "minMonthlyCondoFee": "$160",
     "maxMonthlyCondoFee": "$1,710",
     "condoFeeRange": {
       "min": 160,
-      "median": 934,
+      "median": 937,
       "max": 1710
     }
   },
   "priceBands": {
-    "under900k": 98,
-    "band900kTo1_5m": 8,
+    "under900k": 97,
+    "band900kTo1_5m": 7,
     "band1_5mTo3m": 17,
     "band3mPlus": 5
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 128
+      "count": 126
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "TB8551555",
+      "address": "1903 COLLEEN ST",
+      "subdivision": "NORTH VAMO SUB 1",
+      "soldPrice": "$335,000",
+      "soldDate": "2026-12-07",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,003",
+      "yearBuilt": 1980,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
+      "listingId": "A4708504",
+      "address": "7689 COVE TER",
+      "subdivision": "SOUTHPOINTE SHORES",
+      "soldPrice": "$3,275,000",
+      "soldDate": "2026-12-04",
+      "bedrooms": 4,
+      "bathrooms": 4.0,
+      "livingSqFt": "4,564",
+      "yearBuilt": 1964,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "A4710673",
       "address": "8846 FISHERMENS BAY DR",
@@ -105,32 +131,6 @@
       "yearBuilt": 1982,
       "propertyType": "Residential",
       "isWaterfront": true
-    },
-    {
-      "listingId": "A4706219",
-      "address": "1638 STARLING DR #105",
-      "subdivision": "LANDINGS SOUTH",
-      "soldPrice": "$275,000",
-      "soldDate": "2026-11-24",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,712",
-      "yearBuilt": 1987,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4690836",
-      "address": "7205 CURTISS AVENUE 1A AVE #1A",
-      "subdivision": "CROSSINGS",
-      "soldPrice": "$160,000",
-      "soldDate": "2026-11-24",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,065",
-      "yearBuilt": 1982,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,21 +138,21 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 64,
-      "avgPrice": "$364,817",
+      "activeCount": 62,
+      "avgPrice": "$354,224",
       "avgPricePerSqFt": "$288",
-      "avgLivingSqFt": "1,255",
-      "avgDom": 89
+      "avgLivingSqFt": "1,230",
+      "avgDom": 92
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
-      "activeCount": 8,
-      "avgPrice": "$1,028,375",
-      "avgPricePerSqFt": "$460",
-      "avgLivingSqFt": "2,058",
-      "avgDom": 74
+      "activeCount": 9,
+      "avgPrice": "$976,333",
+      "avgPricePerSqFt": "$437",
+      "avgLivingSqFt": "2,071",
+      "avgDom": 70
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$940,975",
       "avgPricePerSqFt": "$448",
       "avgLivingSqFt": "1,942",
-      "avgDom": 178
+      "avgDom": 182
     },
     {
       "tier": "2020plus",
@@ -197,15 +197,15 @@
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
       "activeCount": 35,
-      "soldCount": 73,
-      "soldMedianPricePerSqFt": "$370",
-      "soldMedianPrice": "$495,000",
+      "soldCount": 74,
+      "soldMedianPricePerSqFt": "$384",
+      "soldMedianPrice": "$497,000",
       "lowSample": false
     },
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 13,
+      "activeCount": 12,
       "soldCount": 39,
       "soldMedianPricePerSqFt": "$315",
       "soldMedianPrice": "$465,000",
@@ -223,33 +223,33 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 75,
-      "soldCount": 221,
-      "soldMedianPricePerSqFt": "$286",
-      "soldMedianPrice": "$422,500",
+      "activeCount": 74,
+      "soldCount": 222,
+      "soldMedianPricePerSqFt": "$287",
+      "soldMedianPrice": "$421,250",
       "lowSample": false
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 6.1,
-    "monthsOfSupplyCondo": 6.3,
-    "monthsOfSupplySfhVilla": 6.0,
+    "monthsOfSupply": 6.0,
+    "monthsOfSupplyCondo": 6.2,
+    "monthsOfSupplySfhVilla": 5.9,
     "label": "balanced market",
-    "activeCount": 128,
-    "sold365Count": 251,
-    "sold90Count": 70,
+    "activeCount": 126,
+    "sold365Count": 252,
+    "sold90Count": 69,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 181,
-      "activeCount": 52,
+      "soldCount": 183,
+      "activeCount": 51,
       "soldMedianPrice": "$535,000",
-      "soldMedianPricePerSqFt": "$327"
+      "soldMedianPricePerSqFt": "$332"
     },
     "condo": {
       "soldCount": 169,
-      "activeCount": 76,
+      "activeCount": 75,
       "soldMedianPrice": "$335,000",
       "soldMedianPricePerSqFt": "$253"
     }
@@ -262,22 +262,22 @@
     {
       "facet": "balance",
       "q": "Is West Of Trail South a buyer's or seller's market right now?",
-      "a": "With 128 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 6.1 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 126 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 6.0 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on West Of Trail South?",
-      "a": "Single-family homes sell around $535,000 ($327/sq ft), while condos, villas and townhouses sell around $335,000 ($253/sq ft)."
+      "a": "Single-family homes sell around $535,000 ($332/sq ft), while condos, villas and townhouses sell around $335,000 ($253/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on West Of Trail South?",
-      "a": "Active listings run from $95,000 to $7,199,000, with a median asking price of $489,500."
+      "a": "Active listings run from $95,000 to $7,199,000, with a median asking price of $481,900."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on West Of Trail South?",
-      "a": "Recently sold homes took a median 38 days on market and closed at 88.1% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 33 days on market and closed at 88.1% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
@@ -287,7 +287,7 @@
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on West Of Trail South?",
-      "a": "The median monthly condo fee is $934 and the median monthly association fee is $842."
+      "a": "The median monthly condo fee is $937 and the median monthly association fee is $842."
     }
   ],
   "costBreakdown90": null

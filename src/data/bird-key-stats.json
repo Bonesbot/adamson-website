@@ -2,19 +2,19 @@
   "areaSlug": "bird-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-04T12:08:28.922862+00:00",
+  "lastUpdated": "2026-12-08T13:22:49.887390+00:00",
   "counts": {
     "sold": 45,
-    "pending": 4,
-    "active": 15,
-    "total": 49
+    "pending": 5,
+    "active": 14,
+    "total": 50
   },
   "metrics": {
-    "avgPrice": "$4,247,209",
-    "avgPricePerSqFt": "$1,114",
+    "avgPrice": "$4,308,265",
+    "avgPricePerSqFt": "$1,138",
     "avgYearBuilt": 1991,
-    "avgLivingSqFt": "3,680",
-    "avgLotSqFt": "14,674",
+    "avgLivingSqFt": "3,669",
+    "avgLotSqFt": "14,854",
     "avgDom": 118
   },
   "range": {
@@ -22,10 +22,10 @@
     "maxPrice": "$13,950,000"
   },
   "active": {
-    "count": 15,
-    "medianPrice": "$7,300,000",
-    "medianPricePerSqFt": "$1,440",
-    "waterfrontCount": 9,
+    "count": 14,
+    "medianPrice": "$6,622,500",
+    "medianPricePerSqFt": "$1,429",
+    "waterfrontCount": 8,
     "newConstructionCount": 5
   },
   "sold": {
@@ -37,8 +37,8 @@
   },
   "monthsOfSupply": {
     "condo": null,
-    "sfhVilla": 5.5,
-    "blended": 5.5,
+    "sfhVilla": 5.1,
+    "blended": 5.1,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -53,18 +53,18 @@
     "under900k": 0,
     "band900kTo1_5m": 0,
     "band1_5mTo3m": 3,
-    "band3mPlus": 12
+    "band3mPlus": 11
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 15
+      "count": 14
     }
   ],
   "buildingClasses": [
     {
       "class": "low-rise",
-      "count": 10
+      "count": 9
     }
   ],
   "recentSoldComps": [
@@ -149,7 +149,7 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 8,
+      "activeCount": 7,
       "soldCount": 27,
       "soldMedianPricePerSqFt": "$1,285",
       "soldMedianPrice": "$5,100,000",
@@ -175,11 +175,11 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 5.5,
+    "monthsOfSupply": 5.1,
     "monthsOfSupplyCondo": null,
-    "monthsOfSupplySfhVilla": 5.5,
+    "monthsOfSupplySfhVilla": 5.1,
     "label": "balanced market",
-    "activeCount": 15,
+    "activeCount": 14,
     "sold365Count": 33,
     "sold90Count": 6,
     "method": "active / (trailing-12mo closed / 12)"
@@ -187,25 +187,25 @@
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 45,
-      "activeCount": 15,
+      "activeCount": 14,
       "soldMedianPrice": "$3,950,000",
       "soldMedianPricePerSqFt": "$1,109"
     }
   },
   "boating": {
-    "activeWithDock": 5,
-    "activeWaterfront": 9
+    "activeWithDock": 4,
+    "activeWaterfront": 8
   },
   "marketQuestions": [
     {
       "facet": "balance",
       "q": "Is Bird Key a buyer's or seller's market right now?",
-      "a": "With 15 active listings and roughly 3 closed sales a month (trailing 12 months), Bird Key has about 5.5 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 14 active listings and roughly 3 closed sales a month (trailing 12 months), Bird Key has about 5.1 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "range",
       "q": "What's the price range on Bird Key?",
-      "a": "Active listings run from $990,000 to $13,950,000, with a median asking price of $7,300,000."
+      "a": "Active listings run from $990,000 to $13,950,000, with a median asking price of $6,622,500."
     },
     {
       "facet": "speed",
@@ -215,7 +215,7 @@
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Bird Key homes have a dock?",
-      "a": "Of 9 active waterfront listings, 5 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 8 active waterfront listings, 4 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",

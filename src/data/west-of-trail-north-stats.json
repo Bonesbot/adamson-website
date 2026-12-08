@@ -2,18 +2,18 @@
   "areaSlug": "west-of-trail-north",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-04T12:08:27.263317+00:00",
+  "lastUpdated": "2026-12-08T13:22:48.212322+00:00",
   "counts": {
-    "sold": 112,
-    "pending": 11,
-    "active": 48,
+    "sold": 113,
+    "pending": 10,
+    "active": 49,
     "total": 123
   },
   "metrics": {
-    "avgPrice": "$1,104,021",
-    "avgPricePerSqFt": "$506",
-    "avgYearBuilt": 1971,
-    "avgLivingSqFt": "1,955",
+    "avgPrice": "$1,155,363",
+    "avgPricePerSqFt": "$514",
+    "avgYearBuilt": 1972,
+    "avgLivingSqFt": "1,986",
     "avgLotSqFt": null,
     "avgDom": 110
   },
@@ -22,23 +22,23 @@
     "maxPrice": "$22,900,000"
   },
   "active": {
-    "count": 48,
+    "count": 49,
     "medianPrice": "$800,000",
-    "medianPricePerSqFt": "$573",
-    "waterfrontCount": 18,
+    "medianPricePerSqFt": "$563",
+    "waterfrontCount": 17,
     "newConstructionCount": 15
   },
   "sold": {
-    "count": 16,
-    "medianPrice": "$737,500",
-    "medianDom": 73,
-    "saleToListRatio": "86.8%",
+    "count": 17,
+    "medianPrice": "$800,000",
+    "medianDom": 72,
+    "saleToListRatio": "87.3%",
     "windowDays": 90
   },
   "monthsOfSupply": {
     "condo": 9.0,
-    "sfhVilla": 5.7,
-    "blended": 6.3,
+    "sfhVilla": 5.8,
+    "blended": 6.4,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,19 +54,32 @@
     }
   },
   "priceBands": {
-    "under900k": 25,
+    "under900k": 26,
     "band900kTo1_5m": 8,
-    "band1_5mTo3m": 5,
-    "band3mPlus": 10
+    "band1_5mTo3m": 6,
+    "band3mPlus": 9
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 48
+      "count": 49
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4709668",
+      "address": "1023 TOCOBAGA LN",
+      "subdivision": "TOCOBAGA BAY",
+      "soldPrice": "$2,850,000",
+      "soldDate": "2026-12-04",
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "livingSqFt": "3,599",
+      "yearBuilt": 1994,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4666700",
       "address": "942 VIRGINIA DR",
@@ -118,19 +131,6 @@
       "yearBuilt": 1925,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4665647",
-      "address": "2830 BAY SHORE CIR",
-      "subdivision": "BAY HAVEN",
-      "soldPrice": "$1,201,000",
-      "soldDate": "2026-10-23",
-      "bedrooms": 6,
-      "bathrooms": 5.0,
-      "livingSqFt": "4,512",
-      "yearBuilt": 1925,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -142,7 +142,7 @@
       "avgPrice": "$562,450",
       "avgPricePerSqFt": "$467",
       "avgLivingSqFt": "1,211",
-      "avgDom": 48
+      "avgDom": 52
     },
     {
       "tier": "1990to2005",
@@ -172,7 +172,7 @@
       "avgPrice": "$571,790",
       "avgPricePerSqFt": "$580",
       "avgLivingSqFt": "984",
-      "avgDom": 135
+      "avgDom": 139
     }
   ],
   "condoTiersScope": {
@@ -196,7 +196,7 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 18,
+      "activeCount": 17,
       "soldCount": 28,
       "soldMedianPricePerSqFt": "$553",
       "soldMedianPrice": "$650,000",
@@ -205,8 +205,8 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 4,
-      "soldCount": 2,
+      "activeCount": 5,
+      "soldCount": 3,
       "soldMedianPricePerSqFt": null,
       "soldMedianPrice": null,
       "lowSample": true
@@ -214,7 +214,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 26,
+      "activeCount": 27,
       "soldCount": 80,
       "soldMedianPricePerSqFt": "$395",
       "soldMedianPrice": "$590,000",
@@ -222,20 +222,20 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 6.3,
+    "monthsOfSupply": 6.4,
     "monthsOfSupplyCondo": 9.0,
-    "monthsOfSupplySfhVilla": 5.7,
+    "monthsOfSupplySfhVilla": 5.8,
     "label": "balanced market",
-    "activeCount": 48,
+    "activeCount": 49,
     "sold365Count": 92,
-    "sold90Count": 16,
+    "sold90Count": 17,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 91,
-      "activeCount": 36,
-      "soldMedianPrice": "$675,000",
+      "soldCount": 92,
+      "activeCount": 37,
+      "soldMedianPrice": "$676,515",
       "soldMedianPricePerSqFt": "$414"
     },
     "condo": {
@@ -246,19 +246,19 @@
     }
   },
   "boating": {
-    "activeWithDock": 10,
-    "activeWaterfront": 18
+    "activeWithDock": 9,
+    "activeWaterfront": 17
   },
   "marketQuestions": [
     {
       "facet": "balance",
       "q": "Is West Of Trail North a buyer's or seller's market right now?",
-      "a": "With 48 active listings and roughly 8 closed sales a month (trailing 12 months), West Of Trail North has about 6.3 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 49 active listings and roughly 8 closed sales a month (trailing 12 months), West Of Trail North has about 6.4 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on West Of Trail North?",
-      "a": "Single-family homes sell around $675,000 ($414/sq ft), while condos, villas and townhouses sell around $475,000 ($509/sq ft)."
+      "a": "Single-family homes sell around $676,515 ($414/sq ft), while condos, villas and townhouses sell around $475,000 ($509/sq ft)."
     },
     {
       "facet": "range",
@@ -268,12 +268,12 @@
     {
       "facet": "speed",
       "q": "How quickly do homes sell on West Of Trail North?",
-      "a": "Recently sold homes took a median 73 days on market and closed at 86.8% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 72 days on market and closed at 87.3% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many West Of Trail North homes have a dock?",
-      "a": "Of 18 active waterfront listings, 10 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 17 active waterfront listings, 9 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",

@@ -2,18 +2,18 @@
   "areaSlug": "longboat-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-04T12:08:22.626931+00:00",
+  "lastUpdated": "2026-12-08T13:22:43.732813+00:00",
   "counts": {
-    "sold": 1308,
-    "pending": 36,
+    "sold": 1309,
+    "pending": 40,
     "active": 280,
-    "total": 1344
+    "total": 1349
   },
   "metrics": {
-    "avgPrice": "$2,001,488",
-    "avgPricePerSqFt": "$800",
+    "avgPrice": "$2,013,143",
+    "avgPricePerSqFt": "$802",
     "avgYearBuilt": 1985,
-    "avgLivingSqFt": "2,194",
+    "avgLivingSqFt": "2,196",
     "avgLotSqFt": null,
     "avgDom": 88
   },
@@ -23,41 +23,41 @@
   },
   "active": {
     "count": 280,
-    "medianPrice": "$1,162,000",
-    "medianPricePerSqFt": "$723",
-    "waterfrontCount": 199,
-    "newConstructionCount": 28
+    "medianPrice": "$1,182,500",
+    "medianPricePerSqFt": "$719",
+    "waterfrontCount": 197,
+    "newConstructionCount": 27
   },
   "sold": {
     "count": 85,
     "medianPrice": "$950,000",
-    "medianDom": 73,
+    "medianDom": 86,
     "saleToListRatio": "88.7%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.0,
-    "sfhVilla": 8.2,
-    "blended": 6.6,
+    "condo": 5.9,
+    "sfhVilla": 8.4,
+    "blended": 6.7,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
     "medianMonthlyAssociation": "$1,600",
-    "medianMonthlyCondoFee": "$1,717",
+    "medianMonthlyCondoFee": "$1,718",
     "minMonthlyCondoFee": "$125",
     "maxMonthlyCondoFee": "$10,909",
     "condoFeeRange": {
       "min": 125,
-      "median": 1718,
+      "median": 1733,
       "max": 10909
     }
   },
   "priceBands": {
-    "under900k": 113,
-    "band900kTo1_5m": 50,
-    "band1_5mTo3m": 53,
-    "band3mPlus": 64
+    "under900k": 110,
+    "band900kTo1_5m": 55,
+    "band1_5mTo3m": 52,
+    "band3mPlus": 63
   },
   "propertyTypes": [
     {
@@ -67,6 +67,19 @@
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4672221",
+      "address": "4350 CHATHAM DR #Unit E-208",
+      "subdivision": "LONGBOAT HARBOUR",
+      "soldPrice": "$575,000",
+      "soldDate": "2026-12-04",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,316",
+      "yearBuilt": 1969,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "A4707424",
       "address": "3060 GRAND BAY BLVD #162",
@@ -118,19 +131,6 @@
       "yearBuilt": 2000,
       "propertyType": "Residential",
       "isWaterfront": true
-    },
-    {
-      "listingId": "A4696842",
-      "address": "3804 GULF OF MEXICO DR #B204",
-      "subdivision": "BEACH HARBOR CLUB",
-      "soldPrice": "$325,000",
-      "soldDate": "2026-12-01",
-      "bedrooms": 1,
-      "bathrooms": 1.0,
-      "livingSqFt": "761",
-      "yearBuilt": 1970,
-      "propertyType": "Residential",
-      "isWaterfront": true
     }
   ],
   "condoTiers": [
@@ -139,40 +139,40 @@
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
       "activeCount": 151,
-      "avgPrice": "$846,511",
-      "avgPricePerSqFt": "$620",
-      "avgLivingSqFt": "1,365",
-      "avgDom": 138
+      "avgPrice": "$856,571",
+      "avgPricePerSqFt": "$622",
+      "avgLivingSqFt": "1,377",
+      "avgDom": 139
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
       "activeCount": 33,
-      "avgPrice": "$2,819,653",
-      "avgPricePerSqFt": "$981",
+      "avgPrice": "$2,830,259",
+      "avgPricePerSqFt": "$985",
       "avgLivingSqFt": "2,582",
-      "avgDom": 125
+      "avgDom": 128
     },
     {
       "tier": "2006to2019",
       "label": "2006 \u2013 2019",
       "rangeLabel": "2006 through 2019",
-      "activeCount": 4,
-      "avgPrice": "$5,661,250",
-      "avgPricePerSqFt": "$1,509",
-      "avgLivingSqFt": "3,687",
-      "avgDom": 104
+      "activeCount": 3,
+      "avgPrice": "$4,615,000",
+      "avgPricePerSqFt": "$1,272",
+      "avgLivingSqFt": "3,595",
+      "avgDom": 112
     },
     {
       "tier": "2020plus",
       "label": "2020 & Newer",
       "rangeLabel": "2020 or newer",
-      "activeCount": 8,
-      "avgPrice": "$8,700,625",
-      "avgPricePerSqFt": "$2,156",
-      "avgLivingSqFt": "3,575",
-      "avgDom": 127
+      "activeCount": 7,
+      "avgPrice": "$8,086,428",
+      "avgPricePerSqFt": "$2,090",
+      "avgLivingSqFt": "3,376",
+      "avgDom": 111
     }
   ],
   "condoTiersScope": {
@@ -187,7 +187,7 @@
     {
       "segment": "gulf_beachfront",
       "label": "Gulf / Beachfront",
-      "activeCount": 93,
+      "activeCount": 90,
       "soldCount": 557,
       "soldMedianPricePerSqFt": "$873",
       "soldMedianPrice": "$1,350,000",
@@ -196,16 +196,16 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 102,
-      "soldCount": 427,
-      "soldMedianPricePerSqFt": "$604",
+      "activeCount": 103,
+      "soldCount": 428,
+      "soldMedianPricePerSqFt": "$603",
       "soldMedianPrice": "$1,200,000",
       "lowSample": false
     },
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 39,
+      "activeCount": 40,
       "soldCount": 113,
       "soldMedianPricePerSqFt": "$615",
       "soldMedianPrice": "$1,165,000",
@@ -223,7 +223,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 42,
+      "activeCount": 43,
       "soldCount": 188,
       "soldMedianPricePerSqFt": "$482",
       "soldMedianPrice": "$837,500",
@@ -231,58 +231,58 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 6.6,
-    "monthsOfSupplyCondo": 6.0,
-    "monthsOfSupplySfhVilla": 8.2,
+    "monthsOfSupply": 6.7,
+    "monthsOfSupplyCondo": 5.9,
+    "monthsOfSupplySfhVilla": 8.4,
     "label": "balanced market",
     "activeCount": 280,
-    "sold365Count": 507,
+    "sold365Count": 504,
     "sold90Count": 85,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 335,
-      "activeCount": 81,
+      "activeCount": 83,
       "soldMedianPrice": "$2,100,000",
       "soldMedianPricePerSqFt": "$727"
     },
     "condo": {
-      "soldCount": 970,
-      "activeCount": 197,
+      "soldCount": 971,
+      "activeCount": 195,
       "soldMedianPrice": "$1,000,000",
       "soldMedianPricePerSqFt": "$646"
     }
   },
   "boating": {
-    "activeWithDock": 77,
-    "activeWaterfront": 199
+    "activeWithDock": 79,
+    "activeWaterfront": 197
   },
   "marketQuestions": [
     {
       "facet": "cost",
       "q": "What do properties cost on Longboat Key?",
-      "a": "Over the past 90 days, 85 properties have closed on Longboat Key. By property type, condos, villas and townhouses closed at a median $900,000 ($575/sq ft), while single-family homes closed around $1,850,000 ($696/sq ft). By location, Gulf-front and beachfront properties closed at a median $741 per square foot, compared with $669 for bay- and canal-front homes. These are blended medians \u2014 actual value varies widely with a property's build era, specific views, amenities and level of updating. For a precise valuation on an investment this significant, lean on Ryan Adamson's local market guidance."
+      "a": "Over the past 90 days, 85 properties have closed on Longboat Key. By property type, condos, villas and townhouses closed at a median $875,000 ($571/sq ft), while single-family homes closed around $1,850,000 ($696/sq ft). By location, Gulf-front and beachfront properties closed at a median $765 per square foot, compared with $637 for bay- and canal-front homes. These are blended medians \u2014 actual value varies widely with a property's build era, specific views, amenities and level of updating. For a precise valuation on an investment this significant, lean on Ryan Adamson's local market guidance."
     },
     {
       "facet": "balance",
       "q": "Is it a good time to buy on Longboat Key?",
-      "a": "With 280 active listings and roughly 42 closed sales a month (trailing 12 months), Longboat Key has about 6.6 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 280 active listings and roughly 42 closed sales a month (trailing 12 months), Longboat Key has about 6.7 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Longboat Key?",
-      "a": "Recently sold homes took a median 73 days on market and closed at 88.7% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 86 days on market and closed at 88.7% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Longboat Key homes have a dock?",
-      "a": "Of 199 active waterfront listings, 77 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 197 active waterfront listings, 79 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on Longboat Key?",
-      "a": "The median monthly condo fee is $1,717 and the median monthly association fee is $1,600."
+      "a": "The median monthly condo fee is $1,718 and the median monthly association fee is $1,600."
     }
   ],
   "costBreakdown90": {
@@ -291,8 +291,8 @@
     "byPropertyType": {
       "condo": {
         "soldCount": 64,
-        "soldMedianPrice": "$900,000",
-        "soldMedianPricePerSqFt": "$575"
+        "soldMedianPrice": "$875,000",
+        "soldMedianPricePerSqFt": "$571"
       },
       "single_family": {
         "soldCount": 21,
@@ -302,14 +302,14 @@
     },
     "byWaterfront": {
       "gulf_beachfront": {
-        "soldCount": 36,
-        "soldMedianPrice": "$995,000",
-        "soldMedianPricePerSqFt": "$741"
+        "soldCount": 35,
+        "soldMedianPrice": "$950,000",
+        "soldMedianPricePerSqFt": "$765"
       },
       "bay_canal": {
-        "soldCount": 26,
-        "soldMedianPrice": "$1,562,000",
-        "soldMedianPricePerSqFt": "$669"
+        "soldCount": 27,
+        "soldMedianPrice": "$1,549,000",
+        "soldMedianPricePerSqFt": "$637"
       }
     }
   }
