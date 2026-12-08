@@ -17,6 +17,12 @@ import projectsData from '@/data/newconstruction/projects.json';
 import dtStats from '@/data/downtown-sarasota-stats.json';
 
 const projects = projectsData.projects.filter((p) => p.area === 'downtown-sarasota');
+// Newest per-project verification date, shown in the disclosure fine print.
+const lastVerified = projects
+  .map((p) => String(p.last_verified ?? ''))
+  .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d))
+  .sort()
+  .pop();
 const pins = projects.map((p) => ({
   slug: p.slug, name: p.name, area: p.area, island: p.island, status: p.status, price_range: p.price_range, lat: p.lat, lng: p.lng,
 }));
@@ -174,5 +180,5 @@ const jsonLd: Record<string, any>[] = [
   <SchedulerEmbed />
 
   <StickyMobileCta />
-  <DisclosureFooter showListingAttribution={true} showFactAttribution={true} lastVerified="2026-07-01" />
+  <DisclosureFooter showListingAttribution={true} showFactAttribution={true} lastVerified={lastVerified} />
 </BaseLayout>

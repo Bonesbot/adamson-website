@@ -23,6 +23,12 @@ import faqData from '@/data/newconstruction/faq.json';
 import dtStats from '@/data/downtown-sarasota-stats.json';
 
 const projects = projectsData.projects;
+// Newest per-project verification date, shown in the disclosure fine print.
+const lastVerified = projects
+  .map((p) => String(p.last_verified ?? ''))
+  .filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d))
+  .sort()
+  .pop();
 const downtownProjects = projects.filter((p) => p.area === 'downtown-sarasota');
 const islandProjects = projects.filter((p) => p.area === 'barrier-islands');
 
@@ -182,5 +188,5 @@ const jsonLd: Record<string, any>[] = [
   <StickyMobileCta />
 
   <!-- Disclosures -->
-  <DisclosureFooter showListingAttribution={true} showFactAttribution={true} lastVerified="2026-07-01" />
+  <DisclosureFooter showListingAttribution={true} showFactAttribution={true} lastVerified={lastVerified} />
 </BaseLayout>
