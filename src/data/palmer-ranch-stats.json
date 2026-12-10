@@ -2,16 +2,16 @@
   "areaSlug": "palmer-ranch",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-08T13:22:50.749924+00:00",
+  "lastUpdated": "2026-12-10T14:23:27.404549+00:00",
   "counts": {
-    "sold": 1026,
-    "pending": 52,
+    "sold": 1027,
+    "pending": 55,
     "active": 233,
-    "total": 1078
+    "total": 1082
   },
   "metrics": {
-    "avgPrice": "$557,767",
-    "avgPricePerSqFt": "$262",
+    "avgPrice": "$558,068",
+    "avgPricePerSqFt": "$263",
     "avgYearBuilt": 2001,
     "avgLivingSqFt": "2,038",
     "avgLotSqFt": null,
@@ -19,24 +19,24 @@
   },
   "range": {
     "minPrice": "$110,000",
-    "maxPrice": "$3,199,000"
+    "maxPrice": "$3,499,999"
   },
   "active": {
     "count": 233,
-    "medianPrice": "$434,000",
+    "medianPrice": "$435,000",
     "medianPricePerSqFt": "$251",
-    "waterfrontCount": 39,
+    "waterfrontCount": 41,
     "newConstructionCount": 35
   },
   "sold": {
-    "count": 153,
-    "medianPrice": "$490,000",
+    "count": 149,
+    "medianPrice": "$480,000",
     "medianDom": 52,
-    "saleToListRatio": "92.4%",
+    "saleToListRatio": "92.5%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.4,
+    "condo": 6.3,
     "sfhVilla": 3.1,
     "blended": 3.9,
     "method": "active / (trailing-12mo closed / 12)",
@@ -54,10 +54,10 @@
     }
   },
   "priceBands": {
-    "under900k": 216,
-    "band900kTo1_5m": 15,
-    "band1_5mTo3m": 2,
-    "band3mPlus": 0
+    "under900k": 215,
+    "band900kTo1_5m": 14,
+    "band1_5mTo3m": 3,
+    "band3mPlus": 1
   },
   "propertyTypes": [
     {
@@ -67,6 +67,19 @@
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4696958",
+      "address": "5793 ITHACA WAY",
+      "subdivision": "VILLAGEWALK",
+      "soldPrice": "$390,000",
+      "soldDate": "2026-12-08",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,693",
+      "yearBuilt": 2002,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4707826",
       "address": "8922 BLOOMFIELD BLVD",
@@ -118,19 +131,6 @@
       "yearBuilt": 1981,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4708299",
-      "address": "5111 BROOKSBEND CIR",
-      "subdivision": "TURTLE ROCK",
-      "soldPrice": "$875,000",
-      "soldDate": "2026-12-01",
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "livingSqFt": "2,799",
-      "yearBuilt": 1998,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,10 +138,10 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 34,
-      "avgPrice": "$327,315",
+      "activeCount": 33,
+      "avgPrice": "$328,297",
       "avgPricePerSqFt": "$197",
-      "avgLivingSqFt": "1,662",
+      "avgLivingSqFt": "1,668",
       "avgDom": 127
     },
     {
@@ -149,20 +149,20 @@
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
       "activeCount": 77,
-      "avgPrice": "$273,434",
-      "avgPricePerSqFt": "$220",
-      "avgLivingSqFt": "1,238",
-      "avgDom": 128
+      "avgPrice": "$274,180",
+      "avgPricePerSqFt": "$218",
+      "avgLivingSqFt": "1,246",
+      "avgDom": 125
     },
     {
       "tier": "2006to2019",
       "label": "2006 \u2013 2019",
       "rangeLabel": "2006 through 2019",
       "activeCount": 10,
-      "avgPrice": "$404,870",
-      "avgPricePerSqFt": "$241",
+      "avgPrice": "$403,360",
+      "avgPricePerSqFt": "$240",
       "avgLivingSqFt": "1,695",
-      "avgDom": 68
+      "avgDom": 70
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$392,149",
       "avgPricePerSqFt": "$249",
       "avgLivingSqFt": "1,568",
-      "avgDom": 64
+      "avgDom": 66
     }
   ],
   "condoTiersScope": {
@@ -205,7 +205,7 @@
     {
       "segment": "other_wf",
       "label": "Other waterfront",
-      "activeCount": 39,
+      "activeCount": 41,
       "soldCount": 217,
       "soldMedianPricePerSqFt": "$277",
       "soldMedianPrice": "$607,000",
@@ -214,66 +214,66 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 144,
-      "soldCount": 570,
+      "activeCount": 142,
+      "soldCount": 571,
       "soldMedianPricePerSqFt": "$243",
-      "soldMedianPrice": "$437,500",
+      "soldMedianPrice": "$435,000",
       "lowSample": false
     }
   ],
   "marketBalance": {
     "monthsOfSupply": 3.9,
-    "monthsOfSupplyCondo": 6.4,
+    "monthsOfSupplyCondo": 6.3,
     "monthsOfSupplySfhVilla": 3.1,
     "label": "seller's market",
     "activeCount": 233,
-    "sold365Count": 715,
-    "sold90Count": 153,
+    "sold365Count": 713,
+    "sold90Count": 149,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 582,
-      "activeCount": 100,
+      "activeCount": 101,
       "soldMedianPrice": "$650,000",
       "soldMedianPricePerSqFt": "$289"
     },
     "condo": {
-      "soldCount": 444,
-      "activeCount": 133,
-      "soldMedianPrice": "$324,690",
+      "soldCount": 445,
+      "activeCount": 132,
+      "soldMedianPrice": "$325,000",
       "soldMedianPricePerSqFt": "$211"
     }
   },
   "boating": {
     "activeWithDock": 1,
-    "activeWaterfront": 39
+    "activeWaterfront": 41
   },
   "marketQuestions": [
     {
       "facet": "balance",
       "q": "Is Palmer Ranch a buyer's or seller's market right now?",
-      "a": "With 233 active listings and roughly 60 closed sales a month (trailing 12 months), Palmer Ranch has about 3.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 233 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 3.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on Palmer Ranch?",
-      "a": "Single-family homes sell around $650,000 ($289/sq ft), while condos, villas and townhouses sell around $324,690 ($211/sq ft)."
+      "a": "Single-family homes sell around $650,000 ($289/sq ft), while condos, villas and townhouses sell around $325,000 ($211/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on Palmer Ranch?",
-      "a": "Active listings run from $110,000 to $3,199,000, with a median asking price of $434,000."
+      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $435,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Palmer Ranch?",
-      "a": "Recently sold homes took a median 52 days on market and closed at 92.4% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 52 days on market and closed at 92.5% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Palmer Ranch homes have a dock?",
-      "a": "Of 39 active waterfront listings, 1 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 41 active waterfront listings, 1 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",

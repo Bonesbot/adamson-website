@@ -2,18 +2,18 @@
   "areaSlug": "west-bradenton",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-08T13:22:51.582468+00:00",
+  "lastUpdated": "2026-12-10T14:23:28.349289+00:00",
   "counts": {
-    "sold": 376,
+    "sold": 377,
     "pending": 49,
-    "active": 167,
-    "total": 425
+    "active": 168,
+    "total": 426
   },
   "metrics": {
-    "avgPrice": "$647,620",
+    "avgPrice": "$647,027",
     "avgPricePerSqFt": "$310",
     "avgYearBuilt": 1997,
-    "avgLivingSqFt": "1,980",
+    "avgLivingSqFt": "1,979",
     "avgLotSqFt": null,
     "avgDom": 95
   },
@@ -22,28 +22,28 @@
     "maxPrice": "$6,890,000"
   },
   "active": {
-    "count": 167,
+    "count": 168,
     "medianPrice": "$499,900",
-    "medianPricePerSqFt": "$282",
+    "medianPricePerSqFt": "$281",
     "waterfrontCount": 63,
-    "newConstructionCount": 45
+    "newConstructionCount": 44
   },
   "sold": {
     "count": 69,
     "medianPrice": "$444,999",
-    "medianDom": 45,
-    "saleToListRatio": "101.0%",
+    "medianDom": 43,
+    "saleToListRatio": "101.2%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 9.0,
+    "condo": 9.2,
     "sfhVilla": 5.1,
-    "blended": 6.3,
+    "blended": 6.4,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
-    "medianMonthlyAssociation": "$641",
+    "medianMonthlyAssociation": "$642",
     "medianMonthlyCondoFee": "$800",
     "minMonthlyCondoFee": "$105",
     "maxMonthlyCondoFee": "$3,869",
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 125,
+    "under900k": 126,
     "band900kTo1_5m": 22,
     "band1_5mTo3m": 15,
     "band3mPlus": 5
@@ -62,11 +62,24 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 167
+      "count": 168
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "N6146354",
+      "address": "6460 MOURNING DOVE DR #305",
+      "subdivision": "THE VISTAS AT WILD OAK BAY IV",
+      "soldPrice": "$650,000",
+      "soldDate": "2026-12-08",
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "livingSqFt": "2,582",
+      "yearBuilt": 1981,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4703831",
       "address": "9406 ANDOVER CIR",
@@ -118,19 +131,6 @@
       "yearBuilt": 1988,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4711791",
-      "address": "4528 CORAL BLVD",
-      "subdivision": "CORAL SHORES",
-      "soldPrice": "$635,000",
-      "soldDate": "2026-12-01",
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,650",
-      "yearBuilt": 1964,
-      "propertyType": "Residential",
-      "isWaterfront": true
     }
   ],
   "condoTiers": [],
@@ -157,10 +157,10 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 25,
-      "soldCount": 38,
-      "soldMedianPricePerSqFt": "$264",
-      "soldMedianPrice": "$434,000",
+      "activeCount": 26,
+      "soldCount": 39,
+      "soldMedianPricePerSqFt": "$259",
+      "soldMedianPrice": "$450,000",
       "lowSample": false
     },
     {
@@ -183,12 +183,12 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 6.3,
-    "monthsOfSupplyCondo": 9.0,
+    "monthsOfSupply": 6.4,
+    "monthsOfSupplyCondo": 9.2,
     "monthsOfSupplySfhVilla": 5.1,
     "label": "balanced market",
-    "activeCount": 167,
-    "sold365Count": 316,
+    "activeCount": 168,
+    "sold365Count": 313,
     "sold90Count": 69,
     "method": "active / (trailing-12mo closed / 12)"
   },
@@ -200,10 +200,10 @@
       "soldMedianPricePerSqFt": "$350"
     },
     "condo": {
-      "soldCount": 213,
-      "activeCount": 108,
-      "soldMedianPrice": "$390,000",
-      "soldMedianPricePerSqFt": "$234"
+      "soldCount": 214,
+      "activeCount": 109,
+      "soldMedianPrice": "$392,500",
+      "soldMedianPricePerSqFt": "$235"
     }
   },
   "boating": {
@@ -214,12 +214,12 @@
     {
       "facet": "balance",
       "q": "Is West Bradenton a buyer's or seller's market right now?",
-      "a": "With 167 active listings and roughly 26 closed sales a month (trailing 12 months), West Bradenton has about 6.3 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 168 active listings and roughly 26 closed sales a month (trailing 12 months), West Bradenton has about 6.4 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo in West Bradenton?",
-      "a": "Single-family homes sell around $750,000 ($350/sq ft), while condos, villas and townhouses sell around $390,000 ($234/sq ft)."
+      "a": "Single-family homes sell around $750,000 ($350/sq ft), while condos, villas and townhouses sell around $392,500 ($235/sq ft)."
     },
     {
       "facet": "range",
@@ -229,7 +229,7 @@
     {
       "facet": "speed",
       "q": "How quickly do homes sell in West Bradenton?",
-      "a": "Recently sold homes took a median 45 days on market and closed at 101.0% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 43 days on market and closed at 101.2% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
@@ -239,7 +239,7 @@
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees in West Bradenton?",
-      "a": "The median monthly condo fee is $800 and the median monthly association fee is $641."
+      "a": "The median monthly condo fee is $800 and the median monthly association fee is $642."
     }
   ],
   "costBreakdown90": null,
@@ -247,23 +247,23 @@
     {
       "slug": "west-bradenton-el-con-img-aqua",
       "name": "El Conquistador / IMG / Aqua",
-      "activeCount": 69,
-      "pendingCount": 9,
+      "activeCount": 70,
+      "pendingCount": 8,
       "activeMedianPrice": "$350,000",
-      "soldCount": 106,
-      "soldMedianPrice": "$375,000",
-      "soldMedianPricePerSqFt": "$190",
-      "soldMedianDom": 75,
+      "soldCount": 105,
+      "soldMedianPrice": "$375,500",
+      "soldMedianPricePerSqFt": "$204",
+      "soldMedianDom": 73,
       "soldSingleFamilyShare": "32%",
       "lowSample": false
     },
     {
       "slug": "west-bradenton-coral-shores-cortez",
       "name": "Coral Shores / Cortez",
-      "activeCount": 63,
+      "activeCount": 64,
       "pendingCount": 13,
-      "activeMedianPrice": "$550,000",
-      "soldCount": 112,
+      "activeMedianPrice": "$524,500",
+      "soldCount": 110,
       "soldMedianPrice": "$480,000",
       "soldMedianPricePerSqFt": "$319",
       "soldMedianDom": 72,
@@ -273,9 +273,9 @@
     {
       "slug": "west-bradenton-seaflower",
       "name": "SeaFlower",
-      "activeCount": 25,
-      "pendingCount": 25,
-      "activeMedianPrice": "$567,999",
+      "activeCount": 24,
+      "pendingCount": 26,
+      "activeMedianPrice": "$568,999",
       "soldCount": 87,
       "soldMedianPrice": "$499,195",
       "soldMedianPricePerSqFt": "$266",
@@ -319,16 +319,16 @@
           {
             "waterfront": "non_waterfront",
             "label": "Non-Waterfront",
-            "soldCount": 105,
-            "soldMedianPrice": "$680,000",
-            "soldMedianPricePerSqFt": "$323",
-            "soldMedianDom": 37,
+            "soldCount": 104,
+            "soldMedianPrice": "$682,500",
+            "soldMedianPricePerSqFt": "$324",
+            "soldMedianDom": 36,
             "activeCount": 38,
             "activeMedianPrice": "$886,950",
             "lowSample": false
           }
         ],
-        "waterfrontPremiumPerSqFt": "74%"
+        "waterfrontPremiumPerSqFt": "73%"
       },
       {
         "propertyType": "attached",
@@ -337,10 +337,10 @@
           {
             "waterfront": "waterfront",
             "label": "Waterfront",
-            "soldCount": 44,
-            "soldMedianPrice": "$411,000",
+            "soldCount": 43,
+            "soldMedianPrice": "$412,000",
             "soldMedianPricePerSqFt": "$270",
-            "soldMedianDom": 100,
+            "soldMedianDom": 101,
             "activeCount": 30,
             "activeMedianPrice": "$657,000",
             "lowSample": false
@@ -348,12 +348,12 @@
           {
             "waterfront": "non_waterfront",
             "label": "Non-Waterfront",
-            "soldCount": 135,
-            "soldMedianPrice": "$375,000",
-            "soldMedianPricePerSqFt": "$215",
-            "soldMedianDom": 77,
-            "activeCount": 78,
-            "activeMedianPrice": "$326,950",
+            "soldCount": 134,
+            "soldMedianPrice": "$379,750",
+            "soldMedianPricePerSqFt": "$216",
+            "soldMedianDom": 75,
+            "activeCount": 79,
+            "activeMedianPrice": "$334,900",
             "lowSample": false
           }
         ],

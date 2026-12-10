@@ -2,16 +2,16 @@
   "areaSlug": "bird-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-08T13:22:49.887390+00:00",
+  "lastUpdated": "2026-12-10T14:23:26.446506+00:00",
   "counts": {
-    "sold": 45,
-    "pending": 5,
+    "sold": 46,
+    "pending": 4,
     "active": 14,
     "total": 50
   },
   "metrics": {
-    "avgPrice": "$4,308,265",
-    "avgPricePerSqFt": "$1,138",
+    "avgPrice": "$4,304,265",
+    "avgPricePerSqFt": "$1,137",
     "avgYearBuilt": 1991,
     "avgLivingSqFt": "3,669",
     "avgLotSqFt": "14,854",
@@ -29,16 +29,16 @@
     "newConstructionCount": 5
   },
   "sold": {
-    "count": 6,
-    "medianPrice": "$2,687,500",
-    "medianDom": 192,
-    "saleToListRatio": "85.6%",
+    "count": 7,
+    "medianPrice": "$3,700,000",
+    "medianDom": 143,
+    "saleToListRatio": "87.0%",
     "windowDays": 90
   },
   "monthsOfSupply": {
     "condo": null,
-    "sfhVilla": 5.1,
-    "blended": 5.1,
+    "sfhVilla": 4.9,
+    "blended": 4.9,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -68,6 +68,19 @@
     }
   ],
   "recentSoldComps": [
+    {
+      "listingId": "A4709955",
+      "address": "222 ROBIN DR",
+      "subdivision": "BIRD KEY SUB",
+      "soldPrice": "$3,750,000",
+      "soldDate": "2026-12-09",
+      "bedrooms": 4,
+      "bathrooms": 4.5,
+      "livingSqFt": "3,002",
+      "yearBuilt": 2020,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4705380",
       "address": "101 SEAGULL LN",
@@ -119,19 +132,6 @@
       "yearBuilt": 1961,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4675575",
-      "address": "259 ROBIN DR",
-      "subdivision": "BIRD KEY SUB",
-      "soldPrice": "$7,275,000",
-      "soldDate": "2026-09-28",
-      "bedrooms": 3,
-      "bathrooms": 4.0,
-      "livingSqFt": "4,078",
-      "yearBuilt": 1996,
-      "propertyType": "Residential",
-      "isWaterfront": true
     }
   ],
   "condoTiers": [],
@@ -168,28 +168,28 @@
       "segment": "none",
       "label": "No water",
       "activeCount": 6,
-      "soldCount": 16,
-      "soldMedianPricePerSqFt": "$810",
-      "soldMedianPrice": "$1,960,000",
+      "soldCount": 17,
+      "soldMedianPricePerSqFt": "$834",
+      "soldMedianPrice": "$1,995,000",
       "lowSample": false
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 5.1,
+    "monthsOfSupply": 4.9,
     "monthsOfSupplyCondo": null,
-    "monthsOfSupplySfhVilla": 5.1,
-    "label": "balanced market",
+    "monthsOfSupplySfhVilla": 4.9,
+    "label": "seller's market",
     "activeCount": 14,
-    "sold365Count": 33,
-    "sold90Count": 6,
+    "sold365Count": 34,
+    "sold90Count": 7,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 45,
+      "soldCount": 46,
       "activeCount": 14,
-      "soldMedianPrice": "$3,950,000",
-      "soldMedianPricePerSqFt": "$1,109"
+      "soldMedianPrice": "$3,900,000",
+      "soldMedianPricePerSqFt": "$1,131"
     }
   },
   "boating": {
@@ -200,7 +200,7 @@
     {
       "facet": "balance",
       "q": "Is Bird Key a buyer's or seller's market right now?",
-      "a": "With 14 active listings and roughly 3 closed sales a month (trailing 12 months), Bird Key has about 5.1 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 14 active listings and roughly 3 closed sales a month (trailing 12 months), Bird Key has about 4.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "range",
@@ -210,7 +210,7 @@
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Bird Key?",
-      "a": "Recently sold homes took a median 192 days on market and closed at 85.6% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 143 days on market and closed at 87.0% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
