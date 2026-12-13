@@ -2,15 +2,15 @@
   "areaSlug": "west-bradenton",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-10T14:23:28.349289+00:00",
+  "lastUpdated": "2026-12-13T17:07:11.020143+00:00",
   "counts": {
-    "sold": 377,
-    "pending": 49,
-    "active": 168,
-    "total": 426
+    "sold": 378,
+    "pending": 47,
+    "active": 169,
+    "total": 425
   },
   "metrics": {
-    "avgPrice": "$647,027",
+    "avgPrice": "$647,340",
     "avgPricePerSqFt": "$310",
     "avgYearBuilt": 1997,
     "avgLivingSqFt": "1,979",
@@ -22,23 +22,23 @@
     "maxPrice": "$6,890,000"
   },
   "active": {
-    "count": 168,
+    "count": 169,
     "medianPrice": "$499,900",
-    "medianPricePerSqFt": "$281",
+    "medianPricePerSqFt": "$282",
     "waterfrontCount": 63,
     "newConstructionCount": 44
   },
   "sold": {
-    "count": 69,
+    "count": 70,
     "medianPrice": "$444,999",
-    "medianDom": 43,
-    "saleToListRatio": "101.2%",
+    "medianDom": 44,
+    "saleToListRatio": "101.1%",
     "windowDays": 90
   },
   "monthsOfSupply": {
     "condo": 9.2,
-    "sfhVilla": 5.1,
-    "blended": 6.4,
+    "sfhVilla": 5.2,
+    "blended": 6.5,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -55,18 +55,31 @@
   },
   "priceBands": {
     "under900k": 126,
-    "band900kTo1_5m": 22,
+    "band900kTo1_5m": 23,
     "band1_5mTo3m": 15,
     "band3mPlus": 5
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 168
+      "count": 169
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4694682",
+      "address": "4809 INDEPENDENCE DR",
+      "subdivision": "MOUNT VERNON PH 3",
+      "soldPrice": "$195,000",
+      "soldDate": "2026-12-10",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,335",
+      "yearBuilt": 1981,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "N6146354",
       "address": "6460 MOURNING DOVE DR #305",
@@ -118,19 +131,6 @@
       "yearBuilt": 1985,
       "propertyType": "Residential",
       "isWaterfront": true
-    },
-    {
-      "listingId": "TB8562236",
-      "address": "6015 COURTSIDE DR",
-      "subdivision": "RACQUET CLUB VILLAS AMD",
-      "soldPrice": "$170,000",
-      "soldDate": "2026-12-02",
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,896",
-      "yearBuilt": 1988,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [],
@@ -167,15 +167,15 @@
       "segment": "other_wf",
       "label": "Other waterfront",
       "activeCount": 12,
-      "soldCount": 24,
-      "soldMedianPricePerSqFt": "$251",
-      "soldMedianPrice": "$378,750",
+      "soldCount": 25,
+      "soldMedianPricePerSqFt": "$235",
+      "soldMedianPrice": "$350,000",
       "lowSample": false
     },
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 79,
+      "activeCount": 80,
       "soldCount": 210,
       "soldMedianPricePerSqFt": "$255",
       "soldMedianPrice": "$438,750",
@@ -183,27 +183,27 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 6.4,
+    "monthsOfSupply": 6.5,
     "monthsOfSupplyCondo": 9.2,
-    "monthsOfSupplySfhVilla": 5.1,
+    "monthsOfSupplySfhVilla": 5.2,
     "label": "balanced market",
-    "activeCount": 168,
-    "sold365Count": 313,
-    "sold90Count": 69,
+    "activeCount": 169,
+    "sold365Count": 312,
+    "sold90Count": 70,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 163,
-      "activeCount": 59,
+      "activeCount": 60,
       "soldMedianPrice": "$750,000",
       "soldMedianPricePerSqFt": "$350"
     },
     "condo": {
-      "soldCount": 214,
+      "soldCount": 215,
       "activeCount": 109,
-      "soldMedianPrice": "$392,500",
-      "soldMedianPricePerSqFt": "$235"
+      "soldMedianPrice": "$390,000",
+      "soldMedianPricePerSqFt": "$234"
     }
   },
   "boating": {
@@ -214,12 +214,12 @@
     {
       "facet": "balance",
       "q": "Is West Bradenton a buyer's or seller's market right now?",
-      "a": "With 168 active listings and roughly 26 closed sales a month (trailing 12 months), West Bradenton has about 6.4 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 169 active listings and roughly 26 closed sales a month (trailing 12 months), West Bradenton has about 6.5 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo in West Bradenton?",
-      "a": "Single-family homes sell around $750,000 ($350/sq ft), while condos, villas and townhouses sell around $392,500 ($235/sq ft)."
+      "a": "Single-family homes sell around $750,000 ($350/sq ft), while condos, villas and townhouses sell around $390,000 ($234/sq ft)."
     },
     {
       "facet": "range",
@@ -229,7 +229,7 @@
     {
       "facet": "speed",
       "q": "How quickly do homes sell in West Bradenton?",
-      "a": "Recently sold homes took a median 43 days on market and closed at 101.2% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 44 days on market and closed at 101.1% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
@@ -247,8 +247,8 @@
     {
       "slug": "west-bradenton-el-con-img-aqua",
       "name": "El Conquistador / IMG / Aqua",
-      "activeCount": 70,
-      "pendingCount": 8,
+      "activeCount": 71,
+      "pendingCount": 7,
       "activeMedianPrice": "$350,000",
       "soldCount": 105,
       "soldMedianPrice": "$375,500",
@@ -261,12 +261,12 @@
       "slug": "west-bradenton-coral-shores-cortez",
       "name": "Coral Shores / Cortez",
       "activeCount": 64,
-      "pendingCount": 13,
+      "pendingCount": 12,
       "activeMedianPrice": "$524,500",
-      "soldCount": 110,
+      "soldCount": 111,
       "soldMedianPrice": "$480,000",
-      "soldMedianPricePerSqFt": "$319",
-      "soldMedianDom": 72,
+      "soldMedianPricePerSqFt": "$317",
+      "soldMedianDom": 75,
       "soldSingleFamilyShare": "57%",
       "lowSample": false
     },
@@ -276,11 +276,11 @@
       "activeCount": 24,
       "pendingCount": 26,
       "activeMedianPrice": "$568,999",
-      "soldCount": 87,
-      "soldMedianPrice": "$499,195",
-      "soldMedianPricePerSqFt": "$266",
-      "soldMedianDom": 43,
-      "soldSingleFamilyShare": "43%",
+      "soldCount": 86,
+      "soldMedianPrice": "$487,098",
+      "soldMedianPricePerSqFt": "$265",
+      "soldMedianDom": 42,
+      "soldSingleFamilyShare": "42%",
       "lowSample": false
     },
     {
@@ -289,11 +289,11 @@
       "activeCount": 10,
       "pendingCount": 2,
       "activeMedianPrice": "$766,500",
-      "soldCount": 11,
-      "soldMedianPrice": "$700,000",
+      "soldCount": 10,
+      "soldMedianPrice": "$732,500",
       "soldMedianPricePerSqFt": "$246",
-      "soldMedianDom": 101,
-      "soldSingleFamilyShare": "18%",
+      "soldMedianDom": 124,
+      "soldSingleFamilyShare": "20%",
       "lowSample": false
     }
   ],
@@ -319,12 +319,12 @@
           {
             "waterfront": "non_waterfront",
             "label": "Non-Waterfront",
-            "soldCount": 104,
-            "soldMedianPrice": "$682,500",
-            "soldMedianPricePerSqFt": "$324",
-            "soldMedianDom": 36,
-            "activeCount": 38,
-            "activeMedianPrice": "$886,950",
+            "soldCount": 103,
+            "soldMedianPrice": "$685,000",
+            "soldMedianPricePerSqFt": "$325",
+            "soldMedianDom": 35,
+            "activeCount": 39,
+            "activeMedianPrice": "$898,900",
             "lowSample": false
           }
         ],
@@ -337,9 +337,9 @@
           {
             "waterfront": "waterfront",
             "label": "Waterfront",
-            "soldCount": 43,
-            "soldMedianPrice": "$412,000",
-            "soldMedianPricePerSqFt": "$270",
+            "soldCount": 42,
+            "soldMedianPrice": "$416,000",
+            "soldMedianPricePerSqFt": "$274",
             "soldMedianDom": 101,
             "activeCount": 30,
             "activeMedianPrice": "$657,000",
@@ -348,16 +348,16 @@
           {
             "waterfront": "non_waterfront",
             "label": "Non-Waterfront",
-            "soldCount": 134,
-            "soldMedianPrice": "$379,750",
-            "soldMedianPricePerSqFt": "$216",
-            "soldMedianDom": 75,
+            "soldCount": 135,
+            "soldMedianPrice": "$375,500",
+            "soldMedianPricePerSqFt": "$215",
+            "soldMedianDom": 77,
             "activeCount": 79,
-            "activeMedianPrice": "$334,900",
+            "activeMedianPrice": "$325,000",
             "lowSample": false
           }
         ],
-        "waterfrontPremiumPerSqFt": "25%"
+        "waterfrontPremiumPerSqFt": "27%"
       }
     ],
     "waterfrontDefinition": "Salt or brackish boating water: bay, harbor, saltwater canal, Intracoastal or lagoon frontage. Lake and pond lots are counted as non-waterfront.",

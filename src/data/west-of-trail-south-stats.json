@@ -2,15 +2,15 @@
   "areaSlug": "west-of-trail-south",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-10T14:23:25.564058+00:00",
+  "lastUpdated": "2026-12-13T17:07:08.541569+00:00",
   "counts": {
-    "sold": 354,
-    "pending": 22,
-    "active": 128,
+    "sold": 355,
+    "pending": 21,
+    "active": 130,
     "total": 376
   },
   "metrics": {
-    "avgPrice": "$647,596",
+    "avgPrice": "$647,463",
     "avgPricePerSqFt": "$329",
     "avgYearBuilt": 1980,
     "avgLivingSqFt": "1,772",
@@ -22,23 +22,23 @@
     "maxPrice": "$7,199,000"
   },
   "active": {
-    "count": 128,
+    "count": 130,
     "medianPrice": "$477,400",
-    "medianPricePerSqFt": "$325",
-    "waterfrontCount": 40,
+    "medianPricePerSqFt": "$326",
+    "waterfrontCount": 41,
     "newConstructionCount": 2
   },
   "sold": {
     "count": 66,
-    "medianPrice": "$421,725",
-    "medianDom": 23,
-    "saleToListRatio": "88.9%",
+    "medianPrice": "$431,669",
+    "medianDom": 24,
+    "saleToListRatio": "88.8%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.3,
+    "condo": 6.4,
     "sfhVilla": 6.0,
-    "blended": 6.1,
+    "blended": 6.2,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 98,
+    "under900k": 100,
     "band900kTo1_5m": 7,
     "band1_5mTo3m": 17,
     "band3mPlus": 6
@@ -62,11 +62,24 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 128
+      "count": 130
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4710039",
+      "address": "5122 KESTRAL PARK S",
+      "subdivision": "THE LANDINGS",
+      "soldPrice": "$1,200,000",
+      "soldDate": "2026-12-10",
+      "bedrooms": 4,
+      "bathrooms": 2.5,
+      "livingSqFt": "3,765",
+      "yearBuilt": 1985,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4707309",
       "address": "2429 WHIPPOORWILL CIR",
@@ -118,19 +131,6 @@
       "yearBuilt": 1964,
       "propertyType": "Residential",
       "isWaterfront": true
-    },
-    {
-      "listingId": "A4710673",
-      "address": "8846 FISHERMENS BAY DR",
-      "subdivision": "FISHERMENS BAY",
-      "soldPrice": "$2,400,000",
-      "soldDate": "2026-12-01",
-      "bedrooms": 4,
-      "bathrooms": 5.0,
-      "livingSqFt": "5,764",
-      "yearBuilt": 1998,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,11 +138,11 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 64,
-      "avgPrice": "$353,670",
-      "avgPricePerSqFt": "$289",
-      "avgLivingSqFt": "1,224",
-      "avgDom": 91
+      "activeCount": 66,
+      "avgPrice": "$360,241",
+      "avgPricePerSqFt": "$290",
+      "avgLivingSqFt": "1,242",
+      "avgDom": 92
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$976,333",
       "avgPricePerSqFt": "$437",
       "avgLivingSqFt": "2,071",
-      "avgDom": 72
+      "avgDom": 75
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$940,975",
       "avgPricePerSqFt": "$448",
       "avgLivingSqFt": "1,942",
-      "avgDom": 184
+      "avgDom": 188
     },
     {
       "tier": "2020plus",
@@ -205,7 +205,7 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 13,
+      "activeCount": 14,
       "soldCount": 39,
       "soldMedianPricePerSqFt": "$315",
       "soldMedianPrice": "$465,000",
@@ -214,7 +214,7 @@
     {
       "segment": "other_wf",
       "label": "Other waterfront",
-      "activeCount": 5,
+      "activeCount": 6,
       "soldCount": 14,
       "soldMedianPricePerSqFt": "$317",
       "soldMedianPrice": "$622,500",
@@ -224,50 +224,50 @@
       "segment": "none",
       "label": "No water",
       "activeCount": 75,
-      "soldCount": 224,
+      "soldCount": 225,
       "soldMedianPricePerSqFt": "$286",
-      "soldMedianPrice": "$421,250",
+      "soldMedianPrice": "$422,500",
       "lowSample": false
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 6.1,
-    "monthsOfSupplyCondo": 6.3,
+    "monthsOfSupply": 6.2,
+    "monthsOfSupplyCondo": 6.4,
     "monthsOfSupplySfhVilla": 6.0,
     "label": "balanced market",
-    "activeCount": 128,
-    "sold365Count": 252,
+    "activeCount": 130,
+    "sold365Count": 251,
     "sold90Count": 66,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 184,
+      "soldCount": 185,
       "activeCount": 51,
-      "soldMedianPrice": "$536,500",
-      "soldMedianPricePerSqFt": "$330"
+      "soldMedianPrice": "$538,000",
+      "soldMedianPricePerSqFt": "$327"
     },
     "condo": {
       "soldCount": 170,
-      "activeCount": 77,
+      "activeCount": 79,
       "soldMedianPrice": "$335,000",
       "soldMedianPricePerSqFt": "$251"
     }
   },
   "boating": {
     "activeWithDock": 20,
-    "activeWaterfront": 40
+    "activeWaterfront": 41
   },
   "marketQuestions": [
     {
       "facet": "balance",
       "q": "Is West Of Trail South a buyer's or seller's market right now?",
-      "a": "With 128 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 6.1 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 130 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 6.2 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on West Of Trail South?",
-      "a": "Single-family homes sell around $536,500 ($330/sq ft), while condos, villas and townhouses sell around $335,000 ($251/sq ft)."
+      "a": "Single-family homes sell around $538,000 ($327/sq ft), while condos, villas and townhouses sell around $335,000 ($251/sq ft)."
     },
     {
       "facet": "range",
@@ -277,12 +277,12 @@
     {
       "facet": "speed",
       "q": "How quickly do homes sell on West Of Trail South?",
-      "a": "Recently sold homes took a median 23 days on market and closed at 88.9% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 24 days on market and closed at 88.8% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many West Of Trail South homes have a dock?",
-      "a": "Of 40 active waterfront listings, 20 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 41 active waterfront listings, 20 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",
