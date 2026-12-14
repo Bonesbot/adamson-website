@@ -2,11 +2,11 @@
   "areaSlug": "st-armands-lido",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-13T17:07:04.363390+00:00",
+  "lastUpdated": "2026-12-14T12:03:10.048603+00:00",
   "counts": {
     "sold": 787,
     "pending": 10,
-    "active": 88,
+    "active": 89,
     "total": 797
   },
   "metrics": {
@@ -22,23 +22,23 @@
     "maxPrice": "$25,000,000"
   },
   "active": {
-    "count": 88,
-    "medianPrice": "$3,695,000",
-    "medianPricePerSqFt": "$1,083",
-    "waterfrontCount": 47,
+    "count": 89,
+    "medianPrice": "$3,590,000",
+    "medianPricePerSqFt": "$1,081",
+    "waterfrontCount": 48,
     "newConstructionCount": 21
   },
   "sold": {
-    "count": 48,
-    "medianPrice": "$5,775,000",
+    "count": 47,
+    "medianPrice": "$5,950,000",
     "medianDom": 11,
-    "saleToListRatio": "93.1%",
+    "saleToListRatio": "93.3%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 4.9,
+    "condo": 5.0,
     "sfhVilla": 15.5,
-    "blended": 7.5,
+    "blended": 7.6,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 26,
+    "under900k": 27,
     "band900kTo1_5m": 5,
     "band1_5mTo3m": 8,
     "band3mPlus": 49
@@ -62,7 +62,7 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 88
+      "count": 89
     }
   ],
   "buildingClasses": [],
@@ -138,11 +138,11 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 33,
-      "avgPrice": "$790,320",
-      "avgPricePerSqFt": "$710",
-      "avgLivingSqFt": "1,083",
-      "avgDom": 147
+      "activeCount": 34,
+      "avgPrice": "$780,457",
+      "avgPricePerSqFt": "$706",
+      "avgLivingSqFt": "1,075",
+      "avgDom": 144
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$5,252,500",
       "avgPricePerSqFt": "$1,187",
       "avgLivingSqFt": "4,260",
-      "avgDom": 134
+      "avgDom": 135
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$2,725,000",
       "avgPricePerSqFt": "$1,108",
       "avgLivingSqFt": "2,460",
-      "avgDom": 32
+      "avgDom": 33
     },
     {
       "tier": "2020plus",
@@ -196,7 +196,7 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 21,
+      "activeCount": 22,
       "soldCount": 20,
       "soldMedianPricePerSqFt": "$1,078",
       "soldMedianPrice": "$3,575,000",
@@ -222,13 +222,13 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 7.5,
-    "monthsOfSupplyCondo": 4.9,
+    "monthsOfSupply": 7.6,
+    "monthsOfSupplyCondo": 5.0,
     "monthsOfSupplySfhVilla": 15.5,
     "label": "buyer's market",
-    "activeCount": 88,
+    "activeCount": 89,
     "sold365Count": 141,
-    "sold90Count": 48,
+    "sold90Count": 47,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
@@ -240,14 +240,14 @@
     },
     "condo": {
       "soldCount": 740,
-      "activeCount": 44,
+      "activeCount": 45,
       "soldMedianPrice": "$760,000",
       "soldMedianPricePerSqFt": "$562"
     }
   },
   "boating": {
-    "activeWithDock": 16,
-    "activeWaterfront": 47
+    "activeWithDock": 17,
+    "activeWaterfront": 48
   },
   "marketQuestions": [
     {
@@ -258,7 +258,7 @@
     {
       "facet": "balance",
       "q": "Is St Armands Lido a buyer's or seller's market right now?",
-      "a": "With 88 active listings and roughly 12 closed sales a month (trailing 12 months), St Armands Lido has about 7.5 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 89 active listings and roughly 12 closed sales a month (trailing 12 months), St Armands Lido has about 7.6 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -268,17 +268,17 @@
     {
       "facet": "range",
       "q": "What's the price range on St Armands Lido?",
-      "a": "Active listings run from $229,000 to $25,000,000, with a median asking price of $3,695,000."
+      "a": "Active listings run from $229,000 to $25,000,000, with a median asking price of $3,590,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on St Armands Lido?",
-      "a": "Recently sold homes took a median 11 days on market and closed at 93.1% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 11 days on market and closed at 93.3% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many St Armands Lido homes have a dock?",
-      "a": "Of 47 active waterfront listings, 16 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 48 active waterfront listings, 17 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",
