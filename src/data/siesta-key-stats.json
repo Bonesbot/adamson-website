@@ -2,18 +2,18 @@
   "areaSlug": "siesta-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-15T12:17:05.135909+00:00",
+  "lastUpdated": "2026-12-16T12:13:05.996954+00:00",
   "counts": {
-    "sold": 795,
-    "pending": 37,
-    "active": 312,
-    "total": 832
+    "sold": 796,
+    "pending": 39,
+    "active": 311,
+    "total": 835
   },
   "metrics": {
-    "avgPrice": "$1,352,051",
-    "avgPricePerSqFt": "$696",
+    "avgPrice": "$1,356,230",
+    "avgPricePerSqFt": "$698",
     "avgYearBuilt": 1979,
-    "avgLivingSqFt": "1,770",
+    "avgLivingSqFt": "1,771",
     "avgLotSqFt": null,
     "avgDom": 100
   },
@@ -22,22 +22,22 @@
     "maxPrice": "$26,000,000"
   },
   "active": {
-    "count": 312,
-    "medianPrice": "$1,099,500",
-    "medianPricePerSqFt": "$741",
-    "waterfrontCount": 188,
+    "count": 311,
+    "medianPrice": "$1,100,000",
+    "medianPricePerSqFt": "$742",
+    "waterfrontCount": 186,
     "newConstructionCount": 40
   },
   "sold": {
-    "count": 83,
-    "medianPrice": "$1,050,000",
-    "medianDom": 81,
-    "saleToListRatio": "89.7%",
+    "count": 84,
+    "medianPrice": "$1,022,500",
+    "medianDom": 79,
+    "saleToListRatio": "89.8%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 8.5,
-    "sfhVilla": 8.0,
+    "condo": 8.4,
+    "sfhVilla": 8.1,
     "blended": 8.3,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 144,
+    "under900k": 143,
     "band900kTo1_5m": 46,
     "band1_5mTo3m": 58,
     "band3mPlus": 64
@@ -62,11 +62,24 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 312
+      "count": 311
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4711818",
+      "address": "40 SANDY COVE RD #4C",
+      "subdivision": "SANDY COVE",
+      "soldPrice": "$899,999",
+      "soldDate": "2026-12-15",
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,765",
+      "yearBuilt": 1968,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4710962",
       "address": "5855 MIDNIGHT PASS RD #611",
@@ -118,19 +131,6 @@
       "yearBuilt": 1980,
       "propertyType": "Residential",
       "isWaterfront": true
-    },
-    {
-      "listingId": "A4707425",
-      "address": "120 WHISPERING SANDS DR #V20",
-      "subdivision": "WHISPERING SANDS",
-      "soldPrice": "$725,000",
-      "soldDate": "2026-12-08",
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "livingSqFt": "1,640",
-      "yearBuilt": 1968,
-      "propertyType": "Residential",
-      "isWaterfront": true
     }
   ],
   "condoTiers": [
@@ -138,11 +138,11 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 184,
-      "avgPrice": "$823,508",
+      "activeCount": 182,
+      "avgPrice": "$821,980",
       "avgPricePerSqFt": "$692",
-      "avgLivingSqFt": "1,180",
-      "avgDom": 113
+      "avgLivingSqFt": "1,178",
+      "avgDom": 112
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$1,547,100",
       "avgPricePerSqFt": "$751",
       "avgLivingSqFt": "2,100",
-      "avgDom": 143
+      "avgDom": 144
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$2,639,000",
       "avgPricePerSqFt": "$1,029",
       "avgLivingSqFt": "2,557",
-      "avgDom": 103
+      "avgDom": 104
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$4,398,333",
       "avgPricePerSqFt": "$1,388",
       "avgLivingSqFt": "3,417",
-      "avgDom": 242
+      "avgDom": 243
     }
   ],
   "condoTiersScope": {
@@ -187,7 +187,7 @@
     {
       "segment": "gulf_beachfront",
       "label": "Gulf / Beachfront",
-      "activeCount": 88,
+      "activeCount": 87,
       "soldCount": 281,
       "soldMedianPricePerSqFt": "$753",
       "soldMedianPrice": "$1,000,000",
@@ -196,7 +196,7 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 95,
+      "activeCount": 94,
       "soldCount": 244,
       "soldMedianPricePerSqFt": "$582",
       "soldMedianPrice": "$1,115,000",
@@ -206,9 +206,9 @@
       "segment": "waterview",
       "label": "Water view (not waterfront)",
       "activeCount": 46,
-      "soldCount": 100,
-      "soldMedianPricePerSqFt": "$595",
-      "soldMedianPrice": "$730,500",
+      "soldCount": 101,
+      "soldMedianPricePerSqFt": "$592",
+      "soldMedianPrice": "$731,000",
       "lowSample": false
     },
     {
@@ -223,7 +223,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 78,
+      "activeCount": 79,
       "soldCount": 158,
       "soldMedianPricePerSqFt": "$575",
       "soldMedianPrice": "$770,625",
@@ -232,31 +232,31 @@
   ],
   "marketBalance": {
     "monthsOfSupply": 8.3,
-    "monthsOfSupplyCondo": 8.5,
-    "monthsOfSupplySfhVilla": 8.0,
+    "monthsOfSupplyCondo": 8.4,
+    "monthsOfSupplySfhVilla": 8.1,
     "label": "buyer's market",
-    "activeCount": 312,
-    "sold365Count": 453,
-    "sold90Count": 83,
+    "activeCount": 311,
+    "sold365Count": 452,
+    "sold90Count": 84,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 241,
-      "activeCount": 104,
+      "activeCount": 105,
       "soldMedianPrice": "$1,550,000",
       "soldMedianPricePerSqFt": "$677"
     },
     "condo": {
-      "soldCount": 554,
-      "activeCount": 208,
-      "soldMedianPrice": "$787,500",
+      "soldCount": 555,
+      "activeCount": 206,
+      "soldMedianPrice": "$790,000",
       "soldMedianPricePerSqFt": "$627"
     }
   },
   "boating": {
-    "activeWithDock": 90,
-    "activeWaterfront": 188
+    "activeWithDock": 89,
+    "activeWaterfront": 186
   },
   "marketQuestions": [
     {
@@ -267,27 +267,27 @@
     {
       "facet": "balance",
       "q": "Is Siesta Key a buyer's or seller's market right now?",
-      "a": "With 312 active listings and roughly 38 closed sales a month (trailing 12 months), Siesta Key has about 8.3 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 311 active listings and roughly 38 closed sales a month (trailing 12 months), Siesta Key has about 8.3 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on Siesta Key?",
-      "a": "Single-family homes sell around $1,550,000 ($677/sq ft), while condos, villas and townhouses sell around $787,500 ($627/sq ft)."
+      "a": "Single-family homes sell around $1,550,000 ($677/sq ft), while condos, villas and townhouses sell around $790,000 ($627/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on Siesta Key?",
-      "a": "Active listings run from $225,000 to $26,000,000, with a median asking price of $1,099,500."
+      "a": "Active listings run from $225,000 to $26,000,000, with a median asking price of $1,100,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Siesta Key?",
-      "a": "Recently sold homes took a median 81 days on market and closed at 89.7% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 79 days on market and closed at 89.8% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Siesta Key homes have a dock?",
-      "a": "Of 188 active waterfront listings, 90 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 186 active waterfront listings, 89 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",

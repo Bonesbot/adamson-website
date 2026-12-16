@@ -2,15 +2,15 @@
   "areaSlug": "longboat-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-15T12:17:03.444065+00:00",
+  "lastUpdated": "2026-12-16T12:13:03.642375+00:00",
   "counts": {
     "sold": 1316,
-    "pending": 36,
-    "active": 293,
-    "total": 1352
+    "pending": 37,
+    "active": 296,
+    "total": 1353
   },
   "metrics": {
-    "avgPrice": "$2,013,901",
+    "avgPrice": "$2,013,890",
     "avgPricePerSqFt": "$802",
     "avgYearBuilt": 1985,
     "avgLivingSqFt": "2,197",
@@ -22,10 +22,10 @@
     "maxPrice": "$30,300,000"
   },
   "active": {
-    "count": 293,
-    "medianPrice": "$1,149,000",
+    "count": 296,
+    "medianPrice": "$1,162,000",
     "medianPricePerSqFt": "$711",
-    "waterfrontCount": 209,
+    "waterfrontCount": 210,
     "newConstructionCount": 25
   },
   "sold": {
@@ -36,9 +36,9 @@
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.3,
-    "sfhVilla": 8.7,
-    "blended": 7.0,
+    "condo": 6.4,
+    "sfhVilla": 8.9,
+    "blended": 7.1,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -55,14 +55,14 @@
   },
   "priceBands": {
     "under900k": 118,
-    "band900kTo1_5m": 58,
+    "band900kTo1_5m": 59,
     "band1_5mTo3m": 56,
-    "band3mPlus": 61
+    "band3mPlus": 63
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 293
+      "count": 296
     }
   ],
   "buildingClasses": [],
@@ -138,21 +138,21 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 161,
-      "avgPrice": "$858,131",
-      "avgPricePerSqFt": "$627",
-      "avgLivingSqFt": "1,369",
+      "activeCount": 162,
+      "avgPrice": "$857,773",
+      "avgPricePerSqFt": "$626",
+      "avgLivingSqFt": "1,373",
       "avgDom": 136
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
-      "activeCount": 34,
-      "avgPrice": "$2,809,957",
-      "avgPricePerSqFt": "$983",
-      "avgLivingSqFt": "2,576",
-      "avgDom": 131
+      "activeCount": 35,
+      "avgPrice": "$2,875,101",
+      "avgPricePerSqFt": "$1,005",
+      "avgLivingSqFt": "2,580",
+      "avgDom": 126
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$4,615,000",
       "avgPricePerSqFt": "$1,272",
       "avgLivingSqFt": "3,595",
-      "avgDom": 119
+      "avgDom": 120
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$8,086,428",
       "avgPricePerSqFt": "$2,090",
       "avgLivingSqFt": "3,376",
-      "avgDom": 117
+      "avgDom": 118
     }
   ],
   "condoTiersScope": {
@@ -205,7 +205,7 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 41,
+      "activeCount": 42,
       "soldCount": 114,
       "soldMedianPricePerSqFt": "$613",
       "soldMedianPrice": "$1,157,500",
@@ -214,7 +214,7 @@
     {
       "segment": "other_wf",
       "label": "Other waterfront",
-      "activeCount": 4,
+      "activeCount": 5,
       "soldCount": 23,
       "soldMedianPricePerSqFt": "$451",
       "soldMedianPrice": "$1,175,000",
@@ -223,7 +223,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 43,
+      "activeCount": 44,
       "soldCount": 189,
       "soldMedianPricePerSqFt": "$479",
       "soldMedianPrice": "$825,000",
@@ -231,32 +231,32 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 7.0,
-    "monthsOfSupplyCondo": 6.3,
-    "monthsOfSupplySfhVilla": 8.7,
-    "label": "balanced market",
-    "activeCount": 293,
-    "sold365Count": 503,
+    "monthsOfSupply": 7.1,
+    "monthsOfSupplyCondo": 6.4,
+    "monthsOfSupplySfhVilla": 8.9,
+    "label": "buyer's market",
+    "activeCount": 296,
+    "sold365Count": 499,
     "sold90Count": 83,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 335,
-      "activeCount": 85,
+      "activeCount": 86,
       "soldMedianPrice": "$2,100,000",
       "soldMedianPricePerSqFt": "$727"
     },
     "condo": {
       "soldCount": 978,
-      "activeCount": 206,
+      "activeCount": 208,
       "soldMedianPrice": "$1,000,000",
       "soldMedianPricePerSqFt": "$645"
     }
   },
   "boating": {
     "activeWithDock": 82,
-    "activeWaterfront": 209
+    "activeWaterfront": 210
   },
   "marketQuestions": [
     {
@@ -267,7 +267,7 @@
     {
       "facet": "balance",
       "q": "Is it a good time to buy on Longboat Key?",
-      "a": "With 293 active listings and roughly 42 closed sales a month (trailing 12 months), Longboat Key has about 7.0 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 296 active listings and roughly 42 closed sales a month (trailing 12 months), Longboat Key has about 7.1 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "speed",
@@ -277,7 +277,7 @@
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Longboat Key homes have a dock?",
-      "a": "Of 209 active waterfront listings, 82 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 210 active waterfront listings, 82 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",
