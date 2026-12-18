@@ -2,16 +2,16 @@
   "areaSlug": "siesta-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-17T12:18:18.078465+00:00",
+  "lastUpdated": "2026-12-18T12:05:25.761366+00:00",
   "counts": {
-    "sold": 797,
-    "pending": 38,
-    "active": 314,
+    "sold": 800,
+    "pending": 35,
+    "active": 317,
     "total": 835
   },
   "metrics": {
-    "avgPrice": "$1,356,195",
-    "avgPricePerSqFt": "$698",
+    "avgPrice": "$1,351,094",
+    "avgPricePerSqFt": "$697",
     "avgYearBuilt": 1979,
     "avgLivingSqFt": "1,771",
     "avgLotSqFt": null,
@@ -22,28 +22,28 @@
     "maxPrice": "$26,000,000"
   },
   "active": {
-    "count": 314,
-    "medianPrice": "$1,099,500",
-    "medianPricePerSqFt": "$743",
-    "waterfrontCount": 186,
+    "count": 317,
+    "medianPrice": "$1,100,000",
+    "medianPricePerSqFt": "$742",
+    "waterfrontCount": 188,
     "newConstructionCount": 40
   },
   "sold": {
-    "count": 83,
-    "medianPrice": "$980,000",
-    "medianDom": 77,
-    "saleToListRatio": "90.0%",
+    "count": 84,
+    "medianPrice": "$987,500",
+    "medianDom": 70,
+    "saleToListRatio": "90.1%",
     "windowDays": 90
   },
   "monthsOfSupply": {
     "condo": 8.5,
-    "sfhVilla": 8.1,
-    "blended": 8.3,
+    "sfhVilla": 8.3,
+    "blended": 8.4,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
-    "medianMonthlyAssociation": "$1,156",
+    "medianMonthlyAssociation": "$1,152",
     "medianMonthlyCondoFee": "$1,260",
     "minMonthlyCondoFee": "$208",
     "maxMonthlyCondoFee": "$8,995",
@@ -55,18 +55,57 @@
   },
   "priceBands": {
     "under900k": 143,
-    "band900kTo1_5m": 49,
+    "band900kTo1_5m": 51,
     "band1_5mTo3m": 58,
-    "band3mPlus": 64
+    "band3mPlus": 65
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 314
+      "count": 317
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4710685",
+      "address": "1430 POINT CRISP RD",
+      "subdivision": "POINT CRISP 2ND ADD",
+      "soldPrice": "$11,850,000",
+      "soldDate": "2026-12-17",
+      "bedrooms": 4,
+      "bathrooms": 6.5,
+      "livingSqFt": "5,301",
+      "yearBuilt": 2022,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
+    {
+      "listingId": "A4707555",
+      "address": "8302 MIDNIGHT PASS RD",
+      "subdivision": "OCEAN VIEW",
+      "soldPrice": "$1,350,000",
+      "soldDate": "2026-12-17",
+      "bedrooms": 4,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,659",
+      "yearBuilt": 1953,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
+    {
+      "listingId": "A4703214",
+      "address": "8977 MIDNIGHT PASS RD #219",
+      "subdivision": "SUNRISE COVE SEC 3",
+      "soldPrice": "$435,000",
+      "soldDate": "2026-12-17",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,093",
+      "yearBuilt": 1974,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "A4713093",
       "address": "6415 MIDNIGHT PASS RD #901",
@@ -92,45 +131,6 @@
       "yearBuilt": 1968,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4710962",
-      "address": "5855 MIDNIGHT PASS RD #611",
-      "subdivision": "HARBOR TOWERS Y & R",
-      "soldPrice": "$599,000",
-      "soldDate": "2026-12-11",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,165",
-      "yearBuilt": 1976,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4697723",
-      "address": "8625 MIDNIGHT PASS RD #208B",
-      "subdivision": "BAY TREE CLUB",
-      "soldPrice": "$469,000",
-      "soldDate": "2026-12-10",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,160",
-      "yearBuilt": 1970,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4694262",
-      "address": "5880 MIDNIGHT PASS RD #907",
-      "subdivision": "CASARINA",
-      "soldPrice": "$1,700,000",
-      "soldDate": "2026-12-09",
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "livingSqFt": "2,165",
-      "yearBuilt": 1982,
-      "propertyType": "Residential",
-      "isWaterfront": true
     }
   ],
   "condoTiers": [
@@ -139,10 +139,10 @@
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
       "activeCount": 184,
-      "avgPrice": "$825,241",
+      "avgPrice": "$823,942",
       "avgPricePerSqFt": "$697",
       "avgLivingSqFt": "1,176",
-      "avgDom": 111
+      "avgDom": 112
     },
     {
       "tier": "1990to2005",
@@ -152,17 +152,17 @@
       "avgPrice": "$1,492,280",
       "avgPricePerSqFt": "$711",
       "avgLivingSqFt": "2,170",
-      "avgDom": 130
+      "avgDom": 131
     },
     {
       "tier": "2006to2019",
       "label": "2006 \u2013 2019",
       "rangeLabel": "2006 through 2019",
       "activeCount": 6,
-      "avgPrice": "$2,639,000",
-      "avgPricePerSqFt": "$1,029",
+      "avgPrice": "$2,605,667",
+      "avgPricePerSqFt": "$1,019",
       "avgLivingSqFt": "2,557",
-      "avgDom": 105
+      "avgDom": 106
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$4,398,333",
       "avgPricePerSqFt": "$1,388",
       "avgLivingSqFt": "3,417",
-      "avgDom": 244
+      "avgDom": 245
     }
   ],
   "condoTiersScope": {
@@ -196,8 +196,8 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 94,
-      "soldCount": 244,
+      "activeCount": 96,
+      "soldCount": 247,
       "soldMedianPricePerSqFt": "$582",
       "soldMedianPrice": "$1,115,000",
       "lowSample": false
@@ -223,7 +223,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 80,
+      "activeCount": 81,
       "soldCount": 159,
       "soldMedianPricePerSqFt": "$574",
       "soldMedianPrice": "$770,000",
@@ -231,32 +231,32 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 8.3,
+    "monthsOfSupply": 8.4,
     "monthsOfSupplyCondo": 8.5,
-    "monthsOfSupplySfhVilla": 8.1,
+    "monthsOfSupplySfhVilla": 8.3,
     "label": "buyer's market",
-    "activeCount": 314,
-    "sold365Count": 452,
-    "sold90Count": 83,
+    "activeCount": 317,
+    "sold365Count": 454,
+    "sold90Count": 84,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 241,
-      "activeCount": 105,
+      "soldCount": 243,
+      "activeCount": 108,
       "soldMedianPrice": "$1,550,000",
-      "soldMedianPricePerSqFt": "$677"
+      "soldMedianPricePerSqFt": "$678"
     },
     "condo": {
-      "soldCount": 556,
+      "soldCount": 557,
       "activeCount": 209,
-      "soldMedianPrice": "$787,500",
+      "soldMedianPrice": "$785,000",
       "soldMedianPricePerSqFt": "$626"
     }
   },
   "boating": {
-    "activeWithDock": 90,
-    "activeWaterfront": 186
+    "activeWithDock": 91,
+    "activeWaterfront": 188
   },
   "marketQuestions": [
     {
@@ -267,32 +267,32 @@
     {
       "facet": "balance",
       "q": "Is Siesta Key a buyer's or seller's market right now?",
-      "a": "With 314 active listings and roughly 38 closed sales a month (trailing 12 months), Siesta Key has about 8.3 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 317 active listings and roughly 38 closed sales a month (trailing 12 months), Siesta Key has about 8.4 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on Siesta Key?",
-      "a": "Single-family homes sell around $1,550,000 ($677/sq ft), while condos, villas and townhouses sell around $787,500 ($626/sq ft)."
+      "a": "Single-family homes sell around $1,550,000 ($678/sq ft), while condos, villas and townhouses sell around $785,000 ($626/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on Siesta Key?",
-      "a": "Active listings run from $225,000 to $26,000,000, with a median asking price of $1,099,500."
+      "a": "Active listings run from $225,000 to $26,000,000, with a median asking price of $1,100,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Siesta Key?",
-      "a": "Recently sold homes took a median 77 days on market and closed at 90.0% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 70 days on market and closed at 90.1% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Siesta Key homes have a dock?",
-      "a": "Of 186 active waterfront listings, 90 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 188 active waterfront listings, 91 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on Siesta Key?",
-      "a": "The median monthly condo fee is $1,260 and the median monthly association fee is $1,156."
+      "a": "The median monthly condo fee is $1,260 and the median monthly association fee is $1,152."
     }
   ],
   "costBreakdown90": null
