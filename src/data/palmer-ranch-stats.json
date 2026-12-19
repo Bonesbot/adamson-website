@@ -2,18 +2,18 @@
   "areaSlug": "palmer-ranch",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-18T12:05:31.141937+00:00",
+  "lastUpdated": "2026-12-19T12:15:00.775241+00:00",
   "counts": {
-    "sold": 1043,
-    "pending": 48,
-    "active": 232,
-    "total": 1091
+    "sold": 1045,
+    "pending": 45,
+    "active": 237,
+    "total": 1090
   },
   "metrics": {
-    "avgPrice": "$556,644",
+    "avgPrice": "$556,135",
     "avgPricePerSqFt": "$262",
     "avgYearBuilt": 2001,
-    "avgLivingSqFt": "2,036",
+    "avgLivingSqFt": "2,034",
     "avgLotSqFt": null,
     "avgDom": 78
   },
@@ -22,23 +22,23 @@
     "maxPrice": "$3,499,999"
   },
   "active": {
-    "count": 232,
-    "medianPrice": "$442,000",
-    "medianPricePerSqFt": "$250",
-    "waterfrontCount": 42,
+    "count": 237,
+    "medianPrice": "$449,000",
+    "medianPricePerSqFt": "$251",
+    "waterfrontCount": 45,
     "newConstructionCount": 32
   },
   "sold": {
-    "count": 148,
-    "medianPrice": "$478,750",
+    "count": 150,
+    "medianPrice": "$482,000",
     "medianDom": 46,
     "saleToListRatio": "93.0%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.4,
-    "sfhVilla": 3.1,
-    "blended": 3.9,
+    "condo": 6.3,
+    "sfhVilla": 3.2,
+    "blended": 4.0,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,29 +54,42 @@
     }
   },
   "priceBands": {
-    "under900k": 212,
+    "under900k": 216,
     "band900kTo1_5m": 16,
-    "band1_5mTo3m": 3,
+    "band1_5mTo3m": 4,
     "band3mPlus": 1
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 232
+      "count": 237
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
     {
-      "listingId": "A4708700",
-      "address": "8488 WOODBRIAR DR",
-      "subdivision": "DEER CREEK UNIT 3",
-      "soldPrice": "$875,000",
-      "soldDate": "2026-12-17",
+      "listingId": "A4698664",
+      "address": "5542 NATIVE HENNA CT",
+      "subdivision": "PROMENADE ESTATES PH I",
+      "soldPrice": "$920,000",
+      "soldDate": "2026-12-18",
       "bedrooms": 4,
-      "bathrooms": 3.0,
-      "livingSqFt": "2,879",
-      "yearBuilt": 1994,
+      "bathrooms": 4.0,
+      "livingSqFt": "3,182",
+      "yearBuilt": 2020,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
+      "listingId": "A4709942",
+      "address": "3656 BENEVA OAKS BLVD",
+      "subdivision": "BENEVA OAKS",
+      "soldPrice": "$835,000",
+      "soldDate": "2026-12-18",
+      "bedrooms": 3,
+      "bathrooms": 4.0,
+      "livingSqFt": "3,082",
+      "yearBuilt": 1984,
       "propertyType": "Residential",
       "isWaterfront": false
     },
@@ -94,6 +107,19 @@
       "isWaterfront": false
     },
     {
+      "listingId": "A4708700",
+      "address": "8488 WOODBRIAR DR",
+      "subdivision": "DEER CREEK UNIT 3",
+      "soldPrice": "$875,000",
+      "soldDate": "2026-12-17",
+      "bedrooms": 4,
+      "bathrooms": 3.0,
+      "livingSqFt": "2,879",
+      "yearBuilt": 1994,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
       "listingId": "A4714105",
       "address": "5420 CICERNONE ST #203",
       "subdivision": "ESPLANADE ON PALMER RANCH",
@@ -105,32 +131,6 @@
       "yearBuilt": 2019,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4691721",
-      "address": "8652 MILESTONE DR",
-      "subdivision": "PROMENADE EAST",
-      "soldPrice": "$318,300",
-      "soldDate": "2026-12-17",
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "livingSqFt": "1,724",
-      "yearBuilt": 2021,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4712935",
-      "address": "4141 ENTRADA CT",
-      "subdivision": "MIRA LAGO AT PALMER RANCH PH 1",
-      "soldPrice": "$330,000",
-      "soldDate": "2026-12-16",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,707",
-      "yearBuilt": 1993,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -139,19 +139,19 @@
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
       "activeCount": 34,
-      "avgPrice": "$318,023",
-      "avgPricePerSqFt": "$192",
+      "avgPrice": "$317,141",
+      "avgPricePerSqFt": "$191",
       "avgLivingSqFt": "1,656",
-      "avgDom": 124
+      "avgDom": 125
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
       "activeCount": 75,
-      "avgPrice": "$269,009",
-      "avgPricePerSqFt": "$217",
-      "avgLivingSqFt": "1,231",
+      "avgPrice": "$272,808",
+      "avgPricePerSqFt": "$218",
+      "avgLivingSqFt": "1,243",
       "avgDom": 134
     },
     {
@@ -162,7 +162,7 @@
       "avgPrice": "$404,760",
       "avgPricePerSqFt": "$238",
       "avgLivingSqFt": "1,709",
-      "avgDom": 63
+      "avgDom": 64
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$394,574",
       "avgPricePerSqFt": "$251",
       "avgLivingSqFt": "1,568",
-      "avgDom": 74
+      "avgDom": 75
     }
   ],
   "condoTiersScope": {
@@ -196,8 +196,8 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 49,
-      "soldCount": 242,
+      "activeCount": 50,
+      "soldCount": 243,
       "soldMedianPricePerSqFt": "$259",
       "soldMedianPrice": "$475,000",
       "lowSample": false
@@ -205,7 +205,7 @@
     {
       "segment": "other_wf",
       "label": "Other waterfront",
-      "activeCount": 42,
+      "activeCount": 45,
       "soldCount": 220,
       "soldMedianPricePerSqFt": "$277",
       "soldMedianPrice": "$606,000",
@@ -214,27 +214,27 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 141,
-      "soldCount": 579,
+      "activeCount": 142,
+      "soldCount": 580,
       "soldMedianPricePerSqFt": "$243",
-      "soldMedianPrice": "$435,000",
+      "soldMedianPrice": "$437,500",
       "lowSample": false
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 3.9,
-    "monthsOfSupplyCondo": 6.4,
-    "monthsOfSupplySfhVilla": 3.1,
+    "monthsOfSupply": 4.0,
+    "monthsOfSupplyCondo": 6.3,
+    "monthsOfSupplySfhVilla": 3.2,
     "label": "seller's market",
-    "activeCount": 232,
-    "sold365Count": 710,
-    "sold90Count": 148,
+    "activeCount": 237,
+    "sold365Count": 708,
+    "sold90Count": 150,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 591,
-      "activeCount": 101,
+      "soldCount": 593,
+      "activeCount": 106,
       "soldMedianPrice": "$650,000",
       "soldMedianPricePerSqFt": "$289"
     },
@@ -247,13 +247,13 @@
   },
   "boating": {
     "activeWithDock": 1,
-    "activeWaterfront": 42
+    "activeWaterfront": 45
   },
   "marketQuestions": [
     {
       "facet": "balance",
       "q": "Is Palmer Ranch a buyer's or seller's market right now?",
-      "a": "With 232 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 3.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 237 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 4.0 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -263,7 +263,7 @@
     {
       "facet": "range",
       "q": "What's the price range on Palmer Ranch?",
-      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $442,000."
+      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $449,000."
     },
     {
       "facet": "speed",
@@ -273,7 +273,7 @@
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Palmer Ranch homes have a dock?",
-      "a": "Of 42 active waterfront listings, 1 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 45 active waterfront listings, 1 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",

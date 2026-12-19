@@ -2,18 +2,18 @@
   "areaSlug": "downtown-sarasota",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-18T12:05:26.688299+00:00",
+  "lastUpdated": "2026-12-19T12:14:56.573536+00:00",
   "counts": {
-    "sold": 353,
+    "sold": 354,
     "pending": 66,
-    "active": 216,
-    "total": 419
+    "active": 218,
+    "total": 420
   },
   "metrics": {
-    "avgPrice": "$2,014,983",
-    "avgPricePerSqFt": "$833",
+    "avgPrice": "$2,023,744",
+    "avgPricePerSqFt": "$834",
     "avgYearBuilt": 2003,
-    "avgLivingSqFt": "2,150",
+    "avgLivingSqFt": "2,155",
     "avgLotSqFt": null,
     "avgDom": 98
   },
@@ -22,29 +22,29 @@
     "maxPrice": "$14,450,000"
   },
   "active": {
-    "count": 216,
-    "medianPrice": "$1,974,500",
-    "medianPricePerSqFt": "$887",
-    "waterfrontCount": 56,
+    "count": 218,
+    "medianPrice": "$1,950,000",
+    "medianPricePerSqFt": "$886",
+    "waterfrontCount": 57,
     "newConstructionCount": 86
   },
   "sold": {
-    "count": 63,
+    "count": 64,
     "medianPrice": "$2,250,000",
-    "medianDom": 25,
-    "saleToListRatio": "92.7%",
+    "medianDom": 24,
+    "saleToListRatio": "92.9%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 9.5,
+    "condo": 9.7,
     "sfhVilla": 13.6,
-    "blended": 9.7,
+    "blended": 9.9,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
-    "medianMonthlyAssociation": "$1,844",
-    "medianMonthlyCondoFee": "$1,982",
+    "medianMonthlyAssociation": "$1,842",
+    "medianMonthlyCondoFee": "$1,990",
     "minMonthlyCondoFee": "$173",
     "maxMonthlyCondoFee": "$11,729",
     "condoFeeRange": {
@@ -54,19 +54,32 @@
     }
   },
   "priceBands": {
-    "under900k": 54,
-    "band900kTo1_5m": 35,
+    "under900k": 55,
+    "band900kTo1_5m": 36,
     "band1_5mTo3m": 58,
     "band3mPlus": 69
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 216
+      "count": 218
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4716616",
+      "address": "555 QUAY COMMONS #901",
+      "subdivision": "RITZ-CARLTON RESIDENCES, SARASOTA BAY",
+      "soldPrice": "$5,694,681",
+      "soldDate": "2026-12-18",
+      "bedrooms": 4,
+      "bathrooms": 4.5,
+      "livingSqFt": "4,223",
+      "yearBuilt": 2024,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "A4716333",
       "address": "301 QUAY #901",
@@ -118,19 +131,6 @@
       "yearBuilt": 2024,
       "propertyType": "Residential",
       "isWaterfront": true
-    },
-    {
-      "listingId": "A4586937",
-      "address": "555 QUAY COMMONS #1401",
-      "subdivision": "RITZ-CARLTON RESIDENCES, SARASOTA BAY",
-      "soldPrice": "$6,595,030",
-      "soldDate": "2026-12-14",
-      "bedrooms": 4,
-      "bathrooms": 4.5,
-      "livingSqFt": "4,223",
-      "yearBuilt": 2024,
-      "propertyType": "Residential",
-      "isWaterfront": true
     }
   ],
   "condoTiers": [
@@ -138,31 +138,31 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 50,
-      "avgPrice": "$1,112,612",
-      "avgPricePerSqFt": "$662",
-      "avgLivingSqFt": "1,567",
-      "avgDom": 136
+      "activeCount": 52,
+      "avgPrice": "$1,105,800",
+      "avgPricePerSqFt": "$665",
+      "avgLivingSqFt": "1,556",
+      "avgDom": 132
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
       "activeCount": 28,
-      "avgPrice": "$2,241,725",
-      "avgPricePerSqFt": "$773",
+      "avgPrice": "$2,238,046",
+      "avgPricePerSqFt": "$771",
       "avgLivingSqFt": "2,554",
-      "avgDom": 85
+      "avgDom": 86
     },
     {
       "tier": "2006to2019",
       "label": "2006 \u2013 2019",
       "rangeLabel": "2006 through 2019",
       "activeCount": 48,
-      "avgPrice": "$1,799,310",
-      "avgPricePerSqFt": "$805",
+      "avgPrice": "$1,798,894",
+      "avgPricePerSqFt": "$804",
       "avgLivingSqFt": "2,058",
-      "avgDom": 88
+      "avgDom": 89
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$4,241,881",
       "avgPricePerSqFt": "$1,387",
       "avgLivingSqFt": "2,931",
-      "avgDom": 180
+      "avgDom": 181
     }
   ],
   "condoTiersScope": {
@@ -196,9 +196,9 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 54,
-      "soldCount": 91,
-      "soldMedianPricePerSqFt": "$867",
+      "activeCount": 55,
+      "soldCount": 92,
+      "soldMedianPricePerSqFt": "$876",
       "soldMedianPrice": "$1,950,000",
       "lowSample": false
     },
@@ -214,7 +214,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 68,
+      "activeCount": 69,
       "soldCount": 91,
       "soldMedianPricePerSqFt": "$547",
       "soldMedianPrice": "$730,000",
@@ -222,13 +222,13 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 9.7,
-    "monthsOfSupplyCondo": 9.5,
+    "monthsOfSupply": 9.9,
+    "monthsOfSupplyCondo": 9.7,
     "monthsOfSupplySfhVilla": 13.6,
     "label": "buyer's market",
-    "activeCount": 216,
-    "sold365Count": 266,
-    "sold90Count": 63,
+    "activeCount": 218,
+    "sold365Count": 264,
+    "sold90Count": 64,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
@@ -239,46 +239,46 @@
       "soldMedianPricePerSqFt": "$563"
     },
     "condo": {
-      "soldCount": 340,
-      "activeCount": 210,
+      "soldCount": 341,
+      "activeCount": 212,
       "soldMedianPrice": "$1,250,000",
-      "soldMedianPricePerSqFt": "$730"
+      "soldMedianPricePerSqFt": "$731"
     }
   },
   "boating": {
     "activeWithDock": 29,
-    "activeWaterfront": 56
+    "activeWaterfront": 57
   },
   "marketQuestions": [
     {
       "facet": "balance",
       "q": "Is Downtown Sarasota a buyer's or seller's market right now?",
-      "a": "With 216 active listings and roughly 22 closed sales a month (trailing 12 months), Downtown Sarasota has about 9.7 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 218 active listings and roughly 22 closed sales a month (trailing 12 months), Downtown Sarasota has about 9.9 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on Downtown Sarasota?",
-      "a": "Single-family homes sell around $885,000 ($563/sq ft), while condos, villas and townhouses sell around $1,250,000 ($730/sq ft)."
+      "a": "Single-family homes sell around $885,000 ($563/sq ft), while condos, villas and townhouses sell around $1,250,000 ($731/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on Downtown Sarasota?",
-      "a": "Active listings run from $260,000 to $14,450,000, with a median asking price of $1,974,500."
+      "a": "Active listings run from $260,000 to $14,450,000, with a median asking price of $1,950,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Downtown Sarasota?",
-      "a": "Recently sold homes took a median 25 days on market and closed at 92.7% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 24 days on market and closed at 92.9% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Downtown Sarasota homes have a dock?",
-      "a": "Of 56 active waterfront listings, 29 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 57 active waterfront listings, 29 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on Downtown Sarasota?",
-      "a": "The median monthly condo fee is $1,982 and the median monthly association fee is $1,844."
+      "a": "The median monthly condo fee is $1,990 and the median monthly association fee is $1,842."
     }
   ],
   "costBreakdown90": null
