@@ -2,30 +2,30 @@
   "areaSlug": "west-of-trail-south",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-19T12:14:59.024711+00:00",
+  "lastUpdated": "2026-12-20T12:04:35.331413+00:00",
   "counts": {
     "sold": 359,
-    "pending": 19,
-    "active": 132,
-    "total": 378
+    "pending": 18,
+    "active": 134,
+    "total": 377
   },
   "metrics": {
-    "avgPrice": "$645,974",
-    "avgPricePerSqFt": "$329",
+    "avgPrice": "$638,403",
+    "avgPricePerSqFt": "$327",
     "avgYearBuilt": 1980,
-    "avgLivingSqFt": "1,769",
+    "avgLivingSqFt": "1,765",
     "avgLotSqFt": null,
-    "avgDom": 78
+    "avgDom": 77
   },
   "range": {
     "minPrice": "$95,000",
     "maxPrice": "$7,199,000"
   },
   "active": {
-    "count": 132,
-    "medianPrice": "$495,000",
-    "medianPricePerSqFt": "$328",
-    "waterfrontCount": 45,
+    "count": 134,
+    "medianPrice": "$496,400",
+    "medianPricePerSqFt": "$329",
+    "waterfrontCount": 46,
     "newConstructionCount": 2
   },
   "sold": {
@@ -36,9 +36,9 @@
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.3,
-    "sfhVilla": 6.3,
-    "blended": 6.3,
+    "condo": 6.4,
+    "sfhVilla": 6.4,
+    "blended": 6.4,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,15 +54,15 @@
     }
   },
   "priceBands": {
-    "under900k": 100,
+    "under900k": 101,
     "band900kTo1_5m": 8,
     "band1_5mTo3m": 17,
-    "band3mPlus": 7
+    "band3mPlus": 8
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 132
+      "count": 134
     }
   ],
   "buildingClasses": [],
@@ -142,17 +142,17 @@
       "avgPrice": "$365,368",
       "avgPricePerSqFt": "$295",
       "avgLivingSqFt": "1,235",
-      "avgDom": 95
+      "avgDom": 96
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
-      "activeCount": 9,
-      "avgPrice": "$976,333",
-      "avgPricePerSqFt": "$437",
-      "avgLivingSqFt": "2,071",
-      "avgDom": 81
+      "activeCount": 10,
+      "avgPrice": "$941,600",
+      "avgPricePerSqFt": "$441",
+      "avgLivingSqFt": "1,996",
+      "avgDom": 74
     },
     {
       "tier": "2006to2019",
@@ -196,7 +196,7 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 39,
+      "activeCount": 40,
       "soldCount": 75,
       "soldMedianPricePerSqFt": "$370",
       "soldMedianPrice": "$495,000",
@@ -205,7 +205,7 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 13,
+      "activeCount": 14,
       "soldCount": 39,
       "soldMedianPricePerSqFt": "$315",
       "soldMedianPrice": "$465,000",
@@ -231,38 +231,38 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 6.3,
-    "monthsOfSupplyCondo": 6.3,
-    "monthsOfSupplySfhVilla": 6.3,
+    "monthsOfSupply": 6.4,
+    "monthsOfSupplyCondo": 6.4,
+    "monthsOfSupplySfhVilla": 6.4,
     "label": "balanced market",
-    "activeCount": 132,
-    "sold365Count": 252,
+    "activeCount": 134,
+    "sold365Count": 251,
     "sold90Count": 62,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 188,
-      "activeCount": 53,
+      "activeCount": 54,
       "soldMedianPrice": "$535,000",
       "soldMedianPricePerSqFt": "$326"
     },
     "condo": {
       "soldCount": 171,
-      "activeCount": 79,
+      "activeCount": 80,
       "soldMedianPrice": "$335,000",
       "soldMedianPricePerSqFt": "$253"
     }
   },
   "boating": {
     "activeWithDock": 23,
-    "activeWaterfront": 45
+    "activeWaterfront": 46
   },
   "marketQuestions": [
     {
       "facet": "balance",
       "q": "Is West Of Trail South a buyer's or seller's market right now?",
-      "a": "With 132 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 6.3 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 134 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 6.4 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -272,7 +272,7 @@
     {
       "facet": "range",
       "q": "What's the price range on West Of Trail South?",
-      "a": "Active listings run from $95,000 to $7,199,000, with a median asking price of $495,000."
+      "a": "Active listings run from $95,000 to $7,199,000, with a median asking price of $496,400."
     },
     {
       "facet": "speed",
@@ -282,7 +282,7 @@
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many West Of Trail South homes have a dock?",
-      "a": "Of 45 active waterfront listings, 23 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 46 active waterfront listings, 23 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",

@@ -2,11 +2,11 @@
   "areaSlug": "downtown-sarasota",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-19T12:14:56.573536+00:00",
+  "lastUpdated": "2026-12-20T12:04:32.810694+00:00",
   "counts": {
     "sold": 354,
     "pending": 66,
-    "active": 218,
+    "active": 219,
     "total": 420
   },
   "metrics": {
@@ -22,7 +22,7 @@
     "maxPrice": "$14,450,000"
   },
   "active": {
-    "count": 218,
+    "count": 219,
     "medianPrice": "$1,950,000",
     "medianPricePerSqFt": "$886",
     "waterfrontCount": 57,
@@ -38,13 +38,13 @@
   "monthsOfSupply": {
     "condo": 9.7,
     "sfhVilla": 13.6,
-    "blended": 9.9,
+    "blended": 10.0,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
-    "medianMonthlyAssociation": "$1,842",
-    "medianMonthlyCondoFee": "$1,990",
+    "medianMonthlyAssociation": "$1,840",
+    "medianMonthlyCondoFee": "$1,982",
     "minMonthlyCondoFee": "$173",
     "maxMonthlyCondoFee": "$11,729",
     "condoFeeRange": {
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 55,
+    "under900k": 56,
     "band900kTo1_5m": 36,
     "band1_5mTo3m": 58,
     "band3mPlus": 69
@@ -62,7 +62,7 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 218
+      "count": 219
     }
   ],
   "buildingClasses": [],
@@ -138,11 +138,11 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 52,
-      "avgPrice": "$1,105,800",
-      "avgPricePerSqFt": "$665",
-      "avgLivingSqFt": "1,556",
-      "avgDom": 132
+      "activeCount": 53,
+      "avgPrice": "$1,092,464",
+      "avgPricePerSqFt": "$660",
+      "avgLivingSqFt": "1,546",
+      "avgDom": 130
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$2,238,046",
       "avgPricePerSqFt": "$771",
       "avgLivingSqFt": "2,554",
-      "avgDom": 86
+      "avgDom": 87
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$1,798,894",
       "avgPricePerSqFt": "$804",
       "avgLivingSqFt": "2,058",
-      "avgDom": 89
+      "avgDom": 90
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$4,241,881",
       "avgPricePerSqFt": "$1,387",
       "avgLivingSqFt": "2,931",
-      "avgDom": 181
+      "avgDom": 182
     }
   ],
   "condoTiersScope": {
@@ -214,7 +214,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 69,
+      "activeCount": 70,
       "soldCount": 91,
       "soldMedianPricePerSqFt": "$547",
       "soldMedianPrice": "$730,000",
@@ -222,11 +222,11 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 9.9,
+    "monthsOfSupply": 10.0,
     "monthsOfSupplyCondo": 9.7,
     "monthsOfSupplySfhVilla": 13.6,
     "label": "buyer's market",
-    "activeCount": 218,
+    "activeCount": 219,
     "sold365Count": 264,
     "sold90Count": 64,
     "method": "active / (trailing-12mo closed / 12)"
@@ -240,7 +240,7 @@
     },
     "condo": {
       "soldCount": 341,
-      "activeCount": 212,
+      "activeCount": 213,
       "soldMedianPrice": "$1,250,000",
       "soldMedianPricePerSqFt": "$731"
     }
@@ -253,7 +253,7 @@
     {
       "facet": "balance",
       "q": "Is Downtown Sarasota a buyer's or seller's market right now?",
-      "a": "With 218 active listings and roughly 22 closed sales a month (trailing 12 months), Downtown Sarasota has about 9.9 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 219 active listings and roughly 22 closed sales a month (trailing 12 months), Downtown Sarasota has about 10.0 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -278,7 +278,7 @@
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on Downtown Sarasota?",
-      "a": "The median monthly condo fee is $1,990 and the median monthly association fee is $1,842."
+      "a": "The median monthly condo fee is $1,982 and the median monthly association fee is $1,840."
     }
   ],
   "costBreakdown90": null

@@ -2,11 +2,11 @@
   "areaSlug": "st-armands-lido",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-19T12:14:54.715454+00:00",
+  "lastUpdated": "2026-12-20T12:04:30.714789+00:00",
   "counts": {
     "sold": 791,
     "pending": 7,
-    "active": 90,
+    "active": 92,
     "total": 798
   },
   "metrics": {
@@ -22,9 +22,9 @@
     "maxPrice": "$25,000,000"
   },
   "active": {
-    "count": 90,
-    "medianPrice": "$3,570,000",
-    "medianPricePerSqFt": "$1,083",
+    "count": 92,
+    "medianPrice": "$3,522,500",
+    "medianPricePerSqFt": "$1,087",
     "waterfrontCount": 46,
     "newConstructionCount": 20
   },
@@ -36,9 +36,9 @@
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 4.9,
+    "condo": 5.2,
     "sfhVilla": 16.2,
-    "blended": 7.7,
+    "blended": 7.9,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 27,
+    "under900k": 29,
     "band900kTo1_5m": 6,
     "band1_5mTo3m": 8,
     "band3mPlus": 49
@@ -62,7 +62,7 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 90
+      "count": 92
     }
   ],
   "buildingClasses": [],
@@ -138,11 +138,11 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 34,
-      "avgPrice": "$757,987",
-      "avgPricePerSqFt": "$704",
-      "avgLivingSqFt": "1,053",
-      "avgDom": 146
+      "activeCount": 36,
+      "avgPrice": "$739,488",
+      "avgPricePerSqFt": "$745",
+      "avgLivingSqFt": "1,011",
+      "avgDom": 139
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$5,235,833",
       "avgPricePerSqFt": "$1,181",
       "avgLivingSqFt": "4,260",
-      "avgDom": 140
+      "avgDom": 141
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$2,725,000",
       "avgPricePerSqFt": "$1,108",
       "avgLivingSqFt": "2,460",
-      "avgDom": 38
+      "avgDom": 39
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$8,033,333",
       "avgPricePerSqFt": "$1,971",
       "avgLivingSqFt": "4,105",
-      "avgDom": 9
+      "avgDom": 10
     }
   ],
   "condoTiersScope": {
@@ -214,7 +214,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 34,
+      "activeCount": 36,
       "soldCount": 95,
       "soldMedianPricePerSqFt": "$648",
       "soldMedianPrice": "$900,000",
@@ -222,12 +222,12 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 7.7,
-    "monthsOfSupplyCondo": 4.9,
+    "monthsOfSupply": 7.9,
+    "monthsOfSupplyCondo": 5.2,
     "monthsOfSupplySfhVilla": 16.2,
     "label": "buyer's market",
-    "activeCount": 90,
-    "sold365Count": 141,
+    "activeCount": 92,
+    "sold365Count": 140,
     "sold90Count": 45,
     "method": "active / (trailing-12mo closed / 12)"
   },
@@ -240,7 +240,7 @@
     },
     "condo": {
       "soldCount": 742,
-      "activeCount": 44,
+      "activeCount": 46,
       "soldMedianPrice": "$760,000",
       "soldMedianPricePerSqFt": "$561"
     }
@@ -258,7 +258,7 @@
     {
       "facet": "balance",
       "q": "Is St Armands Lido a buyer's or seller's market right now?",
-      "a": "With 90 active listings and roughly 12 closed sales a month (trailing 12 months), St Armands Lido has about 7.7 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 92 active listings and roughly 12 closed sales a month (trailing 12 months), St Armands Lido has about 7.9 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -268,7 +268,7 @@
     {
       "facet": "range",
       "q": "What's the price range on St Armands Lido?",
-      "a": "Active listings run from $229,000 to $25,000,000, with a median asking price of $3,570,000."
+      "a": "Active listings run from $229,000 to $25,000,000, with a median asking price of $3,522,500."
     },
     {
       "facet": "speed",

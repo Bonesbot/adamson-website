@@ -2,18 +2,18 @@
   "areaSlug": "longboat-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-19T12:14:53.731972+00:00",
+  "lastUpdated": "2026-12-20T12:04:29.686710+00:00",
   "counts": {
     "sold": 1322,
-    "pending": 31,
-    "active": 296,
-    "total": 1353
+    "pending": 33,
+    "active": 294,
+    "total": 1355
   },
   "metrics": {
-    "avgPrice": "$2,013,908",
+    "avgPrice": "$2,012,521",
     "avgPricePerSqFt": "$802",
     "avgYearBuilt": 1985,
-    "avgLivingSqFt": "2,197",
+    "avgLivingSqFt": "2,196",
     "avgLotSqFt": null,
     "avgDom": 88
   },
@@ -22,10 +22,10 @@
     "maxPrice": "$30,300,000"
   },
   "active": {
-    "count": 296,
-    "medianPrice": "$1,112,000",
+    "count": 294,
+    "medianPrice": "$1,137,000",
     "medianPricePerSqFt": "$711",
-    "waterfrontCount": 210,
+    "waterfrontCount": 209,
     "newConstructionCount": 25
   },
   "sold": {
@@ -37,7 +37,7 @@
   },
   "monthsOfSupply": {
     "condo": 6.3,
-    "sfhVilla": 8.9,
+    "sfhVilla": 9.0,
     "blended": 7.1,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
@@ -54,15 +54,15 @@
     }
   },
   "priceBands": {
-    "under900k": 119,
-    "band900kTo1_5m": 58,
+    "under900k": 117,
+    "band900kTo1_5m": 57,
     "band1_5mTo3m": 57,
-    "band3mPlus": 62
+    "band3mPlus": 63
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 296
+      "count": 294
     }
   ],
   "buildingClasses": [],
@@ -138,11 +138,11 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 162,
-      "avgPrice": "$851,587",
-      "avgPricePerSqFt": "$623",
-      "avgLivingSqFt": "1,370",
-      "avgDom": 139
+      "activeCount": 160,
+      "avgPrice": "$849,451",
+      "avgPricePerSqFt": "$622",
+      "avgLivingSqFt": "1,369",
+      "avgDom": 141
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$2,875,101",
       "avgPricePerSqFt": "$1,005",
       "avgLivingSqFt": "2,580",
-      "avgDom": 129
+      "avgDom": 130
     },
     {
       "tier": "2006to2019",
@@ -187,7 +187,7 @@
     {
       "segment": "gulf_beachfront",
       "label": "Gulf / Beachfront",
-      "activeCount": 96,
+      "activeCount": 95,
       "soldCount": 562,
       "soldMedianPricePerSqFt": "$873",
       "soldMedianPrice": "$1,350,000",
@@ -223,7 +223,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 44,
+      "activeCount": 43,
       "soldCount": 190,
       "soldMedianPricePerSqFt": "$482",
       "soldMedianPrice": "$837,500",
@@ -233,10 +233,10 @@
   "marketBalance": {
     "monthsOfSupply": 7.1,
     "monthsOfSupplyCondo": 6.3,
-    "monthsOfSupplySfhVilla": 8.9,
+    "monthsOfSupplySfhVilla": 9.0,
     "label": "buyer's market",
-    "activeCount": 296,
-    "sold365Count": 501,
+    "activeCount": 294,
+    "sold365Count": 496,
     "sold90Count": 89,
     "method": "active / (trailing-12mo closed / 12)"
   },
@@ -249,14 +249,14 @@
     },
     "condo": {
       "soldCount": 983,
-      "activeCount": 207,
+      "activeCount": 205,
       "soldMedianPrice": "$1,000,000",
       "soldMedianPricePerSqFt": "$644"
     }
   },
   "boating": {
     "activeWithDock": 83,
-    "activeWaterfront": 210
+    "activeWaterfront": 209
   },
   "marketQuestions": [
     {
@@ -267,7 +267,7 @@
     {
       "facet": "balance",
       "q": "Is it a good time to buy on Longboat Key?",
-      "a": "With 296 active listings and roughly 42 closed sales a month (trailing 12 months), Longboat Key has about 7.1 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 294 active listings and roughly 41 closed sales a month (trailing 12 months), Longboat Key has about 7.1 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "speed",
@@ -277,7 +277,7 @@
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Longboat Key homes have a dock?",
-      "a": "Of 210 active waterfront listings, 83 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 209 active waterfront listings, 83 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",

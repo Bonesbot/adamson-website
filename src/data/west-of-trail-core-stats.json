@@ -2,10 +2,10 @@
   "areaSlug": "west-of-trail-core",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-19T12:14:57.372417+00:00",
+  "lastUpdated": "2026-12-20T12:04:33.678769+00:00",
   "counts": {
-    "sold": 302,
-    "pending": 16,
+    "sold": 303,
+    "pending": 15,
     "active": 126,
     "total": 318
   },
@@ -29,14 +29,14 @@
     "newConstructionCount": 36
   },
   "sold": {
-    "count": 41,
-    "medianPrice": "$1,700,000",
-    "medianDom": 40,
-    "saleToListRatio": "88.2%",
+    "count": 42,
+    "medianPrice": "$1,650,000",
+    "medianDom": 38,
+    "saleToListRatio": "88.5%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 9.2,
+    "condo": 8.6,
     "sfhVilla": 7.2,
     "blended": 7.3,
     "method": "active / (trailing-12mo closed / 12)",
@@ -67,6 +67,19 @@
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4712656",
+      "address": "825 S OSPREY AVE #108",
+      "subdivision": "CENTRAL PARK",
+      "soldPrice": "$454,900",
+      "soldDate": "2026-12-17",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,260",
+      "yearBuilt": 1985,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4615828",
       "address": "3502 BAHIA VISTA ST",
@@ -118,19 +131,6 @@
       "yearBuilt": 1983,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4709045",
-      "address": "2326 MCCLELLAN PKWY",
-      "subdivision": "MCCLELLAN PARK",
-      "soldPrice": "$1,000,000",
-      "soldDate": "2026-12-07",
-      "bedrooms": 5,
-      "bathrooms": 3.5,
-      "livingSqFt": "3,443",
-      "yearBuilt": 1935,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -142,7 +142,7 @@
       "avgPrice": "$425,040",
       "avgPricePerSqFt": "$361",
       "avgLivingSqFt": "1,156",
-      "avgDom": 106
+      "avgDom": 107
     },
     {
       "tier": "1990to2005",
@@ -197,9 +197,9 @@
       "segment": "waterview",
       "label": "Water view (not waterfront)",
       "activeCount": 1,
-      "soldCount": 8,
-      "soldMedianPricePerSqFt": "$619",
-      "soldMedianPrice": "$1,322,500",
+      "soldCount": 9,
+      "soldMedianPricePerSqFt": "$522",
+      "soldMedianPrice": "$1,045,000",
       "lowSample": false
     },
     {
@@ -223,12 +223,12 @@
   ],
   "marketBalance": {
     "monthsOfSupply": 7.3,
-    "monthsOfSupplyCondo": 9.2,
+    "monthsOfSupplyCondo": 8.6,
     "monthsOfSupplySfhVilla": 7.2,
     "label": "buyer's market",
     "activeCount": 126,
     "sold365Count": 207,
-    "sold90Count": 41,
+    "sold90Count": 42,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
@@ -239,10 +239,10 @@
       "soldMedianPricePerSqFt": "$645"
     },
     "condo": {
-      "soldCount": 22,
+      "soldCount": 23,
       "activeCount": 10,
-      "soldMedianPrice": "$313,000",
-      "soldMedianPricePerSqFt": "$306"
+      "soldMedianPrice": "$315,000",
+      "soldMedianPricePerSqFt": "$317"
     }
   },
   "boating": {
@@ -258,7 +258,7 @@
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on West Of Trail Core?",
-      "a": "Single-family homes sell around $1,600,000 ($645/sq ft), while condos, villas and townhouses sell around $313,000 ($306/sq ft)."
+      "a": "Single-family homes sell around $1,600,000 ($645/sq ft), while condos, villas and townhouses sell around $315,000 ($317/sq ft)."
     },
     {
       "facet": "range",
@@ -268,7 +268,7 @@
     {
       "facet": "speed",
       "q": "How quickly do homes sell on West Of Trail Core?",
-      "a": "Recently sold homes took a median 40 days on market and closed at 88.2% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 38 days on market and closed at 88.5% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
