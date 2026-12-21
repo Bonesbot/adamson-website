@@ -2,18 +2,18 @@
   "areaSlug": "palmer-ranch",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-20T12:04:36.941678+00:00",
+  "lastUpdated": "2026-12-21T11:56:50.349576+00:00",
   "counts": {
     "sold": 1046,
-    "pending": 46,
-    "active": 235,
-    "total": 1092
+    "pending": 48,
+    "active": 233,
+    "total": 1094
   },
   "metrics": {
-    "avgPrice": "$556,058",
+    "avgPrice": "$555,968",
     "avgPricePerSqFt": "$262",
     "avgYearBuilt": 2001,
-    "avgLivingSqFt": "2,034",
+    "avgLivingSqFt": "2,033",
     "avgLotSqFt": null,
     "avgDom": 78
   },
@@ -22,23 +22,23 @@
     "maxPrice": "$3,499,999"
   },
   "active": {
-    "count": 235,
+    "count": 233,
     "medianPrice": "$449,000",
     "medianPricePerSqFt": "$250",
     "waterfrontCount": 44,
     "newConstructionCount": 32
   },
   "sold": {
-    "count": 151,
+    "count": 149,
     "medianPrice": "$480,000",
     "medianDom": 45,
-    "saleToListRatio": "93.0%",
+    "saleToListRatio": "93.1%",
     "windowDays": 90
   },
   "monthsOfSupply": {
     "condo": 6.3,
     "sfhVilla": 3.2,
-    "blended": 4.0,
+    "blended": 3.9,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 214,
+    "under900k": 212,
     "band900kTo1_5m": 16,
     "band1_5mTo3m": 4,
     "band3mPlus": 1
@@ -62,7 +62,7 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 235
+      "count": 233
     }
   ],
   "buildingClasses": [],
@@ -142,7 +142,7 @@
       "avgPrice": "$317,141",
       "avgPricePerSqFt": "$191",
       "avgLivingSqFt": "1,656",
-      "avgDom": 126
+      "avgDom": 127
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$270,927",
       "avgPricePerSqFt": "$217",
       "avgLivingSqFt": "1,239",
-      "avgDom": 137
+      "avgDom": 138
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$404,760",
       "avgPricePerSqFt": "$238",
       "avgLivingSqFt": "1,709",
-      "avgDom": 65
+      "avgDom": 66
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$394,574",
       "avgPricePerSqFt": "$251",
       "avgLivingSqFt": "1,568",
-      "avgDom": 76
+      "avgDom": 77
     }
   ],
   "condoTiersScope": {
@@ -214,7 +214,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 141,
+      "activeCount": 139,
       "soldCount": 581,
       "soldMedianPricePerSqFt": "$243",
       "soldMedianPrice": "$435,000",
@@ -222,19 +222,19 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 4.0,
+    "monthsOfSupply": 3.9,
     "monthsOfSupplyCondo": 6.3,
     "monthsOfSupplySfhVilla": 3.2,
     "label": "seller's market",
-    "activeCount": 235,
+    "activeCount": 233,
     "sold365Count": 708,
-    "sold90Count": 151,
+    "sold90Count": 149,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 593,
-      "activeCount": 105,
+      "activeCount": 103,
       "soldMedianPrice": "$650,000",
       "soldMedianPricePerSqFt": "$289"
     },
@@ -253,7 +253,7 @@
     {
       "facet": "balance",
       "q": "Is Palmer Ranch a buyer's or seller's market right now?",
-      "a": "With 235 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 4.0 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 233 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 3.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -268,7 +268,7 @@
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Palmer Ranch?",
-      "a": "Recently sold homes took a median 45 days on market and closed at 93.0% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 45 days on market and closed at 93.1% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
