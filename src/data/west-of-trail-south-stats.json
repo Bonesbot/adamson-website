@@ -2,15 +2,15 @@
   "areaSlug": "west-of-trail-south",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-21T11:56:48.705458+00:00",
+  "lastUpdated": "2026-12-22T12:04:43.597752+00:00",
   "counts": {
-    "sold": 359,
-    "pending": 18,
+    "sold": 360,
+    "pending": 17,
     "active": 134,
     "total": 377
   },
   "metrics": {
-    "avgPrice": "$638,403",
+    "avgPrice": "$638,364",
     "avgPricePerSqFt": "$327",
     "avgYearBuilt": 1980,
     "avgLivingSqFt": "1,765",
@@ -23,21 +23,21 @@
   },
   "active": {
     "count": 134,
-    "medianPrice": "$503,900",
-    "medianPricePerSqFt": "$332",
-    "waterfrontCount": 46,
+    "medianPrice": "$496,400",
+    "medianPricePerSqFt": "$328",
+    "waterfrontCount": 45,
     "newConstructionCount": 2
   },
   "sold": {
     "count": 61,
-    "medianPrice": "$427,000",
-    "medianDom": 19,
-    "saleToListRatio": "90.2%",
+    "medianPrice": "$427,450",
+    "medianDom": 21,
+    "saleToListRatio": "90.1%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.4,
-    "sfhVilla": 6.4,
+    "condo": 6.5,
+    "sfhVilla": 6.3,
     "blended": 6.4,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
@@ -54,9 +54,9 @@
     }
   },
   "priceBands": {
-    "under900k": 101,
+    "under900k": 102,
     "band900kTo1_5m": 8,
-    "band1_5mTo3m": 17,
+    "band1_5mTo3m": 16,
     "band3mPlus": 8
   },
   "propertyTypes": [
@@ -67,6 +67,19 @@
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4703902",
+      "address": "5589 CANNES CIR #4-102",
+      "subdivision": "PHILLIPPI LANDINGS C",
+      "soldPrice": "$620,000",
+      "soldDate": "2026-12-21",
+      "bedrooms": 4,
+      "bathrooms": 3.0,
+      "livingSqFt": "1,745",
+      "yearBuilt": 2022,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4708108",
       "address": "1515 CLOWER CREEK DR #HA158",
@@ -118,19 +131,6 @@
       "yearBuilt": 1999,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4710039",
-      "address": "5122 KESTRAL PARK S",
-      "subdivision": "THE LANDINGS",
-      "soldPrice": "$1,200,000",
-      "soldDate": "2026-12-10",
-      "bedrooms": 4,
-      "bathrooms": 2.5,
-      "livingSqFt": "3,765",
-      "yearBuilt": 1985,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,11 +138,11 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 66,
-      "avgPrice": "$365,368",
-      "avgPricePerSqFt": "$295",
+      "activeCount": 67,
+      "avgPrice": "$363,199",
+      "avgPricePerSqFt": "$294",
       "avgLivingSqFt": "1,235",
-      "avgDom": 97
+      "avgDom": 95
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$941,600",
       "avgPricePerSqFt": "$441",
       "avgLivingSqFt": "1,996",
-      "avgDom": 75
+      "avgDom": 76
     },
     {
       "tier": "2006to2019",
@@ -196,7 +196,7 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 40,
+      "activeCount": 39,
       "soldCount": 75,
       "soldMedianPricePerSqFt": "$370",
       "soldMedianPrice": "$495,000",
@@ -206,9 +206,9 @@
       "segment": "waterview",
       "label": "Water view (not waterfront)",
       "activeCount": 14,
-      "soldCount": 39,
-      "soldMedianPricePerSqFt": "$315",
-      "soldMedianPrice": "$465,000",
+      "soldCount": 40,
+      "soldMedianPricePerSqFt": "$316",
+      "soldMedianPrice": "$480,000",
       "lowSample": false
     },
     {
@@ -223,7 +223,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 74,
+      "activeCount": 75,
       "soldCount": 228,
       "soldMedianPricePerSqFt": "$286",
       "soldMedianPrice": "$423,750",
@@ -232,31 +232,31 @@
   ],
   "marketBalance": {
     "monthsOfSupply": 6.4,
-    "monthsOfSupplyCondo": 6.4,
-    "monthsOfSupplySfhVilla": 6.4,
+    "monthsOfSupplyCondo": 6.5,
+    "monthsOfSupplySfhVilla": 6.3,
     "label": "balanced market",
     "activeCount": 134,
-    "sold365Count": 251,
+    "sold365Count": 252,
     "sold90Count": 61,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 188,
-      "activeCount": 54,
+      "activeCount": 53,
       "soldMedianPrice": "$535,000",
       "soldMedianPricePerSqFt": "$326"
     },
     "condo": {
-      "soldCount": 171,
-      "activeCount": 80,
+      "soldCount": 172,
+      "activeCount": 81,
       "soldMedianPrice": "$335,000",
-      "soldMedianPricePerSqFt": "$253"
+      "soldMedianPricePerSqFt": "$255"
     }
   },
   "boating": {
-    "activeWithDock": 23,
-    "activeWaterfront": 46
+    "activeWithDock": 22,
+    "activeWaterfront": 45
   },
   "marketQuestions": [
     {
@@ -267,22 +267,22 @@
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on West Of Trail South?",
-      "a": "Single-family homes sell around $535,000 ($326/sq ft), while condos, villas and townhouses sell around $335,000 ($253/sq ft)."
+      "a": "Single-family homes sell around $535,000 ($326/sq ft), while condos, villas and townhouses sell around $335,000 ($255/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on West Of Trail South?",
-      "a": "Active listings run from $95,000 to $7,199,000, with a median asking price of $503,900."
+      "a": "Active listings run from $95,000 to $7,199,000, with a median asking price of $496,400."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on West Of Trail South?",
-      "a": "Recently sold homes took a median 19 days on market and closed at 90.2% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 21 days on market and closed at 90.1% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many West Of Trail South homes have a dock?",
-      "a": "Of 46 active waterfront listings, 23 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 45 active waterfront listings, 22 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",

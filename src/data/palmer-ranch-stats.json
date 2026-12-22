@@ -2,15 +2,15 @@
   "areaSlug": "palmer-ranch",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-21T11:56:50.349576+00:00",
+  "lastUpdated": "2026-12-22T12:04:45.377848+00:00",
   "counts": {
-    "sold": 1046,
-    "pending": 48,
-    "active": 233,
-    "total": 1094
+    "sold": 1050,
+    "pending": 46,
+    "active": 231,
+    "total": 1096
   },
   "metrics": {
-    "avgPrice": "$555,968",
+    "avgPrice": "$555,847",
     "avgPricePerSqFt": "$262",
     "avgYearBuilt": 2001,
     "avgLivingSqFt": "2,033",
@@ -22,22 +22,22 @@
     "maxPrice": "$3,499,999"
   },
   "active": {
-    "count": 233,
-    "medianPrice": "$449,000",
-    "medianPricePerSqFt": "$250",
+    "count": 231,
+    "medianPrice": "$439,000",
+    "medianPricePerSqFt": "$248",
     "waterfrontCount": 44,
-    "newConstructionCount": 32
+    "newConstructionCount": 31
   },
   "sold": {
-    "count": 149,
-    "medianPrice": "$480,000",
-    "medianDom": 45,
-    "saleToListRatio": "93.1%",
+    "count": 152,
+    "medianPrice": "$477,250",
+    "medianDom": 46,
+    "saleToListRatio": "92.8%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.3,
-    "sfhVilla": 3.2,
+    "condo": 6.2,
+    "sfhVilla": 3.1,
     "blended": 3.9,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
@@ -54,19 +54,45 @@
     }
   },
   "priceBands": {
-    "under900k": 212,
-    "band900kTo1_5m": 16,
+    "under900k": 211,
+    "band900kTo1_5m": 15,
     "band1_5mTo3m": 4,
     "band3mPlus": 1
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 233
+      "count": 231
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4699264",
+      "address": "3900 TORREY PINES BLVD",
+      "subdivision": "COUNTRY CLUB OF SARASOTA THE",
+      "soldPrice": "$650,000",
+      "soldDate": "2026-12-21",
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "livingSqFt": "2,490",
+      "yearBuilt": 1983,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
+      "listingId": "A4683831",
+      "address": "9411 FOREST HILLS CIR",
+      "subdivision": "STONEYBROOK GOLF & COUNTRY CLUB",
+      "soldPrice": "$460,000",
+      "soldDate": "2026-12-21",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "2,017",
+      "yearBuilt": 1999,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4698664",
       "address": "5542 NATIVE HENNA CT",
@@ -94,43 +120,17 @@
       "isWaterfront": false
     },
     {
-      "listingId": "A4710340",
-      "address": "3728 PINECONE CT #164",
-      "subdivision": "VILLAGE DES PINS III",
-      "soldPrice": "$272,000",
+      "listingId": "A4698629",
+      "address": "4636 DEER TRAIL BLVD",
+      "subdivision": "VILLAS AT DEER CREEK",
+      "soldPrice": "$400,000",
       "soldDate": "2026-12-18",
       "bedrooms": 2,
       "bathrooms": 2.0,
-      "livingSqFt": "1,353",
-      "yearBuilt": 1985,
+      "livingSqFt": "1,755",
+      "yearBuilt": 1990,
       "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4708700",
-      "address": "8488 WOODBRIAR DR",
-      "subdivision": "DEER CREEK UNIT 3",
-      "soldPrice": "$875,000",
-      "soldDate": "2026-12-17",
-      "bedrooms": 4,
-      "bathrooms": 3.0,
-      "livingSqFt": "2,879",
-      "yearBuilt": 1994,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4683665",
-      "address": "5649 LONG SHORE LOOP",
-      "subdivision": "SUNRISE PRESERVE PH 2",
-      "soldPrice": "$875,000",
-      "soldDate": "2026-12-17",
-      "bedrooms": 3,
-      "bathrooms": 3.0,
-      "livingSqFt": "2,622",
-      "yearBuilt": 2020,
-      "propertyType": "Residential",
-      "isWaterfront": false
+      "isWaterfront": true
     }
   ],
   "condoTiers": [
@@ -138,21 +138,21 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 34,
-      "avgPrice": "$317,141",
+      "activeCount": 35,
+      "avgPrice": "$318,623",
       "avgPricePerSqFt": "$191",
-      "avgLivingSqFt": "1,656",
-      "avgDom": 127
+      "avgLivingSqFt": "1,662",
+      "avgDom": 124
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
-      "activeCount": 74,
-      "avgPrice": "$270,927",
+      "activeCount": 75,
+      "avgPrice": "$270,495",
       "avgPricePerSqFt": "$217",
-      "avgLivingSqFt": "1,239",
-      "avgDom": 138
+      "avgLivingSqFt": "1,240",
+      "avgDom": 137
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$404,760",
       "avgPricePerSqFt": "$238",
       "avgLivingSqFt": "1,709",
-      "avgDom": 66
+      "avgDom": 67
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$394,574",
       "avgPricePerSqFt": "$251",
       "avgLivingSqFt": "1,568",
-      "avgDom": 77
+      "avgDom": 78
     }
   ],
   "condoTiersScope": {
@@ -197,7 +197,7 @@
       "segment": "waterview",
       "label": "Water view (not waterfront)",
       "activeCount": 50,
-      "soldCount": 243,
+      "soldCount": 244,
       "soldMedianPricePerSqFt": "$259",
       "soldMedianPrice": "$475,000",
       "lowSample": false
@@ -206,41 +206,41 @@
       "segment": "other_wf",
       "label": "Other waterfront",
       "activeCount": 44,
-      "soldCount": 220,
+      "soldCount": 221,
       "soldMedianPricePerSqFt": "$277",
-      "soldMedianPrice": "$606,000",
+      "soldMedianPrice": "$605,000",
       "lowSample": false
     },
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 139,
-      "soldCount": 581,
+      "activeCount": 137,
+      "soldCount": 583,
       "soldMedianPricePerSqFt": "$243",
-      "soldMedianPrice": "$435,000",
+      "soldMedianPrice": "$440,000",
       "lowSample": false
     }
   ],
   "marketBalance": {
     "monthsOfSupply": 3.9,
-    "monthsOfSupplyCondo": 6.3,
-    "monthsOfSupplySfhVilla": 3.2,
+    "monthsOfSupplyCondo": 6.2,
+    "monthsOfSupplySfhVilla": 3.1,
     "label": "seller's market",
-    "activeCount": 233,
-    "sold365Count": 708,
-    "sold90Count": 149,
+    "activeCount": 231,
+    "sold365Count": 712,
+    "sold90Count": 152,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 593,
-      "activeCount": 103,
+      "soldCount": 595,
+      "activeCount": 99,
       "soldMedianPrice": "$650,000",
       "soldMedianPricePerSqFt": "$289"
     },
     "condo": {
-      "soldCount": 453,
-      "activeCount": 130,
+      "soldCount": 455,
+      "activeCount": 132,
       "soldMedianPrice": "$324,380",
       "soldMedianPricePerSqFt": "$211"
     }
@@ -253,7 +253,7 @@
     {
       "facet": "balance",
       "q": "Is Palmer Ranch a buyer's or seller's market right now?",
-      "a": "With 233 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 3.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 231 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 3.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -263,12 +263,12 @@
     {
       "facet": "range",
       "q": "What's the price range on Palmer Ranch?",
-      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $449,000."
+      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $439,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Palmer Ranch?",
-      "a": "Recently sold homes took a median 45 days on market and closed at 93.1% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 46 days on market and closed at 92.8% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",

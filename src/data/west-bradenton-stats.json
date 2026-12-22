@@ -2,18 +2,18 @@
   "areaSlug": "west-bradenton",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-20T12:04:37.743515+00:00",
+  "lastUpdated": "2026-12-22T12:04:46.244104+00:00",
   "counts": {
     "sold": 390,
-    "pending": 40,
-    "active": 170,
-    "total": 430
+    "pending": 41,
+    "active": 169,
+    "total": 431
   },
   "metrics": {
-    "avgPrice": "$646,503",
-    "avgPricePerSqFt": "$309",
+    "avgPrice": "$649,409",
+    "avgPricePerSqFt": "$310",
     "avgYearBuilt": 1998,
-    "avgLivingSqFt": "1,981",
+    "avgLivingSqFt": "1,985",
     "avgLotSqFt": null,
     "avgDom": 97
   },
@@ -22,22 +22,22 @@
     "maxPrice": "$6,890,000"
   },
   "active": {
-    "count": 170,
-    "medianPrice": "$464,500",
-    "medianPricePerSqFt": "$279",
+    "count": 169,
+    "medianPrice": "$460,000",
+    "medianPricePerSqFt": "$278",
     "waterfrontCount": 61,
-    "newConstructionCount": 46
+    "newConstructionCount": 45
   },
   "sold": {
-    "count": 79,
-    "medianPrice": "$450,654",
+    "count": 77,
+    "medianPrice": "$450,565",
     "medianDom": 45,
     "saleToListRatio": "100.2%",
     "windowDays": 90
   },
   "monthsOfSupply": {
     "condo": 8.8,
-    "sfhVilla": 5.2,
+    "sfhVilla": 5.1,
     "blended": 6.3,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
@@ -56,13 +56,13 @@
   "priceBands": {
     "under900k": 129,
     "band900kTo1_5m": 21,
-    "band1_5mTo3m": 15,
+    "band1_5mTo3m": 14,
     "band3mPlus": 5
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 170
+      "count": 169
     }
   ],
   "buildingClasses": [],
@@ -175,7 +175,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 82,
+      "activeCount": 81,
       "soldCount": 217,
       "soldMedianPricePerSqFt": "$255",
       "soldMedianPrice": "$444,999",
@@ -185,17 +185,17 @@
   "marketBalance": {
     "monthsOfSupply": 6.3,
     "monthsOfSupplyCondo": 8.8,
-    "monthsOfSupplySfhVilla": 5.2,
+    "monthsOfSupplySfhVilla": 5.1,
     "label": "balanced market",
-    "activeCount": 170,
+    "activeCount": 169,
     "sold365Count": 323,
-    "sold90Count": 79,
+    "sold90Count": 77,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 168,
-      "activeCount": 55,
+      "activeCount": 54,
       "soldMedianPrice": "$757,495",
       "soldMedianPricePerSqFt": "$350"
     },
@@ -214,7 +214,7 @@
     {
       "facet": "balance",
       "q": "Is West Bradenton a buyer's or seller's market right now?",
-      "a": "With 170 active listings and roughly 27 closed sales a month (trailing 12 months), West Bradenton has about 6.3 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 169 active listings and roughly 27 closed sales a month (trailing 12 months), West Bradenton has about 6.3 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -224,7 +224,7 @@
     {
       "facet": "range",
       "q": "What is the price range in West Bradenton?",
-      "a": "Active listings run from $92,000 to $6,890,000, with a median asking price of $464,500."
+      "a": "Active listings run from $92,000 to $6,890,000, with a median asking price of $460,000."
     },
     {
       "facet": "speed",
@@ -247,9 +247,9 @@
     {
       "slug": "west-bradenton-el-con-img-aqua",
       "name": "El Conquistador / IMG / Aqua",
-      "activeCount": 75,
-      "pendingCount": 4,
-      "activeMedianPrice": "$365,000",
+      "activeCount": 74,
+      "pendingCount": 5,
+      "activeMedianPrice": "$362,500",
       "soldCount": 107,
       "soldMedianPrice": "$375,000",
       "soldMedianPricePerSqFt": "$191",
@@ -323,8 +323,8 @@
             "soldMedianPrice": "$685,000",
             "soldMedianPricePerSqFt": "$324",
             "soldMedianDom": 35,
-            "activeCount": 36,
-            "activeMedianPrice": "$973,950",
+            "activeCount": 35,
+            "activeMedianPrice": "$898,900",
             "lowSample": false
           }
         ],

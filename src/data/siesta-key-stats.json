@@ -2,18 +2,18 @@
   "areaSlug": "siesta-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-21T11:56:45.211464+00:00",
+  "lastUpdated": "2026-12-22T12:04:40.264331+00:00",
   "counts": {
-    "sold": 806,
-    "pending": 31,
-    "active": 316,
+    "sold": 810,
+    "pending": 27,
+    "active": 319,
     "total": 837
   },
   "metrics": {
-    "avgPrice": "$1,353,332",
-    "avgPricePerSqFt": "$696",
+    "avgPrice": "$1,353,574",
+    "avgPricePerSqFt": "$697",
     "avgYearBuilt": 1979,
-    "avgLivingSqFt": "1,778",
+    "avgLivingSqFt": "1,777",
     "avgLotSqFt": null,
     "avgDom": 101
   },
@@ -22,15 +22,15 @@
     "maxPrice": "$26,000,000"
   },
   "active": {
-    "count": 316,
-    "medianPrice": "$1,100,000",
-    "medianPricePerSqFt": "$746",
-    "waterfrontCount": 187,
+    "count": 319,
+    "medianPrice": "$1,099,000",
+    "medianPricePerSqFt": "$742",
+    "waterfrontCount": 190,
     "newConstructionCount": 38
   },
   "sold": {
-    "count": 89,
-    "medianPrice": "$980,000",
+    "count": 92,
+    "medianPrice": "$987,500",
     "medianDom": 68,
     "saleToListRatio": "90.0%",
     "windowDays": 90
@@ -43,7 +43,7 @@
     "windowDays": 365
   },
   "fees": {
-    "medianMonthlyAssociation": "$1,156",
+    "medianMonthlyAssociation": "$1,151",
     "medianMonthlyCondoFee": "$1,260",
     "minMonthlyCondoFee": "$208",
     "maxMonthlyCondoFee": "$8,995",
@@ -54,19 +54,58 @@
     }
   },
   "priceBands": {
-    "under900k": 144,
-    "band900kTo1_5m": 50,
+    "under900k": 147,
+    "band900kTo1_5m": 49,
     "band1_5mTo3m": 59,
-    "band3mPlus": 63
+    "band3mPlus": 64
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 316
+      "count": 319
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4700218",
+      "address": "70 ISLAND CIR",
+      "subdivision": "SARASOTA BEACH",
+      "soldPrice": "$3,200,000",
+      "soldDate": "2026-12-21",
+      "bedrooms": 5,
+      "bathrooms": 4.0,
+      "livingSqFt": "3,457",
+      "yearBuilt": 2016,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
+    {
+      "listingId": "A4711826",
+      "address": "5780 MIDNIGHT PASS RD #210",
+      "subdivision": "GULF & BAY CLUB PH 2",
+      "soldPrice": "$950,000",
+      "soldDate": "2026-12-21",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,361",
+      "yearBuilt": 1979,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
+    {
+      "listingId": "A4706819",
+      "address": "5855 MIDNIGHT PASS RD #605",
+      "subdivision": "HARBOR TOWERS Y & R",
+      "soldPrice": "$672,000",
+      "soldDate": "2026-12-21",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,056",
+      "yearBuilt": 1976,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "A4703192",
       "address": "5334 CALLE FLORIDA",
@@ -92,45 +131,6 @@
       "yearBuilt": 1981,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4709260",
-      "address": "1163 COQUILLE ST #207",
-      "subdivision": "COQUILLE",
-      "soldPrice": "$925,000",
-      "soldDate": "2026-12-18",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,760",
-      "yearBuilt": 1983,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4705222",
-      "address": "4532 OCEAN BLVD #209",
-      "subdivision": "SIESTA TOWN HOUSE",
-      "soldPrice": "$819,000",
-      "soldDate": "2026-12-18",
-      "bedrooms": 2,
-      "bathrooms": 2.5,
-      "livingSqFt": "1,224",
-      "yearBuilt": 1963,
-      "propertyType": "Residential",
-      "isWaterfront": true
-    },
-    {
-      "listingId": "A4706335",
-      "address": "5830 MIDNIGHT PASS RD #18",
-      "subdivision": "JAMAICA ROYALE",
-      "soldPrice": "$515,000",
-      "soldDate": "2026-12-18",
-      "bedrooms": 1,
-      "bathrooms": 1.0,
-      "livingSqFt": "728",
-      "yearBuilt": 1960,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,9 +138,9 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 185,
-      "avgPrice": "$821,316",
-      "avgPricePerSqFt": "$698",
+      "activeCount": 187,
+      "avgPrice": "$814,639",
+      "avgPricePerSqFt": "$692",
       "avgLivingSqFt": "1,171",
       "avgDom": 115
     },
@@ -152,7 +152,7 @@
       "avgPrice": "$1,547,100",
       "avgPricePerSqFt": "$751",
       "avgLivingSqFt": "2,100",
-      "avgDom": 149
+      "avgDom": 150
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$2,605,667",
       "avgPricePerSqFt": "$1,019",
       "avgLivingSqFt": "2,557",
-      "avgDom": 109
+      "avgDom": 110
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$4,435,625",
       "avgPricePerSqFt": "$1,478",
       "avgLivingSqFt": "3,068",
-      "avgDom": 160
+      "avgDom": 161
     }
   ],
   "condoTiersScope": {
@@ -188,27 +188,27 @@
       "segment": "gulf_beachfront",
       "label": "Gulf / Beachfront",
       "activeCount": 86,
-      "soldCount": 282,
-      "soldMedianPricePerSqFt": "$752",
+      "soldCount": 283,
+      "soldMedianPricePerSqFt": "$750",
       "soldMedianPrice": "$1,000,000",
       "lowSample": false
     },
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 96,
-      "soldCount": 248,
-      "soldMedianPricePerSqFt": "$582",
+      "activeCount": 99,
+      "soldCount": 250,
+      "soldMedianPricePerSqFt": "$583",
       "soldMedianPrice": "$1,115,000",
       "lowSample": false
     },
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 48,
-      "soldCount": 102,
-      "soldMedianPricePerSqFt": "$595",
-      "soldMedianPrice": "$733,000",
+      "activeCount": 47,
+      "soldCount": 103,
+      "soldMedianPricePerSqFt": "$592",
+      "soldMedianPrice": "$735,000",
       "lowSample": false
     },
     {
@@ -223,7 +223,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 81,
+      "activeCount": 82,
       "soldCount": 162,
       "soldMedianPricePerSqFt": "$572",
       "soldMedianPrice": "$770,625",
@@ -235,39 +235,39 @@
     "monthsOfSupplyCondo": 8.4,
     "monthsOfSupplySfhVilla": 8.4,
     "label": "buyer's market",
-    "activeCount": 316,
-    "sold365Count": 450,
-    "sold90Count": 89,
+    "activeCount": 319,
+    "sold365Count": 454,
+    "sold90Count": 92,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 244,
-      "activeCount": 108,
+      "soldCount": 246,
+      "activeCount": 109,
       "soldMedianPrice": "$1,538,500",
       "soldMedianPricePerSqFt": "$677"
     },
     "condo": {
-      "soldCount": 562,
-      "activeCount": 208,
+      "soldCount": 564,
+      "activeCount": 210,
       "soldMedianPrice": "$787,500",
       "soldMedianPricePerSqFt": "$626"
     }
   },
   "boating": {
-    "activeWithDock": 90,
-    "activeWaterfront": 187
+    "activeWithDock": 92,
+    "activeWaterfront": 190
   },
   "marketQuestions": [
     {
       "facet": "waterfront",
       "q": "How much more does beachfront cost than bayfront on Siesta Key?",
-      "a": "Gulf-front / beachfront homes sell at a median $752 per sq ft versus $582 for bay- or canal-front \u2014 about a 29% waterfront premium (Stellar MLS, recent closed sales)."
+      "a": "Gulf-front / beachfront homes sell at a median $750 per sq ft versus $583 for bay- or canal-front \u2014 about a 29% waterfront premium (Stellar MLS, recent closed sales)."
     },
     {
       "facet": "balance",
       "q": "Is Siesta Key a buyer's or seller's market right now?",
-      "a": "With 316 active listings and roughly 38 closed sales a month (trailing 12 months), Siesta Key has about 8.4 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 319 active listings and roughly 38 closed sales a month (trailing 12 months), Siesta Key has about 8.4 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -277,7 +277,7 @@
     {
       "facet": "range",
       "q": "What's the price range on Siesta Key?",
-      "a": "Active listings run from $225,000 to $26,000,000, with a median asking price of $1,100,000."
+      "a": "Active listings run from $225,000 to $26,000,000, with a median asking price of $1,099,000."
     },
     {
       "facet": "speed",
@@ -287,12 +287,12 @@
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Siesta Key homes have a dock?",
-      "a": "Of 187 active waterfront listings, 90 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 190 active waterfront listings, 92 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on Siesta Key?",
-      "a": "The median monthly condo fee is $1,260 and the median monthly association fee is $1,156."
+      "a": "The median monthly condo fee is $1,260 and the median monthly association fee is $1,151."
     }
   ],
   "costBreakdown90": null
