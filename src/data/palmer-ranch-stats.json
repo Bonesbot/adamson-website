@@ -2,18 +2,18 @@
   "areaSlug": "palmer-ranch",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-22T12:04:45.377848+00:00",
+  "lastUpdated": "2026-12-23T12:11:02.292382+00:00",
   "counts": {
-    "sold": 1050,
-    "pending": 46,
-    "active": 231,
-    "total": 1096
+    "sold": 1052,
+    "pending": 43,
+    "active": 232,
+    "total": 1095
   },
   "metrics": {
-    "avgPrice": "$555,847",
+    "avgPrice": "$555,841",
     "avgPricePerSqFt": "$262",
     "avgYearBuilt": 2001,
-    "avgLivingSqFt": "2,033",
+    "avgLivingSqFt": "2,034",
     "avgLotSqFt": null,
     "avgDom": 78
   },
@@ -22,17 +22,17 @@
     "maxPrice": "$3,499,999"
   },
   "active": {
-    "count": 231,
-    "medianPrice": "$439,000",
+    "count": 232,
+    "medianPrice": "$442,000",
     "medianPricePerSqFt": "$248",
     "waterfrontCount": 44,
     "newConstructionCount": 31
   },
   "sold": {
     "count": 152,
-    "medianPrice": "$477,250",
+    "medianPrice": "$482,000",
     "medianDom": 46,
-    "saleToListRatio": "92.8%",
+    "saleToListRatio": "92.9%",
     "windowDays": 90
   },
   "monthsOfSupply": {
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 211,
+    "under900k": 212,
     "band900kTo1_5m": 15,
     "band1_5mTo3m": 4,
     "band3mPlus": 1
@@ -62,11 +62,37 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 231
+      "count": 232
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4711128",
+      "address": "12413 PARIGI WAY",
+      "subdivision": "ESPLANADE ON PALMER RANCH",
+      "soldPrice": "$645,000",
+      "soldDate": "2026-12-22",
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,918",
+      "yearBuilt": 2022,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
+    {
+      "listingId": "A4708721",
+      "address": "11010 SANDHILL PRESERVE DR",
+      "subdivision": "SANDHILL PRESERVE",
+      "soldPrice": "$780,000",
+      "soldDate": "2026-12-21",
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "livingSqFt": "2,100",
+      "yearBuilt": 2016,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4699264",
       "address": "3900 TORREY PINES BLVD",
@@ -105,32 +131,6 @@
       "yearBuilt": 2020,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4709942",
-      "address": "3656 BENEVA OAKS BLVD",
-      "subdivision": "BENEVA OAKS",
-      "soldPrice": "$835,000",
-      "soldDate": "2026-12-18",
-      "bedrooms": 3,
-      "bathrooms": 4.0,
-      "livingSqFt": "3,082",
-      "yearBuilt": 1984,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4698629",
-      "address": "4636 DEER TRAIL BLVD",
-      "subdivision": "VILLAS AT DEER CREEK",
-      "soldPrice": "$400,000",
-      "soldDate": "2026-12-18",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,755",
-      "yearBuilt": 1990,
-      "propertyType": "Residential",
-      "isWaterfront": true
     }
   ],
   "condoTiers": [
@@ -138,21 +138,21 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 35,
-      "avgPrice": "$318,623",
-      "avgPricePerSqFt": "$191",
-      "avgLivingSqFt": "1,662",
-      "avgDom": 124
+      "activeCount": 34,
+      "avgPrice": "$322,141",
+      "avgPricePerSqFt": "$193",
+      "avgLivingSqFt": "1,667",
+      "avgDom": 127
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
-      "activeCount": 75,
-      "avgPrice": "$270,495",
-      "avgPricePerSqFt": "$217",
-      "avgLivingSqFt": "1,240",
-      "avgDom": 137
+      "activeCount": 76,
+      "avgPrice": "$271,396",
+      "avgPricePerSqFt": "$216",
+      "avgLivingSqFt": "1,250",
+      "avgDom": 136
     },
     {
       "tier": "2006to2019",
@@ -162,17 +162,17 @@
       "avgPrice": "$404,760",
       "avgPricePerSqFt": "$238",
       "avgLivingSqFt": "1,709",
-      "avgDom": 67
+      "avgDom": 68
     },
     {
       "tier": "2020plus",
       "label": "2020 & Newer",
       "rangeLabel": "2020 or newer",
       "activeCount": 12,
-      "avgPrice": "$394,574",
+      "avgPrice": "$394,491",
       "avgPricePerSqFt": "$251",
       "avgLivingSqFt": "1,568",
-      "avgDom": 78
+      "avgDom": 79
     }
   ],
   "condoTiersScope": {
@@ -206,16 +206,16 @@
       "segment": "other_wf",
       "label": "Other waterfront",
       "activeCount": 44,
-      "soldCount": 221,
+      "soldCount": 222,
       "soldMedianPricePerSqFt": "$277",
-      "soldMedianPrice": "$605,000",
+      "soldMedianPrice": "$606,000",
       "lowSample": false
     },
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 137,
-      "soldCount": 583,
+      "activeCount": 138,
+      "soldCount": 584,
       "soldMedianPricePerSqFt": "$243",
       "soldMedianPrice": "$440,000",
       "lowSample": false
@@ -226,15 +226,15 @@
     "monthsOfSupplyCondo": 6.2,
     "monthsOfSupplySfhVilla": 3.1,
     "label": "seller's market",
-    "activeCount": 231,
+    "activeCount": 232,
     "sold365Count": 712,
     "sold90Count": 152,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 595,
-      "activeCount": 99,
+      "soldCount": 597,
+      "activeCount": 100,
       "soldMedianPrice": "$650,000",
       "soldMedianPricePerSqFt": "$289"
     },
@@ -253,7 +253,7 @@
     {
       "facet": "balance",
       "q": "Is Palmer Ranch a buyer's or seller's market right now?",
-      "a": "With 231 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 3.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 232 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 3.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -263,12 +263,12 @@
     {
       "facet": "range",
       "q": "What's the price range on Palmer Ranch?",
-      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $439,000."
+      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $442,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Palmer Ranch?",
-      "a": "Recently sold homes took a median 46 days on market and closed at 92.8% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 46 days on market and closed at 92.9% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",

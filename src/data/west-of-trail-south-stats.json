@@ -2,18 +2,18 @@
   "areaSlug": "west-of-trail-south",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-22T12:04:43.597752+00:00",
+  "lastUpdated": "2026-12-23T12:11:00.763753+00:00",
   "counts": {
-    "sold": 360,
-    "pending": 17,
-    "active": 134,
+    "sold": 361,
+    "pending": 16,
+    "active": 135,
     "total": 377
   },
   "metrics": {
-    "avgPrice": "$638,364",
+    "avgPrice": "$639,143",
     "avgPricePerSqFt": "$327",
     "avgYearBuilt": 1980,
-    "avgLivingSqFt": "1,765",
+    "avgLivingSqFt": "1,764",
     "avgLotSqFt": null,
     "avgDom": 77
   },
@@ -22,23 +22,23 @@
     "maxPrice": "$7,199,000"
   },
   "active": {
-    "count": 134,
-    "medianPrice": "$496,400",
+    "count": 135,
+    "medianPrice": "$495,000",
     "medianPricePerSqFt": "$328",
     "waterfrontCount": 45,
     "newConstructionCount": 2
   },
   "sold": {
-    "count": 61,
-    "medianPrice": "$427,450",
-    "medianDom": 21,
-    "saleToListRatio": "90.1%",
+    "count": 62,
+    "medianPrice": "$456,225",
+    "medianDom": 22,
+    "saleToListRatio": "90.2%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.5,
-    "sfhVilla": 6.3,
-    "blended": 6.4,
+    "condo": 6.7,
+    "sfhVilla": 6.2,
+    "blended": 6.5,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 102,
+    "under900k": 103,
     "band900kTo1_5m": 8,
     "band1_5mTo3m": 16,
     "band3mPlus": 8
@@ -62,11 +62,24 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 134
+      "count": 135
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4703532",
+      "address": "1372 LANDINGS PT #28",
+      "subdivision": "LANDINGS TREEHOUSE",
+      "soldPrice": "$680,000",
+      "soldDate": "2026-12-21",
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "livingSqFt": "2,048",
+      "yearBuilt": 1981,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4703902",
       "address": "5589 CANNES CIR #4-102",
@@ -118,19 +131,6 @@
       "yearBuilt": 1971,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "TB8546597",
-      "address": "1848 MOVA ST",
-      "subdivision": "GIBSON BESSIE P SUB",
-      "soldPrice": "$413,000",
-      "soldDate": "2026-12-15",
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "livingSqFt": "1,892",
-      "yearBuilt": 1999,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,11 +138,11 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 67,
-      "avgPrice": "$363,199",
-      "avgPricePerSqFt": "$294",
-      "avgLivingSqFt": "1,235",
-      "avgDom": 95
+      "activeCount": 69,
+      "avgPrice": "$365,699",
+      "avgPricePerSqFt": "$296",
+      "avgLivingSqFt": "1,240",
+      "avgDom": 93
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$941,600",
       "avgPricePerSqFt": "$441",
       "avgLivingSqFt": "1,996",
-      "avgDom": 76
+      "avgDom": 77
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$940,975",
       "avgPricePerSqFt": "$448",
       "avgLivingSqFt": "1,942",
-      "avgDom": 196
+      "avgDom": 198
     },
     {
       "tier": "2020plus",
@@ -205,7 +205,7 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 14,
+      "activeCount": 16,
       "soldCount": 40,
       "soldMedianPricePerSqFt": "$316",
       "soldMedianPrice": "$480,000",
@@ -223,35 +223,35 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 75,
-      "soldCount": 228,
+      "activeCount": 74,
+      "soldCount": 229,
       "soldMedianPricePerSqFt": "$286",
-      "soldMedianPrice": "$423,750",
+      "soldMedianPrice": "$425,000",
       "lowSample": false
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 6.4,
-    "monthsOfSupplyCondo": 6.5,
-    "monthsOfSupplySfhVilla": 6.3,
+    "monthsOfSupply": 6.5,
+    "monthsOfSupplyCondo": 6.7,
+    "monthsOfSupplySfhVilla": 6.2,
     "label": "balanced market",
-    "activeCount": 134,
-    "sold365Count": 252,
-    "sold90Count": 61,
+    "activeCount": 135,
+    "sold365Count": 251,
+    "sold90Count": 62,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 188,
-      "activeCount": 53,
+      "activeCount": 52,
       "soldMedianPrice": "$535,000",
       "soldMedianPricePerSqFt": "$326"
     },
     "condo": {
-      "soldCount": 172,
-      "activeCount": 81,
+      "soldCount": 173,
+      "activeCount": 83,
       "soldMedianPrice": "$335,000",
-      "soldMedianPricePerSqFt": "$255"
+      "soldMedianPricePerSqFt": "$256"
     }
   },
   "boating": {
@@ -262,22 +262,22 @@
     {
       "facet": "balance",
       "q": "Is West Of Trail South a buyer's or seller's market right now?",
-      "a": "With 134 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 6.4 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 135 active listings and roughly 21 closed sales a month (trailing 12 months), West Of Trail South has about 6.5 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on West Of Trail South?",
-      "a": "Single-family homes sell around $535,000 ($326/sq ft), while condos, villas and townhouses sell around $335,000 ($255/sq ft)."
+      "a": "Single-family homes sell around $535,000 ($326/sq ft), while condos, villas and townhouses sell around $335,000 ($256/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on West Of Trail South?",
-      "a": "Active listings run from $95,000 to $7,199,000, with a median asking price of $496,400."
+      "a": "Active listings run from $95,000 to $7,199,000, with a median asking price of $495,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on West Of Trail South?",
-      "a": "Recently sold homes took a median 21 days on market and closed at 90.1% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 22 days on market and closed at 90.2% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",

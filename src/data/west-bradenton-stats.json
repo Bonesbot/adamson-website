@@ -2,15 +2,15 @@
   "areaSlug": "west-bradenton",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-22T12:04:46.244104+00:00",
+  "lastUpdated": "2026-12-23T12:11:03.134024+00:00",
   "counts": {
-    "sold": 390,
-    "pending": 41,
-    "active": 169,
+    "sold": 393,
+    "pending": 38,
+    "active": 170,
     "total": 431
   },
   "metrics": {
-    "avgPrice": "$649,409",
+    "avgPrice": "$649,146",
     "avgPricePerSqFt": "$310",
     "avgYearBuilt": 1998,
     "avgLivingSqFt": "1,985",
@@ -22,22 +22,22 @@
     "maxPrice": "$6,890,000"
   },
   "active": {
-    "count": 169,
-    "medianPrice": "$460,000",
-    "medianPricePerSqFt": "$278",
+    "count": 170,
+    "medianPrice": "$451,500",
+    "medianPricePerSqFt": "$276",
     "waterfrontCount": 61,
     "newConstructionCount": 45
   },
   "sold": {
-    "count": 77,
+    "count": 79,
     "medianPrice": "$450,565",
     "medianDom": 45,
-    "saleToListRatio": "100.2%",
+    "saleToListRatio": "100.0%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 8.8,
-    "sfhVilla": 5.1,
+    "condo": 9.0,
+    "sfhVilla": 5.0,
     "blended": 6.3,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 129,
+    "under900k": 130,
     "band900kTo1_5m": 21,
     "band1_5mTo3m": 14,
     "band3mPlus": 5
@@ -62,11 +62,50 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 169
+      "count": 170
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4711270",
+      "address": "4105 COMMODORE BLVD",
+      "subdivision": "HARBOUR LANDINGS ESTATES",
+      "soldPrice": "$1,250,000",
+      "soldDate": "2026-12-21",
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "livingSqFt": "2,516",
+      "yearBuilt": 1999,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
+    {
+      "listingId": "R4911844",
+      "address": "8219 FAIRCHILD AVE",
+      "subdivision": "SEAFLOWER",
+      "soldPrice": "$445,000",
+      "soldDate": "2026-12-21",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,671",
+      "yearBuilt": 2026,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
+      "listingId": "R4910388",
+      "address": "8229 SEAFLOWER PKWY",
+      "subdivision": "SEAFLOWER",
+      "soldPrice": "$399,999",
+      "soldDate": "2026-12-21",
+      "bedrooms": 3,
+      "bathrooms": 2.5,
+      "livingSqFt": "1,694",
+      "yearBuilt": 2026,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4708916",
       "address": "12204 45TH AVENUE DR W",
@@ -90,45 +129,6 @@
       "bathrooms": 3.5,
       "livingSqFt": "2,922",
       "yearBuilt": 2026,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4712080",
-      "address": "121 TIDY ISLAND BLVD",
-      "subdivision": "TIDY ISLAND PH III",
-      "soldPrice": "$355,000",
-      "soldDate": "2026-12-17",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,571",
-      "yearBuilt": 1988,
-      "propertyType": "Residential",
-      "isWaterfront": true
-    },
-    {
-      "listingId": "A4709346",
-      "address": "4418 100TH ST W",
-      "subdivision": "BAY BEACH CONTINUED",
-      "soldPrice": "$1,450,000",
-      "soldDate": "2026-12-15",
-      "bedrooms": 6,
-      "bathrooms": 4.0,
-      "livingSqFt": "2,933",
-      "yearBuilt": 1972,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4707159",
-      "address": "73 TIDY ISLAND BLVD #73",
-      "subdivision": "TIDY ISLAND PH II",
-      "soldPrice": "$762,000",
-      "soldDate": "2026-12-15",
-      "bedrooms": 3,
-      "bathrooms": 2.5,
-      "livingSqFt": "3,069",
-      "yearBuilt": 1987,
       "propertyType": "Residential",
       "isWaterfront": false
     }
@@ -167,16 +167,16 @@
       "segment": "other_wf",
       "label": "Other waterfront",
       "activeCount": 13,
-      "soldCount": 25,
-      "soldMedianPricePerSqFt": "$235",
-      "soldMedianPrice": "$350,000",
+      "soldCount": 26,
+      "soldMedianPricePerSqFt": "$251",
+      "soldMedianPrice": "$378,750",
       "lowSample": false
     },
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 81,
-      "soldCount": 217,
+      "activeCount": 82,
+      "soldCount": 219,
       "soldMedianPricePerSqFt": "$255",
       "soldMedianPrice": "$444,999",
       "lowSample": false
@@ -184,25 +184,25 @@
   ],
   "marketBalance": {
     "monthsOfSupply": 6.3,
-    "monthsOfSupplyCondo": 8.8,
-    "monthsOfSupplySfhVilla": 5.1,
+    "monthsOfSupplyCondo": 9.0,
+    "monthsOfSupplySfhVilla": 5.0,
     "label": "balanced market",
-    "activeCount": 169,
-    "sold365Count": 323,
-    "sold90Count": 77,
+    "activeCount": 170,
+    "sold365Count": 324,
+    "sold90Count": 79,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 168,
+      "soldCount": 169,
       "activeCount": 54,
-      "soldMedianPrice": "$757,495",
-      "soldMedianPricePerSqFt": "$350"
+      "soldMedianPrice": "$759,990",
+      "soldMedianPricePerSqFt": "$351"
     },
     "condo": {
-      "soldCount": 222,
-      "activeCount": 115,
-      "soldMedianPrice": "$392,500",
+      "soldCount": 224,
+      "activeCount": 116,
+      "soldMedianPrice": "$395,500",
       "soldMedianPricePerSqFt": "$235"
     }
   },
@@ -214,22 +214,22 @@
     {
       "facet": "balance",
       "q": "Is West Bradenton a buyer's or seller's market right now?",
-      "a": "With 169 active listings and roughly 27 closed sales a month (trailing 12 months), West Bradenton has about 6.3 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 170 active listings and roughly 27 closed sales a month (trailing 12 months), West Bradenton has about 6.3 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo in West Bradenton?",
-      "a": "Single-family homes sell around $757,495 ($350/sq ft), while condos, villas and townhouses sell around $392,500 ($235/sq ft)."
+      "a": "Single-family homes sell around $759,990 ($351/sq ft), while condos, villas and townhouses sell around $395,500 ($235/sq ft)."
     },
     {
       "facet": "range",
       "q": "What is the price range in West Bradenton?",
-      "a": "Active listings run from $92,000 to $6,890,000, with a median asking price of $460,000."
+      "a": "Active listings run from $92,000 to $6,890,000, with a median asking price of $451,500."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell in West Bradenton?",
-      "a": "Recently sold homes took a median 45 days on market and closed at 100.2% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 45 days on market and closed at 100.0% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
@@ -247,9 +247,9 @@
     {
       "slug": "west-bradenton-el-con-img-aqua",
       "name": "El Conquistador / IMG / Aqua",
-      "activeCount": 74,
+      "activeCount": 75,
       "pendingCount": 5,
-      "activeMedianPrice": "$362,500",
+      "activeMedianPrice": "$360,000",
       "soldCount": 107,
       "soldMedianPrice": "$375,000",
       "soldMedianPricePerSqFt": "$191",
@@ -261,26 +261,26 @@
       "slug": "west-bradenton-coral-shores-cortez",
       "name": "Coral Shores / Cortez",
       "activeCount": 59,
-      "pendingCount": 11,
+      "pendingCount": 10,
       "activeMedianPrice": "$499,000",
-      "soldCount": 114,
+      "soldCount": 113,
       "soldMedianPrice": "$480,000",
-      "soldMedianPricePerSqFt": "$319",
-      "soldMedianDom": 72,
-      "soldSingleFamilyShare": "57%",
+      "soldMedianPricePerSqFt": "$322",
+      "soldMedianDom": 68,
+      "soldSingleFamilyShare": "58%",
       "lowSample": false
     },
     {
       "slug": "west-bradenton-seaflower",
       "name": "SeaFlower",
       "activeCount": 26,
-      "pendingCount": 25,
+      "pendingCount": 23,
       "activeMedianPrice": "$508,648",
-      "soldCount": 90,
-      "soldMedianPrice": "$487,098",
+      "soldCount": 92,
+      "soldMedianPrice": "$472,500",
       "soldMedianPricePerSqFt": "$266",
-      "soldMedianDom": 44,
-      "soldSingleFamilyShare": "42%",
+      "soldMedianDom": 46,
+      "soldSingleFamilyShare": "41%",
       "lowSample": false
     },
     {
@@ -319,16 +319,16 @@
           {
             "waterfront": "non_waterfront",
             "label": "Non-Waterfront",
-            "soldCount": 106,
+            "soldCount": 107,
             "soldMedianPrice": "$685,000",
-            "soldMedianPricePerSqFt": "$324",
+            "soldMedianPricePerSqFt": "$325",
             "soldMedianDom": 35,
             "activeCount": 35,
             "activeMedianPrice": "$898,900",
             "lowSample": false
           }
         ],
-        "waterfrontPremiumPerSqFt": "79%"
+        "waterfrontPremiumPerSqFt": "78%"
       },
       {
         "propertyType": "attached",
@@ -337,10 +337,10 @@
           {
             "waterfront": "waterfront",
             "label": "Waterfront",
-            "soldCount": 43,
-            "soldMedianPrice": "$412,000",
-            "soldMedianPricePerSqFt": "$270",
-            "soldMedianDom": 101,
+            "soldCount": 42,
+            "soldMedianPrice": "$416,000",
+            "soldMedianPricePerSqFt": "$274",
+            "soldMedianDom": 100,
             "activeCount": 29,
             "activeMedianPrice": "$639,000",
             "lowSample": false
@@ -348,16 +348,16 @@
           {
             "waterfront": "non_waterfront",
             "label": "Non-Waterfront",
-            "soldCount": 141,
-            "soldMedianPrice": "$383,999",
-            "soldMedianPricePerSqFt": "$216",
-            "soldMedianDom": 77,
-            "activeCount": 86,
+            "soldCount": 142,
+            "soldMedianPrice": "$384,499",
+            "soldMedianPricePerSqFt": "$218",
+            "soldMedianDom": 75,
+            "activeCount": 87,
             "activeMedianPrice": "$349,000",
             "lowSample": false
           }
         ],
-        "waterfrontPremiumPerSqFt": "25%"
+        "waterfrontPremiumPerSqFt": "26%"
       }
     ],
     "waterfrontDefinition": "Salt or brackish boating water: bay, harbor, saltwater canal, Intracoastal or lagoon frontage. Lake and pond lots are counted as non-waterfront.",
