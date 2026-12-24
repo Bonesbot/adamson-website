@@ -2,18 +2,18 @@
   "areaSlug": "west-of-trail-core",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-23T12:10:59.162030+00:00",
+  "lastUpdated": "2026-12-24T12:13:24.630723+00:00",
   "counts": {
-    "sold": 304,
-    "pending": 16,
-    "active": 126,
-    "total": 320
+    "sold": 305,
+    "pending": 14,
+    "active": 128,
+    "total": 319
   },
   "metrics": {
-    "avgPrice": "$2,083,000",
+    "avgPrice": "$2,085,847",
     "avgPricePerSqFt": "$656",
     "avgYearBuilt": 1982,
-    "avgLivingSqFt": "2,755",
+    "avgLivingSqFt": "2,756",
     "avgLotSqFt": null,
     "avgDom": 108
   },
@@ -22,22 +22,22 @@
     "maxPrice": "$28,000,000"
   },
   "active": {
-    "count": 126,
-    "medianPrice": "$2,242,500",
-    "medianPricePerSqFt": "$792",
+    "count": 128,
+    "medianPrice": "$2,165,000",
+    "medianPricePerSqFt": "$789",
     "waterfrontCount": 26,
     "newConstructionCount": 37
   },
   "sold": {
     "count": 40,
-    "medianPrice": "$1,650,000",
+    "medianPrice": "$1,550,000",
     "medianDom": 42,
-    "saleToListRatio": "88.0%",
+    "saleToListRatio": "88.1%",
     "windowDays": 90
   },
   "monthsOfSupply": {
     "condo": 8.6,
-    "sfhVilla": 7.2,
+    "sfhVilla": 7.3,
     "blended": 7.3,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
@@ -54,19 +54,32 @@
     }
   },
   "priceBands": {
-    "under900k": 29,
-    "band900kTo1_5m": 20,
+    "under900k": 30,
+    "band900kTo1_5m": 21,
     "band1_5mTo3m": 22,
     "band3mPlus": 55
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 126
+      "count": 128
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4705538",
+      "address": "1789 LOMA LINDA ST",
+      "subdivision": "POMELO PLACE RESUB",
+      "soldPrice": "$1,320,000",
+      "soldDate": "2026-12-22",
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "livingSqFt": "2,560",
+      "yearBuilt": 1950,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "TB8546651",
       "address": "2400 S BRINK AVE",
@@ -118,19 +131,6 @@
       "yearBuilt": 1953,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4703853",
-      "address": "1722 NORTH DR",
-      "subdivision": "CHEROKEE PARK 2",
-      "soldPrice": "$2,250,000",
-      "soldDate": "2026-12-14",
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "livingSqFt": "2,193",
-      "yearBuilt": 1949,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -142,7 +142,7 @@
       "avgPrice": "$425,040",
       "avgPricePerSqFt": "$361",
       "avgLivingSqFt": "1,156",
-      "avgDom": 110
+      "avgDom": 111
     },
     {
       "tier": "1990to2005",
@@ -214,8 +214,8 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 99,
-      "soldCount": 255,
+      "activeCount": 101,
+      "soldCount": 256,
       "soldMedianPricePerSqFt": "$574",
       "soldMedianPrice": "$1,450,000",
       "lowSample": false
@@ -224,19 +224,19 @@
   "marketBalance": {
     "monthsOfSupply": 7.3,
     "monthsOfSupplyCondo": 8.6,
-    "monthsOfSupplySfhVilla": 7.2,
+    "monthsOfSupplySfhVilla": 7.3,
     "label": "buyer's market",
-    "activeCount": 126,
-    "sold365Count": 208,
+    "activeCount": 128,
+    "sold365Count": 209,
     "sold90Count": 40,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 281,
-      "activeCount": 116,
+      "soldCount": 282,
+      "activeCount": 118,
       "soldMedianPrice": "$1,600,000",
-      "soldMedianPricePerSqFt": "$644"
+      "soldMedianPricePerSqFt": "$643"
     },
     "condo": {
       "soldCount": 23,
@@ -253,22 +253,22 @@
     {
       "facet": "balance",
       "q": "Is West Of Trail Core a buyer's or seller's market right now?",
-      "a": "With 126 active listings and roughly 17 closed sales a month (trailing 12 months), West Of Trail Core has about 7.3 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 128 active listings and roughly 17 closed sales a month (trailing 12 months), West Of Trail Core has about 7.3 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on West Of Trail Core?",
-      "a": "Single-family homes sell around $1,600,000 ($644/sq ft), while condos, villas and townhouses sell around $315,000 ($317/sq ft)."
+      "a": "Single-family homes sell around $1,600,000 ($643/sq ft), while condos, villas and townhouses sell around $315,000 ($317/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on West Of Trail Core?",
-      "a": "Active listings run from $1,000 to $28,000,000, with a median asking price of $2,242,500."
+      "a": "Active listings run from $1,000 to $28,000,000, with a median asking price of $2,165,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on West Of Trail Core?",
-      "a": "Recently sold homes took a median 42 days on market and closed at 88.0% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 42 days on market and closed at 88.1% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",

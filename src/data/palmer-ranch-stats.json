@@ -2,15 +2,15 @@
   "areaSlug": "palmer-ranch",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-23T12:11:02.292382+00:00",
+  "lastUpdated": "2026-12-24T12:13:27.828373+00:00",
   "counts": {
     "sold": 1052,
-    "pending": 43,
+    "pending": 44,
     "active": 232,
-    "total": 1095
+    "total": 1096
   },
   "metrics": {
-    "avgPrice": "$555,841",
+    "avgPrice": "$555,950",
     "avgPricePerSqFt": "$262",
     "avgYearBuilt": 2001,
     "avgLivingSqFt": "2,034",
@@ -23,8 +23,8 @@
   },
   "active": {
     "count": 232,
-    "medianPrice": "$442,000",
-    "medianPricePerSqFt": "$248",
+    "medianPrice": "$437,000",
+    "medianPricePerSqFt": "$247",
     "waterfrontCount": 44,
     "newConstructionCount": 31
   },
@@ -36,7 +36,7 @@
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.2,
+    "condo": 6.3,
     "sfhVilla": 3.1,
     "blended": 3.9,
     "method": "active / (trailing-12mo closed / 12)",
@@ -142,16 +142,16 @@
       "avgPrice": "$322,141",
       "avgPricePerSqFt": "$193",
       "avgLivingSqFt": "1,667",
-      "avgDom": 127
+      "avgDom": 128
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
-      "activeCount": 76,
-      "avgPrice": "$271,396",
-      "avgPricePerSqFt": "$216",
-      "avgLivingSqFt": "1,250",
+      "activeCount": 77,
+      "avgPrice": "$273,456",
+      "avgPricePerSqFt": "$217",
+      "avgLivingSqFt": "1,257",
       "avgDom": 136
     },
     {
@@ -162,7 +162,7 @@
       "avgPrice": "$404,760",
       "avgPricePerSqFt": "$238",
       "avgLivingSqFt": "1,709",
-      "avgDom": 68
+      "avgDom": 69
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$394,491",
       "avgPricePerSqFt": "$251",
       "avgLivingSqFt": "1,568",
-      "avgDom": 79
+      "avgDom": 80
     }
   ],
   "condoTiersScope": {
@@ -196,7 +196,7 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 50,
+      "activeCount": 51,
       "soldCount": 244,
       "soldMedianPricePerSqFt": "$259",
       "soldMedianPrice": "$475,000",
@@ -214,7 +214,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 138,
+      "activeCount": 137,
       "soldCount": 584,
       "soldMedianPricePerSqFt": "$243",
       "soldMedianPrice": "$440,000",
@@ -223,24 +223,24 @@
   ],
   "marketBalance": {
     "monthsOfSupply": 3.9,
-    "monthsOfSupplyCondo": 6.2,
+    "monthsOfSupplyCondo": 6.3,
     "monthsOfSupplySfhVilla": 3.1,
     "label": "seller's market",
     "activeCount": 232,
-    "sold365Count": 712,
+    "sold365Count": 711,
     "sold90Count": 152,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 597,
-      "activeCount": 100,
+      "activeCount": 99,
       "soldMedianPrice": "$650,000",
       "soldMedianPricePerSqFt": "$289"
     },
     "condo": {
       "soldCount": 455,
-      "activeCount": 132,
+      "activeCount": 133,
       "soldMedianPrice": "$324,380",
       "soldMedianPricePerSqFt": "$211"
     }
@@ -263,7 +263,7 @@
     {
       "facet": "range",
       "q": "What's the price range on Palmer Ranch?",
-      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $442,000."
+      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $437,000."
     },
     {
       "facet": "speed",

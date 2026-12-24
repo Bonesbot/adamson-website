@@ -2,18 +2,18 @@
   "areaSlug": "siesta-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-23T12:10:57.471414+00:00",
+  "lastUpdated": "2026-12-24T12:13:23.037896+00:00",
   "counts": {
-    "sold": 814,
+    "sold": 815,
     "pending": 25,
-    "active": 320,
-    "total": 839
+    "active": 321,
+    "total": 840
   },
   "metrics": {
-    "avgPrice": "$1,354,854",
-    "avgPricePerSqFt": "$697",
+    "avgPrice": "$1,353,974",
+    "avgPricePerSqFt": "$698",
     "avgYearBuilt": 1979,
-    "avgLivingSqFt": "1,779",
+    "avgLivingSqFt": "1,777",
     "avgLotSqFt": null,
     "avgDom": 101
   },
@@ -22,39 +22,39 @@
     "maxPrice": "$26,000,000"
   },
   "active": {
-    "count": 320,
-    "medianPrice": "$1,097,000",
-    "medianPricePerSqFt": "$743",
+    "count": 321,
+    "medianPrice": "$1,095,000",
+    "medianPricePerSqFt": "$742",
     "waterfrontCount": 188,
     "newConstructionCount": 38
   },
   "sold": {
     "count": 94,
-    "medianPrice": "$987,500",
-    "medianDom": 60,
-    "saleToListRatio": "90.1%",
+    "medianPrice": "$972,500",
+    "medianDom": 64,
+    "saleToListRatio": "90.0%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 8.4,
+    "condo": 8.5,
     "sfhVilla": 8.4,
     "blended": 8.4,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
-    "medianMonthlyAssociation": "$1,151",
-    "medianMonthlyCondoFee": "$1,260",
+    "medianMonthlyAssociation": "$1,156",
+    "medianMonthlyCondoFee": "$1,261",
     "minMonthlyCondoFee": "$208",
     "maxMonthlyCondoFee": "$8,995",
     "condoFeeRange": {
       "min": 208,
-      "median": 1260,
+      "median": 1261,
       "max": 8995
     }
   },
   "priceBands": {
-    "under900k": 148,
+    "under900k": 149,
     "band900kTo1_5m": 50,
     "band1_5mTo3m": 59,
     "band3mPlus": 63
@@ -62,11 +62,24 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 320
+      "count": 321
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "N6145721",
+      "address": "116 VISTA HERMOSA CIR #108C",
+      "subdivision": "VISTA HERMOSA",
+      "soldPrice": "$375,000",
+      "soldDate": "2026-12-23",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "900",
+      "yearBuilt": 1971,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4715312",
       "address": "4921 HIGEL AVE",
@@ -118,19 +131,6 @@
       "yearBuilt": 2016,
       "propertyType": "Residential",
       "isWaterfront": true
-    },
-    {
-      "listingId": "A4711826",
-      "address": "5780 MIDNIGHT PASS RD #210",
-      "subdivision": "GULF & BAY CLUB PH 2",
-      "soldPrice": "$950,000",
-      "soldDate": "2026-12-21",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,361",
-      "yearBuilt": 1979,
-      "propertyType": "Residential",
-      "isWaterfront": true
     }
   ],
   "condoTiers": [
@@ -138,9 +138,9 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 189,
-      "avgPrice": "$816,384",
-      "avgPricePerSqFt": "$696",
+      "activeCount": 190,
+      "avgPrice": "$815,950",
+      "avgPricePerSqFt": "$694",
       "avgLivingSqFt": "1,168",
       "avgDom": 115
     },
@@ -152,7 +152,7 @@
       "avgPrice": "$1,547,100",
       "avgPricePerSqFt": "$751",
       "avgLivingSqFt": "2,100",
-      "avgDom": 151
+      "avgDom": 152
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$2,605,667",
       "avgPricePerSqFt": "$1,019",
       "avgLivingSqFt": "2,557",
-      "avgDom": 111
+      "avgDom": 112
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$4,435,625",
       "avgPricePerSqFt": "$1,478",
       "avgLivingSqFt": "3,068",
-      "avgDom": 162
+      "avgDom": 163
     }
   ],
   "condoTiersScope": {
@@ -187,7 +187,7 @@
     {
       "segment": "gulf_beachfront",
       "label": "Gulf / Beachfront",
-      "activeCount": 85,
+      "activeCount": 86,
       "soldCount": 285,
       "soldMedianPricePerSqFt": "$750",
       "soldMedianPrice": "$1,000,000",
@@ -214,7 +214,7 @@
     {
       "segment": "other_wf",
       "label": "Other waterfront",
-      "activeCount": 5,
+      "activeCount": 4,
       "soldCount": 12,
       "soldMedianPricePerSqFt": "$499",
       "soldMedianPrice": "$685,000",
@@ -223,19 +223,19 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 84,
-      "soldCount": 163,
-      "soldMedianPricePerSqFt": "$570",
-      "soldMedianPrice": "$770,000",
+      "activeCount": 85,
+      "soldCount": 164,
+      "soldMedianPricePerSqFt": "$566",
+      "soldMedianPrice": "$766,000",
       "lowSample": false
     }
   ],
   "marketBalance": {
     "monthsOfSupply": 8.4,
-    "monthsOfSupplyCondo": 8.4,
+    "monthsOfSupplyCondo": 8.5,
     "monthsOfSupplySfhVilla": 8.4,
     "label": "buyer's market",
-    "activeCount": 320,
+    "activeCount": 321,
     "sold365Count": 456,
     "sold90Count": 94,
     "method": "active / (trailing-12mo closed / 12)"
@@ -248,9 +248,9 @@
       "soldMedianPricePerSqFt": "$678"
     },
     "condo": {
-      "soldCount": 567,
-      "activeCount": 212,
-      "soldMedianPrice": "$790,000",
+      "soldCount": 568,
+      "activeCount": 213,
+      "soldMedianPrice": "$787,500",
       "soldMedianPricePerSqFt": "$626"
     }
   },
@@ -267,22 +267,22 @@
     {
       "facet": "balance",
       "q": "Is Siesta Key a buyer's or seller's market right now?",
-      "a": "With 320 active listings and roughly 38 closed sales a month (trailing 12 months), Siesta Key has about 8.4 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 321 active listings and roughly 38 closed sales a month (trailing 12 months), Siesta Key has about 8.4 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on Siesta Key?",
-      "a": "Single-family homes sell around $1,550,000 ($678/sq ft), while condos, villas and townhouses sell around $790,000 ($626/sq ft)."
+      "a": "Single-family homes sell around $1,550,000 ($678/sq ft), while condos, villas and townhouses sell around $787,500 ($626/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on Siesta Key?",
-      "a": "Active listings run from $230,000 to $26,000,000, with a median asking price of $1,097,000."
+      "a": "Active listings run from $230,000 to $26,000,000, with a median asking price of $1,095,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Siesta Key?",
-      "a": "Recently sold homes took a median 60 days on market and closed at 90.1% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 64 days on market and closed at 90.0% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
@@ -292,7 +292,7 @@
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on Siesta Key?",
-      "a": "The median monthly condo fee is $1,260 and the median monthly association fee is $1,151."
+      "a": "The median monthly condo fee is $1,261 and the median monthly association fee is $1,156."
     }
   ],
   "costBreakdown90": null
