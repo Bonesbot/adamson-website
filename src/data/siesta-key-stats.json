@@ -2,18 +2,18 @@
   "areaSlug": "siesta-key",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-24T12:13:23.037896+00:00",
+  "lastUpdated": "2026-12-25T11:56:31.244988+00:00",
   "counts": {
     "sold": 815,
-    "pending": 25,
-    "active": 321,
-    "total": 840
+    "pending": 26,
+    "active": 320,
+    "total": 841
   },
   "metrics": {
-    "avgPrice": "$1,353,974",
+    "avgPrice": "$1,354,326",
     "avgPricePerSqFt": "$698",
     "avgYearBuilt": 1979,
-    "avgLivingSqFt": "1,777",
+    "avgLivingSqFt": "1,778",
     "avgLotSqFt": null,
     "avgDom": 101
   },
@@ -22,22 +22,22 @@
     "maxPrice": "$26,000,000"
   },
   "active": {
-    "count": 321,
-    "medianPrice": "$1,095,000",
-    "medianPricePerSqFt": "$742",
-    "waterfrontCount": 188,
+    "count": 320,
+    "medianPrice": "$1,092,500",
+    "medianPricePerSqFt": "$741",
+    "waterfrontCount": 187,
     "newConstructionCount": 38
   },
   "sold": {
-    "count": 94,
-    "medianPrice": "$972,500",
-    "medianDom": 64,
+    "count": 93,
+    "medianPrice": "$980,000",
+    "medianDom": 67,
     "saleToListRatio": "90.0%",
     "windowDays": 90
   },
   "monthsOfSupply": {
     "condo": 8.5,
-    "sfhVilla": 8.4,
+    "sfhVilla": 8.3,
     "blended": 8.4,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
@@ -57,12 +57,12 @@
     "under900k": 149,
     "band900kTo1_5m": 50,
     "band1_5mTo3m": 59,
-    "band3mPlus": 63
+    "band3mPlus": 62
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 321
+      "count": 320
     }
   ],
   "buildingClasses": [],
@@ -142,7 +142,7 @@
       "avgPrice": "$815,950",
       "avgPricePerSqFt": "$694",
       "avgLivingSqFt": "1,168",
-      "avgDom": 115
+      "avgDom": 116
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$1,547,100",
       "avgPricePerSqFt": "$751",
       "avgLivingSqFt": "2,100",
-      "avgDom": 152
+      "avgDom": 153
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$2,605,667",
       "avgPricePerSqFt": "$1,019",
       "avgLivingSqFt": "2,557",
-      "avgDom": 112
+      "avgDom": 113
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$4,435,625",
       "avgPricePerSqFt": "$1,478",
       "avgLivingSqFt": "3,068",
-      "avgDom": 163
+      "avgDom": 164
     }
   ],
   "condoTiersScope": {
@@ -196,7 +196,7 @@
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 98,
+      "activeCount": 97,
       "soldCount": 251,
       "soldMedianPricePerSqFt": "$584",
       "soldMedianPrice": "$1,115,000",
@@ -233,17 +233,17 @@
   "marketBalance": {
     "monthsOfSupply": 8.4,
     "monthsOfSupplyCondo": 8.5,
-    "monthsOfSupplySfhVilla": 8.4,
+    "monthsOfSupplySfhVilla": 8.3,
     "label": "buyer's market",
-    "activeCount": 321,
+    "activeCount": 320,
     "sold365Count": 456,
-    "sold90Count": 94,
+    "sold90Count": 93,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 247,
-      "activeCount": 108,
+      "activeCount": 107,
       "soldMedianPrice": "$1,550,000",
       "soldMedianPricePerSqFt": "$678"
     },
@@ -255,8 +255,8 @@
     }
   },
   "boating": {
-    "activeWithDock": 91,
-    "activeWaterfront": 188
+    "activeWithDock": 90,
+    "activeWaterfront": 187
   },
   "marketQuestions": [
     {
@@ -267,7 +267,7 @@
     {
       "facet": "balance",
       "q": "Is Siesta Key a buyer's or seller's market right now?",
-      "a": "With 321 active listings and roughly 38 closed sales a month (trailing 12 months), Siesta Key has about 8.4 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 320 active listings and roughly 38 closed sales a month (trailing 12 months), Siesta Key has about 8.4 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -277,17 +277,17 @@
     {
       "facet": "range",
       "q": "What's the price range on Siesta Key?",
-      "a": "Active listings run from $230,000 to $26,000,000, with a median asking price of $1,095,000."
+      "a": "Active listings run from $230,000 to $26,000,000, with a median asking price of $1,092,500."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Siesta Key?",
-      "a": "Recently sold homes took a median 64 days on market and closed at 90.0% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 67 days on market and closed at 90.0% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Siesta Key homes have a dock?",
-      "a": "Of 188 active waterfront listings, 91 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 187 active waterfront listings, 90 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",
