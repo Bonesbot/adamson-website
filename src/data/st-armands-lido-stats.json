@@ -2,11 +2,11 @@
   "areaSlug": "st-armands-lido",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-26T12:20:06.096155+00:00",
+  "lastUpdated": "2026-12-27T12:17:26.019192+00:00",
   "counts": {
     "sold": 791,
     "pending": 8,
-    "active": 92,
+    "active": 93,
     "total": 799
   },
   "metrics": {
@@ -22,9 +22,9 @@
     "maxPrice": "$25,000,000"
   },
   "active": {
-    "count": 92,
-    "medianPrice": "$3,525,000",
-    "medianPricePerSqFt": "$1,087",
+    "count": 93,
+    "medianPrice": "$3,500,000",
+    "medianPricePerSqFt": "$1,085",
     "waterfrontCount": 44,
     "newConstructionCount": 21
   },
@@ -36,25 +36,25 @@
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 5.2,
+    "condo": 5.3,
     "sfhVilla": 16.2,
-    "blended": 7.9,
+    "blended": 8.0,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
     "medianMonthlyAssociation": "$979",
-    "medianMonthlyCondoFee": "$1,095",
+    "medianMonthlyCondoFee": "$1,090",
     "minMonthlyCondoFee": "$340",
     "maxMonthlyCondoFee": "$10,527",
     "condoFeeRange": {
       "min": 340,
-      "median": 1095,
+      "median": 1090,
       "max": 10527
     }
   },
   "priceBands": {
-    "under900k": 28,
+    "under900k": 29,
     "band900kTo1_5m": 6,
     "band1_5mTo3m": 8,
     "band3mPlus": 50
@@ -62,7 +62,7 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 92
+      "count": 93
     }
   ],
   "buildingClasses": [],
@@ -138,11 +138,11 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 35,
-      "avgPrice": "$754,016",
-      "avgPricePerSqFt": "$726",
-      "avgLivingSqFt": "1,042",
-      "avgDom": 133
+      "activeCount": 36,
+      "avgPrice": "$748,876",
+      "avgPricePerSqFt": "$722",
+      "avgLivingSqFt": "1,040",
+      "avgDom": 130
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$5,205,833",
       "avgPricePerSqFt": "$1,172",
       "avgLivingSqFt": "4,260",
-      "avgDom": 147
+      "avgDom": 148
     },
     {
       "tier": "2006to2019",
@@ -172,7 +172,7 @@
       "avgPrice": "$8,033,333",
       "avgPricePerSqFt": "$1,971",
       "avgLivingSqFt": "4,105",
-      "avgDom": 16
+      "avgDom": 17
     }
   ],
   "condoTiersScope": {
@@ -205,7 +205,7 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 10,
+      "activeCount": 11,
       "soldCount": 127,
       "soldMedianPricePerSqFt": "$570",
       "soldMedianPrice": "$757,500",
@@ -222,11 +222,11 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 7.9,
-    "monthsOfSupplyCondo": 5.2,
+    "monthsOfSupply": 8.0,
+    "monthsOfSupplyCondo": 5.3,
     "monthsOfSupplySfhVilla": 16.2,
     "label": "buyer's market",
-    "activeCount": 92,
+    "activeCount": 93,
     "sold365Count": 140,
     "sold90Count": 41,
     "method": "active / (trailing-12mo closed / 12)"
@@ -240,7 +240,7 @@
     },
     "condo": {
       "soldCount": 742,
-      "activeCount": 46,
+      "activeCount": 47,
       "soldMedianPrice": "$760,000",
       "soldMedianPricePerSqFt": "$561"
     }
@@ -258,7 +258,7 @@
     {
       "facet": "balance",
       "q": "Is St Armands Lido a buyer's or seller's market right now?",
-      "a": "With 92 active listings and roughly 12 closed sales a month (trailing 12 months), St Armands Lido has about 7.9 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 93 active listings and roughly 12 closed sales a month (trailing 12 months), St Armands Lido has about 8.0 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -268,7 +268,7 @@
     {
       "facet": "range",
       "q": "What's the price range on St Armands Lido?",
-      "a": "Active listings run from $229,000 to $25,000,000, with a median asking price of $3,525,000."
+      "a": "Active listings run from $229,000 to $25,000,000, with a median asking price of $3,500,000."
     },
     {
       "facet": "speed",
@@ -283,7 +283,7 @@
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on St Armands Lido?",
-      "a": "The median monthly condo fee is $1,095 and the median monthly association fee is $979."
+      "a": "The median monthly condo fee is $1,090 and the median monthly association fee is $979."
     }
   ],
   "costBreakdown90": null
