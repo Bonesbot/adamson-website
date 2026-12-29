@@ -2,15 +2,15 @@
   "areaSlug": "downtown-sarasota",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-28T12:14:02.122027+00:00",
+  "lastUpdated": "2026-12-29T12:08:12.351090+00:00",
   "counts": {
-    "sold": 364,
-    "pending": 63,
-    "active": 224,
+    "sold": 365,
+    "pending": 62,
+    "active": 225,
     "total": 427
   },
   "metrics": {
-    "avgPrice": "$2,058,339",
+    "avgPrice": "$2,058,181",
     "avgPricePerSqFt": "$840",
     "avgYearBuilt": 2003,
     "avgLivingSqFt": "2,171",
@@ -22,17 +22,17 @@
     "maxPrice": "$14,450,000"
   },
   "active": {
-    "count": 224,
-    "medianPrice": "$1,972,500",
+    "count": 225,
+    "medianPrice": "$1,950,000",
     "medianPricePerSqFt": "$886",
     "waterfrontCount": 60,
     "newConstructionCount": 90
   },
   "sold": {
     "count": 71,
-    "medianPrice": "$2,375,000",
-    "medianDom": 22,
-    "saleToListRatio": "93.6%",
+    "medianPrice": "$2,488,000",
+    "medianDom": 19,
+    "saleToListRatio": "94.0%",
     "windowDays": 90
   },
   "monthsOfSupply": {
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 58,
+    "under900k": 59,
     "band900kTo1_5m": 36,
     "band1_5mTo3m": 59,
     "band3mPlus": 71
@@ -62,11 +62,24 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 224
+      "count": 225
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4716936",
+      "address": "555 QUAY CMN #404",
+      "subdivision": "RITZ-CARLTON RESIDENCES, SARASOTA BAY",
+      "soldPrice": "$3,831,335",
+      "soldDate": "2026-12-28",
+      "bedrooms": 3,
+      "bathrooms": 3.5,
+      "livingSqFt": "3,553",
+      "yearBuilt": 2024,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "A4716934",
       "address": "555 QUAY CMN #1201",
@@ -118,19 +131,6 @@
       "yearBuilt": 2024,
       "propertyType": "Residential",
       "isWaterfront": true
-    },
-    {
-      "listingId": "A4711614",
-      "address": "707 S GULFSTREAM AVE #802",
-      "subdivision": "ESSEX HOUSE",
-      "soldPrice": "$750,000",
-      "soldDate": "2026-12-22",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,419",
-      "yearBuilt": 1974,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,11 +138,11 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 54,
-      "avgPrice": "$1,088,048",
-      "avgPricePerSqFt": "$657",
+      "activeCount": 55,
+      "avgPrice": "$1,083,429",
+      "avgPricePerSqFt": "$654",
       "avgLivingSqFt": "1,550",
-      "avgDom": 134
+      "avgDom": 133
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$2,177,941",
       "avgPricePerSqFt": "$769",
       "avgLivingSqFt": "2,490",
-      "avgDom": 92
+      "avgDom": 93
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$1,823,302",
       "avgPricePerSqFt": "$804",
       "avgLivingSqFt": "2,086",
-      "avgDom": 95
+      "avgDom": 96
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$4,187,881",
       "avgPricePerSqFt": "$1,371",
       "avgLivingSqFt": "2,925",
-      "avgDom": 178
+      "avgDom": 179
     }
   ],
   "condoTiersScope": {
@@ -197,15 +197,15 @@
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
       "activeCount": 58,
-      "soldCount": 98,
-      "soldMedianPricePerSqFt": "$913",
-      "soldMedianPrice": "$2,137,500",
+      "soldCount": 99,
+      "soldMedianPricePerSqFt": "$915",
+      "soldMedianPrice": "$2,225,000",
       "lowSample": false
     },
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 95,
+      "activeCount": 96,
       "soldCount": 165,
       "soldMedianPricePerSqFt": "$786",
       "soldMedianPrice": "$1,450,000",
@@ -226,8 +226,8 @@
     "monthsOfSupplyCondo": 9.7,
     "monthsOfSupplySfhVilla": 13.5,
     "label": "buyer's market",
-    "activeCount": 224,
-    "sold365Count": 271,
+    "activeCount": 225,
+    "sold365Count": 272,
     "sold90Count": 71,
     "method": "active / (trailing-12mo closed / 12)"
   },
@@ -239,10 +239,10 @@
       "soldMedianPricePerSqFt": "$563"
     },
     "condo": {
-      "soldCount": 351,
-      "activeCount": 217,
-      "soldMedianPrice": "$1,250,000",
-      "soldMedianPricePerSqFt": "$731"
+      "soldCount": 352,
+      "activeCount": 218,
+      "soldMedianPrice": "$1,255,000",
+      "soldMedianPricePerSqFt": "$732"
     }
   },
   "boating": {
@@ -253,22 +253,22 @@
     {
       "facet": "balance",
       "q": "Is Downtown Sarasota a buyer's or seller's market right now?",
-      "a": "With 224 active listings and roughly 23 closed sales a month (trailing 12 months), Downtown Sarasota has about 9.9 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 225 active listings and roughly 23 closed sales a month (trailing 12 months), Downtown Sarasota has about 9.9 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on Downtown Sarasota?",
-      "a": "Single-family homes sell around $885,000 ($563/sq ft), while condos, villas and townhouses sell around $1,250,000 ($731/sq ft)."
+      "a": "Single-family homes sell around $885,000 ($563/sq ft), while condos, villas and townhouses sell around $1,255,000 ($732/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on Downtown Sarasota?",
-      "a": "Active listings run from $260,000 to $14,450,000, with a median asking price of $1,972,500."
+      "a": "Active listings run from $260,000 to $14,450,000, with a median asking price of $1,950,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Downtown Sarasota?",
-      "a": "Recently sold homes took a median 22 days on market and closed at 93.6% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 19 days on market and closed at 94.0% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",

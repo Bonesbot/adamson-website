@@ -2,10 +2,10 @@
   "areaSlug": "st-armands-lido",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-28T12:13:59.517758+00:00",
+  "lastUpdated": "2026-12-29T12:08:10.317192+00:00",
   "counts": {
-    "sold": 791,
-    "pending": 8,
+    "sold": 792,
+    "pending": 7,
     "active": 93,
     "total": 799
   },
@@ -30,7 +30,7 @@
   },
   "sold": {
     "count": 41,
-    "medianPrice": "$2,600,000",
+    "medianPrice": "$2,276,000",
     "medianDom": 105,
     "saleToListRatio": "90.1%",
     "windowDays": 90
@@ -38,24 +38,24 @@
   "monthsOfSupply": {
     "condo": 5.3,
     "sfhVilla": 16.2,
-    "blended": 8.0,
+    "blended": 7.9,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
-    "medianMonthlyAssociation": "$979",
-    "medianMonthlyCondoFee": "$1,090",
+    "medianMonthlyAssociation": "$980",
+    "medianMonthlyCondoFee": "$1,095",
     "minMonthlyCondoFee": "$340",
     "maxMonthlyCondoFee": "$10,527",
     "condoFeeRange": {
       "min": 340,
-      "median": 1090,
+      "median": 1095,
       "max": 10527
     }
   },
   "priceBands": {
-    "under900k": 29,
-    "band900kTo1_5m": 6,
+    "under900k": 28,
+    "band900kTo1_5m": 7,
     "band1_5mTo3m": 8,
     "band3mPlus": 50
   },
@@ -67,6 +67,19 @@
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4712362",
+      "address": "2110 BENJAMIN FRANKLIN DR #109",
+      "subdivision": "LIDO HARBOUR SOUTH",
+      "soldPrice": "$1,100,000",
+      "soldDate": "2026-12-28",
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,724",
+      "yearBuilt": 1968,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
     {
       "listingId": "A4680493",
       "address": "1750 BENJAMIN FRANKLIN DR #PH-F",
@@ -118,19 +131,6 @@
       "yearBuilt": 1980,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4680622",
-      "address": "125 S BLVD OF PRESIDENTS",
-      "subdivision": "SAINT ARMANDS DIV JOHN RINGLING ESTATES",
-      "soldPrice": "$2,600,000",
-      "soldDate": "2026-12-11",
-      "bedrooms": 5,
-      "bathrooms": 6.0,
-      "livingSqFt": "3,043",
-      "yearBuilt": 1956,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -139,10 +139,10 @@
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
       "activeCount": 36,
-      "avgPrice": "$748,876",
-      "avgPricePerSqFt": "$722",
-      "avgLivingSqFt": "1,040",
-      "avgDom": 131
+      "avgPrice": "$768,182",
+      "avgPricePerSqFt": "$728",
+      "avgLivingSqFt": "1,059",
+      "avgDom": 130
     },
     {
       "tier": "1990to2005",
@@ -152,7 +152,7 @@
       "avgPrice": "$5,205,833",
       "avgPricePerSqFt": "$1,172",
       "avgLivingSqFt": "4,260",
-      "avgDom": 149
+      "avgDom": 150
     },
     {
       "tier": "2006to2019",
@@ -172,7 +172,7 @@
       "avgPrice": "$8,033,333",
       "avgPricePerSqFt": "$1,971",
       "avgLivingSqFt": "4,105",
-      "avgDom": 18
+      "avgDom": 19
     }
   ],
   "condoTiersScope": {
@@ -187,16 +187,16 @@
     {
       "segment": "gulf_beachfront",
       "label": "Gulf / Beachfront",
-      "activeCount": 22,
-      "soldCount": 548,
-      "soldMedianPricePerSqFt": "$580",
+      "activeCount": 23,
+      "soldCount": 549,
+      "soldMedianPricePerSqFt": "$581",
       "soldMedianPrice": "$840,000",
       "lowSample": false
     },
     {
       "segment": "bay_canal",
       "label": "Bay / Canal-front",
-      "activeCount": 22,
+      "activeCount": 21,
       "soldCount": 21,
       "soldMedianPricePerSqFt": "$1,119",
       "soldMedianPrice": "$3,650,000",
@@ -222,12 +222,12 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 8.0,
+    "monthsOfSupply": 7.9,
     "monthsOfSupplyCondo": 5.3,
     "monthsOfSupplySfhVilla": 16.2,
     "label": "buyer's market",
     "activeCount": 93,
-    "sold365Count": 140,
+    "sold365Count": 141,
     "sold90Count": 41,
     "method": "active / (trailing-12mo closed / 12)"
   },
@@ -239,31 +239,31 @@
       "soldMedianPricePerSqFt": "$946"
     },
     "condo": {
-      "soldCount": 742,
+      "soldCount": 743,
       "activeCount": 47,
       "soldMedianPrice": "$760,000",
-      "soldMedianPricePerSqFt": "$561"
+      "soldMedianPricePerSqFt": "$562"
     }
   },
   "boating": {
-    "activeWithDock": 17,
+    "activeWithDock": 16,
     "activeWaterfront": 44
   },
   "marketQuestions": [
     {
       "facet": "waterfront",
       "q": "How much more does beachfront cost than bayfront on St Armands Lido?",
-      "a": "Gulf-front / beachfront homes sell at a median $580 per sq ft versus $1,119 for bay- or canal-front \u2014 about a -48% waterfront premium (Stellar MLS, recent closed sales)."
+      "a": "Gulf-front / beachfront homes sell at a median $581 per sq ft versus $1,119 for bay- or canal-front \u2014 about a -48% waterfront premium (Stellar MLS, recent closed sales)."
     },
     {
       "facet": "balance",
       "q": "Is St Armands Lido a buyer's or seller's market right now?",
-      "a": "With 93 active listings and roughly 12 closed sales a month (trailing 12 months), St Armands Lido has about 8.0 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 93 active listings and roughly 12 closed sales a month (trailing 12 months), St Armands Lido has about 7.9 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on St Armands Lido?",
-      "a": "Single-family homes sell around $2,750,000 ($946/sq ft), while condos, villas and townhouses sell around $760,000 ($561/sq ft)."
+      "a": "Single-family homes sell around $2,750,000 ($946/sq ft), while condos, villas and townhouses sell around $760,000 ($562/sq ft)."
     },
     {
       "facet": "range",
@@ -278,12 +278,12 @@
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many St Armands Lido homes have a dock?",
-      "a": "Of 44 active waterfront listings, 17 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 44 active waterfront listings, 16 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on St Armands Lido?",
-      "a": "The median monthly condo fee is $1,090 and the median monthly association fee is $979."
+      "a": "The median monthly condo fee is $1,095 and the median monthly association fee is $980."
     }
   ],
   "costBreakdown90": null

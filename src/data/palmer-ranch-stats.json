@@ -2,15 +2,15 @@
   "areaSlug": "palmer-ranch",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-28T12:14:06.678918+00:00",
+  "lastUpdated": "2026-12-29T12:08:16.676710+00:00",
   "counts": {
-    "sold": 1052,
-    "pending": 45,
-    "active": 231,
+    "sold": 1053,
+    "pending": 44,
+    "active": 233,
     "total": 1097
   },
   "metrics": {
-    "avgPrice": "$556,035",
+    "avgPrice": "$556,023",
     "avgPricePerSqFt": "$262",
     "avgYearBuilt": 2001,
     "avgLivingSqFt": "2,034",
@@ -22,16 +22,16 @@
     "maxPrice": "$3,499,999"
   },
   "active": {
-    "count": 231,
-    "medianPrice": "$434,900",
+    "count": 233,
+    "medianPrice": "$433,500",
     "medianPricePerSqFt": "$247",
     "waterfrontCount": 44,
     "newConstructionCount": 32
   },
   "sold": {
-    "count": 148,
-    "medianPrice": "$482,000",
-    "medianDom": 44,
+    "count": 146,
+    "medianPrice": "$478,750",
+    "medianDom": 46,
     "saleToListRatio": "93.0%",
     "windowDays": 90
   },
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 211,
+    "under900k": 213,
     "band900kTo1_5m": 15,
     "band1_5mTo3m": 4,
     "band3mPlus": 1
@@ -62,11 +62,24 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 231
+      "count": 233
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4691654",
+      "address": "5168 NORTHRIDGE RD #102",
+      "subdivision": "SERENADE ON PALMER RANCH",
+      "soldPrice": "$182,000",
+      "soldDate": "2026-12-28",
+      "bedrooms": 1,
+      "bathrooms": 1.0,
+      "livingSqFt": "843",
+      "yearBuilt": 1999,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4711128",
       "address": "12413 PARIGI WAY",
@@ -118,19 +131,6 @@
       "yearBuilt": 1999,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4698664",
-      "address": "5542 NATIVE HENNA CT",
-      "subdivision": "PROMENADE ESTATES PH I",
-      "soldPrice": "$920,000",
-      "soldDate": "2026-12-18",
-      "bedrooms": 4,
-      "bathrooms": 4.0,
-      "livingSqFt": "3,182",
-      "yearBuilt": 2020,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,21 +138,21 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 35,
-      "avgPrice": "$318,366",
+      "activeCount": 36,
+      "avgPrice": "$320,050",
       "avgPricePerSqFt": "$192",
-      "avgLivingSqFt": "1,655",
-      "avgDom": 128
+      "avgLivingSqFt": "1,662",
+      "avgDom": 126
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
-      "activeCount": 77,
-      "avgPrice": "$277,287",
-      "avgPricePerSqFt": "$218",
-      "avgLivingSqFt": "1,266",
-      "avgDom": 137
+      "activeCount": 78,
+      "avgPrice": "$277,565",
+      "avgPricePerSqFt": "$219",
+      "avgLivingSqFt": "1,264",
+      "avgDom": 136
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$404,760",
       "avgPricePerSqFt": "$238",
       "avgLivingSqFt": "1,709",
-      "avgDom": 73
+      "avgDom": 74
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$394,491",
       "avgPricePerSqFt": "$251",
       "avgLivingSqFt": "1,568",
-      "avgDom": 84
+      "avgDom": 85
     }
   ],
   "condoTiersScope": {
@@ -196,7 +196,7 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 52,
+      "activeCount": 51,
       "soldCount": 244,
       "soldMedianPricePerSqFt": "$259",
       "soldMedianPrice": "$475,000",
@@ -214,8 +214,8 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 135,
-      "soldCount": 584,
+      "activeCount": 138,
+      "soldCount": 585,
       "soldMedianPricePerSqFt": "$243",
       "soldMedianPrice": "$440,000",
       "lowSample": false
@@ -226,9 +226,9 @@
     "monthsOfSupplyCondo": 6.3,
     "monthsOfSupplySfhVilla": 3.1,
     "label": "seller's market",
-    "activeCount": 231,
-    "sold365Count": 710,
-    "sold90Count": 148,
+    "activeCount": 233,
+    "sold365Count": 711,
+    "sold90Count": 146,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
@@ -239,9 +239,9 @@
       "soldMedianPricePerSqFt": "$289"
     },
     "condo": {
-      "soldCount": 455,
-      "activeCount": 134,
-      "soldMedianPrice": "$324,380",
+      "soldCount": 456,
+      "activeCount": 136,
+      "soldMedianPrice": "$324,190",
       "soldMedianPricePerSqFt": "$211"
     }
   },
@@ -253,22 +253,22 @@
     {
       "facet": "balance",
       "q": "Is Palmer Ranch a buyer's or seller's market right now?",
-      "a": "With 231 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 3.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 233 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 3.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on Palmer Ranch?",
-      "a": "Single-family homes sell around $650,000 ($289/sq ft), while condos, villas and townhouses sell around $324,380 ($211/sq ft)."
+      "a": "Single-family homes sell around $650,000 ($289/sq ft), while condos, villas and townhouses sell around $324,190 ($211/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on Palmer Ranch?",
-      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $434,900."
+      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $433,500."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Palmer Ranch?",
-      "a": "Recently sold homes took a median 44 days on market and closed at 93.0% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 46 days on market and closed at 93.0% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
