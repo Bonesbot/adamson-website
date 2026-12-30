@@ -2,15 +2,15 @@
   "areaSlug": "st-armands-lido",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-29T12:08:10.317192+00:00",
+  "lastUpdated": "2026-12-30T12:00:06.243227+00:00",
   "counts": {
-    "sold": 792,
-    "pending": 7,
-    "active": 93,
-    "total": 799
+    "sold": 793,
+    "pending": 5,
+    "active": 94,
+    "total": 798
   },
   "metrics": {
-    "avgPrice": "$1,683,007",
+    "avgPrice": "$1,682,798",
     "avgPricePerSqFt": "$702",
     "avgYearBuilt": 1982,
     "avgLivingSqFt": "1,941",
@@ -22,22 +22,22 @@
     "maxPrice": "$25,000,000"
   },
   "active": {
-    "count": 93,
-    "medianPrice": "$3,500,000",
-    "medianPricePerSqFt": "$1,085",
-    "waterfrontCount": 44,
+    "count": 94,
+    "medianPrice": "$3,470,000",
+    "medianPricePerSqFt": "$1,083",
+    "waterfrontCount": 45,
     "newConstructionCount": 21
   },
   "sold": {
     "count": 41,
-    "medianPrice": "$2,276,000",
-    "medianDom": 105,
-    "saleToListRatio": "90.1%",
+    "medianPrice": "$1,900,000",
+    "medianDom": 107,
+    "saleToListRatio": "89.3%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 5.3,
-    "sfhVilla": 16.2,
+    "condo": 5.4,
+    "sfhVilla": 15.8,
     "blended": 7.9,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
@@ -56,17 +56,30 @@
   "priceBands": {
     "under900k": 28,
     "band900kTo1_5m": 7,
-    "band1_5mTo3m": 8,
+    "band1_5mTo3m": 9,
     "band3mPlus": 50
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 93
+      "count": 94
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4671208",
+      "address": "1900 BENJAMIN FRANKLIN DR #V12",
+      "subdivision": "LIDO HARBOUR",
+      "soldPrice": "$450,000",
+      "soldDate": "2026-12-29",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,242",
+      "yearBuilt": 1967,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4712362",
       "address": "2110 BENJAMIN FRANKLIN DR #109",
@@ -118,19 +131,6 @@
       "yearBuilt": 1933,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4699522",
-      "address": "1001 BENJAMIN FRANKLIN DR #206",
-      "subdivision": "LIDO TOWERS",
-      "soldPrice": "$645,000",
-      "soldDate": "2026-12-15",
-      "bedrooms": 2,
-      "bathrooms": 2.5,
-      "livingSqFt": "1,367",
-      "yearBuilt": 1980,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,10 +138,10 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 36,
-      "avgPrice": "$768,182",
-      "avgPricePerSqFt": "$728",
-      "avgLivingSqFt": "1,059",
+      "activeCount": 37,
+      "avgPrice": "$796,069",
+      "avgPricePerSqFt": "$731",
+      "avgLivingSqFt": "1,088",
       "avgDom": 130
     },
     {
@@ -152,7 +152,7 @@
       "avgPrice": "$5,205,833",
       "avgPricePerSqFt": "$1,172",
       "avgLivingSqFt": "4,260",
-      "avgDom": 150
+      "avgDom": 151
     },
     {
       "tier": "2006to2019",
@@ -162,7 +162,7 @@
       "avgPrice": "$3,112,500",
       "avgPricePerSqFt": "$1,265",
       "avgLivingSqFt": "2,460",
-      "avgDom": 28
+      "avgDom": 30
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$8,033,333",
       "avgPricePerSqFt": "$1,971",
       "avgLivingSqFt": "4,105",
-      "avgDom": 19
+      "avgDom": 20
     }
   ],
   "condoTiersScope": {
@@ -187,7 +187,7 @@
     {
       "segment": "gulf_beachfront",
       "label": "Gulf / Beachfront",
-      "activeCount": 23,
+      "activeCount": 24,
       "soldCount": 549,
       "soldMedianPricePerSqFt": "$581",
       "soldMedianPrice": "$840,000",
@@ -215,19 +215,19 @@
       "segment": "none",
       "label": "No water",
       "activeCount": 38,
-      "soldCount": 95,
-      "soldMedianPricePerSqFt": "$648",
-      "soldMedianPrice": "$900,000",
+      "soldCount": 96,
+      "soldMedianPricePerSqFt": "$645",
+      "soldMedianPrice": "$897,500",
       "lowSample": false
     }
   ],
   "marketBalance": {
     "monthsOfSupply": 7.9,
-    "monthsOfSupplyCondo": 5.3,
-    "monthsOfSupplySfhVilla": 16.2,
+    "monthsOfSupplyCondo": 5.4,
+    "monthsOfSupplySfhVilla": 15.8,
     "label": "buyer's market",
-    "activeCount": 93,
-    "sold365Count": 141,
+    "activeCount": 94,
+    "sold365Count": 142,
     "sold90Count": 41,
     "method": "active / (trailing-12mo closed / 12)"
   },
@@ -239,15 +239,15 @@
       "soldMedianPricePerSqFt": "$946"
     },
     "condo": {
-      "soldCount": 743,
-      "activeCount": 47,
+      "soldCount": 744,
+      "activeCount": 48,
       "soldMedianPrice": "$760,000",
-      "soldMedianPricePerSqFt": "$562"
+      "soldMedianPricePerSqFt": "$561"
     }
   },
   "boating": {
     "activeWithDock": 16,
-    "activeWaterfront": 44
+    "activeWaterfront": 45
   },
   "marketQuestions": [
     {
@@ -258,27 +258,27 @@
     {
       "facet": "balance",
       "q": "Is St Armands Lido a buyer's or seller's market right now?",
-      "a": "With 93 active listings and roughly 12 closed sales a month (trailing 12 months), St Armands Lido has about 7.9 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 94 active listings and roughly 12 closed sales a month (trailing 12 months), St Armands Lido has about 7.9 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
       "q": "What does a single-family home cost versus a condo on St Armands Lido?",
-      "a": "Single-family homes sell around $2,750,000 ($946/sq ft), while condos, villas and townhouses sell around $760,000 ($562/sq ft)."
+      "a": "Single-family homes sell around $2,750,000 ($946/sq ft), while condos, villas and townhouses sell around $760,000 ($561/sq ft)."
     },
     {
       "facet": "range",
       "q": "What's the price range on St Armands Lido?",
-      "a": "Active listings run from $229,000 to $25,000,000, with a median asking price of $3,500,000."
+      "a": "Active listings run from $229,000 to $25,000,000, with a median asking price of $3,470,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on St Armands Lido?",
-      "a": "Recently sold homes took a median 105 days on market and closed at 90.1% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 107 days on market and closed at 89.3% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many St Armands Lido homes have a dock?",
-      "a": "Of 44 active waterfront listings, 16 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 45 active waterfront listings, 16 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",

@@ -2,15 +2,15 @@
   "areaSlug": "palmer-ranch",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-29T12:08:16.676710+00:00",
+  "lastUpdated": "2026-12-30T12:00:12.396840+00:00",
   "counts": {
-    "sold": 1053,
-    "pending": 44,
-    "active": 233,
-    "total": 1097
+    "sold": 1056,
+    "pending": 42,
+    "active": 236,
+    "total": 1098
   },
   "metrics": {
-    "avgPrice": "$556,023",
+    "avgPrice": "$555,632",
     "avgPricePerSqFt": "$262",
     "avgYearBuilt": 2001,
     "avgLivingSqFt": "2,034",
@@ -22,28 +22,28 @@
     "maxPrice": "$3,499,999"
   },
   "active": {
-    "count": 233,
-    "medianPrice": "$433,500",
-    "medianPricePerSqFt": "$247",
+    "count": 236,
+    "medianPrice": "$434,950",
+    "medianPricePerSqFt": "$248",
     "waterfrontCount": 44,
-    "newConstructionCount": 32
+    "newConstructionCount": 33
   },
   "sold": {
-    "count": 146,
-    "medianPrice": "$478,750",
-    "medianDom": 46,
-    "saleToListRatio": "93.0%",
+    "count": 142,
+    "medianPrice": "$487,000",
+    "medianDom": 42,
+    "saleToListRatio": "92.9%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.3,
-    "sfhVilla": 3.1,
-    "blended": 3.9,
+    "condo": 6.4,
+    "sfhVilla": 3.2,
+    "blended": 4.0,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
-    "medianMonthlyAssociation": "$471",
+    "medianMonthlyAssociation": "$472",
     "medianMonthlyCondoFee": "$560",
     "minMonthlyCondoFee": "$211",
     "maxMonthlyCondoFee": "$1,192",
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 213,
+    "under900k": 216,
     "band900kTo1_5m": 15,
     "band1_5mTo3m": 4,
     "band3mPlus": 1
@@ -62,11 +62,50 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 233
+      "count": 236
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4708212",
+      "address": "4804 BENCHMARK CT",
+      "subdivision": "TURTLE ROCK",
+      "soldPrice": "$1,035,000",
+      "soldDate": "2026-12-28",
+      "bedrooms": 4,
+      "bathrooms": 3.0,
+      "livingSqFt": "3,123",
+      "yearBuilt": 1994,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
+      "listingId": "A4705868",
+      "address": "11170 SANDHILL PRESERVE DR",
+      "subdivision": "SANDHILL PRESERVE",
+      "soldPrice": "$600,000",
+      "soldDate": "2026-12-28",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,805",
+      "yearBuilt": 2015,
+      "propertyType": "Residential",
+      "isWaterfront": true
+    },
+    {
+      "listingId": "TB8571423",
+      "address": "11629 GARESSIO LN",
+      "subdivision": "ISLES OF SARASOTA",
+      "soldPrice": "$390,000",
+      "soldDate": "2026-12-28",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,693",
+      "yearBuilt": 2008,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4691654",
       "address": "5168 NORTHRIDGE RD #102",
@@ -92,45 +131,6 @@
       "yearBuilt": 2022,
       "propertyType": "Residential",
       "isWaterfront": true
-    },
-    {
-      "listingId": "A4708721",
-      "address": "11010 SANDHILL PRESERVE DR",
-      "subdivision": "SANDHILL PRESERVE",
-      "soldPrice": "$780,000",
-      "soldDate": "2026-12-21",
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "livingSqFt": "2,100",
-      "yearBuilt": 2016,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4699264",
-      "address": "3900 TORREY PINES BLVD",
-      "subdivision": "COUNTRY CLUB OF SARASOTA THE",
-      "soldPrice": "$650,000",
-      "soldDate": "2026-12-21",
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "livingSqFt": "2,490",
-      "yearBuilt": 1983,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4683831",
-      "address": "9411 FOREST HILLS CIR",
-      "subdivision": "STONEYBROOK GOLF & COUNTRY CLUB",
-      "soldPrice": "$460,000",
-      "soldDate": "2026-12-21",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "2,017",
-      "yearBuilt": 1999,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -138,21 +138,21 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 36,
-      "avgPrice": "$320,050",
-      "avgPricePerSqFt": "$192",
-      "avgLivingSqFt": "1,662",
-      "avgDom": 126
+      "activeCount": 35,
+      "avgPrice": "$320,651",
+      "avgPricePerSqFt": "$191",
+      "avgLivingSqFt": "1,671",
+      "avgDom": 129
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
-      "activeCount": 78,
-      "avgPrice": "$277,565",
-      "avgPricePerSqFt": "$219",
-      "avgLivingSqFt": "1,264",
-      "avgDom": 136
+      "activeCount": 79,
+      "avgPrice": "$277,267",
+      "avgPricePerSqFt": "$218",
+      "avgLivingSqFt": "1,263",
+      "avgDom": 135
     },
     {
       "tier": "2006to2019",
@@ -162,17 +162,17 @@
       "avgPrice": "$404,760",
       "avgPricePerSqFt": "$238",
       "avgLivingSqFt": "1,709",
-      "avgDom": 74
+      "avgDom": 75
     },
     {
       "tier": "2020plus",
       "label": "2020 & Newer",
       "rangeLabel": "2020 or newer",
-      "activeCount": 12,
-      "avgPrice": "$394,491",
-      "avgPricePerSqFt": "$251",
-      "avgLivingSqFt": "1,568",
-      "avgDom": 85
+      "activeCount": 13,
+      "avgPrice": "$399,761",
+      "avgPricePerSqFt": "$253",
+      "avgLivingSqFt": "1,576",
+      "avgDom": 80
     }
   ],
   "condoTiersScope": {
@@ -196,9 +196,9 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 51,
-      "soldCount": 244,
-      "soldMedianPricePerSqFt": "$259",
+      "activeCount": 52,
+      "soldCount": 245,
+      "soldMedianPricePerSqFt": "$258",
       "soldMedianPrice": "$475,000",
       "lowSample": false
     },
@@ -206,41 +206,41 @@
       "segment": "other_wf",
       "label": "Other waterfront",
       "activeCount": 44,
-      "soldCount": 222,
+      "soldCount": 223,
       "soldMedianPricePerSqFt": "$277",
-      "soldMedianPrice": "$606,000",
+      "soldMedianPrice": "$605,000",
       "lowSample": false
     },
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 138,
-      "soldCount": 585,
+      "activeCount": 140,
+      "soldCount": 586,
       "soldMedianPricePerSqFt": "$243",
       "soldMedianPrice": "$440,000",
       "lowSample": false
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 3.9,
-    "monthsOfSupplyCondo": 6.3,
-    "monthsOfSupplySfhVilla": 3.1,
+    "monthsOfSupply": 4.0,
+    "monthsOfSupplyCondo": 6.4,
+    "monthsOfSupplySfhVilla": 3.2,
     "label": "seller's market",
-    "activeCount": 233,
-    "sold365Count": 711,
-    "sold90Count": 146,
+    "activeCount": 236,
+    "sold365Count": 712,
+    "sold90Count": 142,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 597,
-      "activeCount": 97,
+      "soldCount": 600,
+      "activeCount": 99,
       "soldMedianPrice": "$650,000",
       "soldMedianPricePerSqFt": "$289"
     },
     "condo": {
       "soldCount": 456,
-      "activeCount": 136,
+      "activeCount": 137,
       "soldMedianPrice": "$324,190",
       "soldMedianPricePerSqFt": "$211"
     }
@@ -253,7 +253,7 @@
     {
       "facet": "balance",
       "q": "Is Palmer Ranch a buyer's or seller's market right now?",
-      "a": "With 233 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 3.9 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 236 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 4.0 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -263,12 +263,12 @@
     {
       "facet": "range",
       "q": "What's the price range on Palmer Ranch?",
-      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $433,500."
+      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $434,950."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Palmer Ranch?",
-      "a": "Recently sold homes took a median 46 days on market and closed at 93.0% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 42 days on market and closed at 92.9% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
@@ -278,7 +278,7 @@
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on Palmer Ranch?",
-      "a": "The median monthly condo fee is $560 and the median monthly association fee is $471."
+      "a": "The median monthly condo fee is $560 and the median monthly association fee is $472."
     }
   ],
   "costBreakdown90": null

@@ -2,18 +2,18 @@
   "areaSlug": "west-of-trail-core",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-29T12:08:13.196176+00:00",
+  "lastUpdated": "2026-12-30T12:00:08.706864+00:00",
   "counts": {
-    "sold": 306,
+    "sold": 307,
     "pending": 15,
-    "active": 127,
-    "total": 321
+    "active": 128,
+    "total": 322
   },
   "metrics": {
-    "avgPrice": "$2,080,418",
+    "avgPrice": "$2,075,442",
     "avgPricePerSqFt": "$655",
     "avgYearBuilt": 1982,
-    "avgLivingSqFt": "2,753",
+    "avgLivingSqFt": "2,747",
     "avgLotSqFt": null,
     "avgDom": 107
   },
@@ -22,22 +22,22 @@
     "maxPrice": "$28,000,000"
   },
   "active": {
-    "count": 127,
-    "medianPrice": "$2,235,000",
+    "count": 128,
+    "medianPrice": "$2,242,500",
     "medianPricePerSqFt": "$792",
     "waterfrontCount": 26,
     "newConstructionCount": 37
   },
   "sold": {
     "count": 40,
-    "medianPrice": "$1,497,500",
-    "medianDom": 38,
-    "saleToListRatio": "88.5%",
+    "medianPrice": "$1,472,500",
+    "medianDom": 35,
+    "saleToListRatio": "89.1%",
     "windowDays": 90
   },
   "monthsOfSupply": {
     "condo": 8.6,
-    "sfhVilla": 7.2,
+    "sfhVilla": 7.3,
     "blended": 7.3,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
@@ -57,16 +57,29 @@
     "under900k": 30,
     "band900kTo1_5m": 21,
     "band1_5mTo3m": 21,
-    "band3mPlus": 55
+    "band3mPlus": 56
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 127
+      "count": 128
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "J1008593",
+      "address": "1320 TICE AVE",
+      "subdivision": "PINECRAFT",
+      "soldPrice": "$478,000",
+      "soldDate": "2026-12-29",
+      "bedrooms": 1,
+      "bathrooms": 1.5,
+      "livingSqFt": "795",
+      "yearBuilt": 1991,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4712911",
       "address": "1828 KENILWORTH ST",
@@ -118,19 +131,6 @@
       "yearBuilt": 1985,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4615828",
-      "address": "3502 BAHIA VISTA ST",
-      "subdivision": "HOMECROFT",
-      "soldPrice": "$975,000",
-      "soldDate": "2026-12-16",
-      "bedrooms": 7,
-      "bathrooms": 6.5,
-      "livingSqFt": "3,432",
-      "yearBuilt": 1945,
-      "propertyType": "Residential",
-      "isWaterfront": false
     }
   ],
   "condoTiers": [
@@ -142,7 +142,7 @@
       "avgPrice": "$425,040",
       "avgPricePerSqFt": "$361",
       "avgLivingSqFt": "1,156",
-      "avgDom": 116
+      "avgDom": 117
     },
     {
       "tier": "1990to2005",
@@ -214,9 +214,9 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 100,
-      "soldCount": 257,
-      "soldMedianPricePerSqFt": "$573",
+      "activeCount": 101,
+      "soldCount": 258,
+      "soldMedianPricePerSqFt": "$574",
       "soldMedianPrice": "$1,450,000",
       "lowSample": false
     }
@@ -224,17 +224,17 @@
   "marketBalance": {
     "monthsOfSupply": 7.3,
     "monthsOfSupplyCondo": 8.6,
-    "monthsOfSupplySfhVilla": 7.2,
+    "monthsOfSupplySfhVilla": 7.3,
     "label": "buyer's market",
-    "activeCount": 127,
+    "activeCount": 128,
     "sold365Count": 209,
     "sold90Count": 40,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 283,
-      "activeCount": 117,
+      "soldCount": 284,
+      "activeCount": 118,
       "soldMedianPrice": "$1,600,000",
       "soldMedianPricePerSqFt": "$642"
     },
@@ -253,7 +253,7 @@
     {
       "facet": "balance",
       "q": "Is West Of Trail Core a buyer's or seller's market right now?",
-      "a": "With 127 active listings and roughly 17 closed sales a month (trailing 12 months), West Of Trail Core has about 7.3 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 128 active listings and roughly 17 closed sales a month (trailing 12 months), West Of Trail Core has about 7.3 months of supply \u2014 a buyer's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -263,12 +263,12 @@
     {
       "facet": "range",
       "q": "What's the price range on West Of Trail Core?",
-      "a": "Active listings run from $1,000 to $28,000,000, with a median asking price of $2,235,000."
+      "a": "Active listings run from $1,000 to $28,000,000, with a median asking price of $2,242,500."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on West Of Trail Core?",
-      "a": "Recently sold homes took a median 38 days on market and closed at 88.5% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 35 days on market and closed at 89.1% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
