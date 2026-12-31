@@ -2,18 +2,18 @@
   "areaSlug": "palmer-ranch",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-30T12:00:12.396840+00:00",
+  "lastUpdated": "2026-12-31T12:15:06.863796+00:00",
   "counts": {
-    "sold": 1056,
-    "pending": 42,
-    "active": 236,
-    "total": 1098
+    "sold": 1061,
+    "pending": 39,
+    "active": 238,
+    "total": 1100
   },
   "metrics": {
-    "avgPrice": "$555,632",
+    "avgPrice": "$555,349",
     "avgPricePerSqFt": "$262",
     "avgYearBuilt": 2001,
-    "avgLivingSqFt": "2,034",
+    "avgLivingSqFt": "2,033",
     "avgLotSqFt": null,
     "avgDom": 78
   },
@@ -22,28 +22,28 @@
     "maxPrice": "$3,499,999"
   },
   "active": {
-    "count": 236,
-    "medianPrice": "$434,950",
+    "count": 238,
+    "medianPrice": "$437,000",
     "medianPricePerSqFt": "$248",
-    "waterfrontCount": 44,
-    "newConstructionCount": 33
+    "waterfrontCount": 43,
+    "newConstructionCount": 34
   },
   "sold": {
-    "count": 142,
-    "medianPrice": "$487,000",
-    "medianDom": 42,
-    "saleToListRatio": "92.9%",
+    "count": 136,
+    "medianPrice": "$478,750",
+    "medianDom": 40,
+    "saleToListRatio": "93.0%",
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 6.4,
+    "condo": 6.5,
     "sfhVilla": 3.2,
     "blended": 4.0,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
   "fees": {
-    "medianMonthlyAssociation": "$472",
+    "medianMonthlyAssociation": "$471",
     "medianMonthlyCondoFee": "$560",
     "minMonthlyCondoFee": "$211",
     "maxMonthlyCondoFee": "$1,192",
@@ -54,7 +54,7 @@
     }
   },
   "priceBands": {
-    "under900k": 216,
+    "under900k": 218,
     "band900kTo1_5m": 15,
     "band1_5mTo3m": 4,
     "band3mPlus": 1
@@ -62,11 +62,63 @@
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 236
+      "count": 238
     }
   ],
   "buildingClasses": [],
   "recentSoldComps": [
+    {
+      "listingId": "A4713770",
+      "address": "11191 WHIMBREL LN",
+      "subdivision": "SANDHILL PRESERVE",
+      "soldPrice": "$850,000",
+      "soldDate": "2026-12-30",
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "livingSqFt": "2,516",
+      "yearBuilt": 2014,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
+      "listingId": "A4704631",
+      "address": "12446 MARSH POINTE RD",
+      "subdivision": "HAMMOCK PRESERVE",
+      "soldPrice": "$800,000",
+      "soldDate": "2026-12-30",
+      "bedrooms": 3,
+      "bathrooms": 3.0,
+      "livingSqFt": "2,483",
+      "yearBuilt": 2021,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
+      "listingId": "A4693260",
+      "address": "4352 KINGSTON LOOP",
+      "subdivision": "GULF GATE EAST",
+      "soldPrice": "$599,999",
+      "soldDate": "2026-12-30",
+      "bedrooms": 3,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,891",
+      "yearBuilt": 1982,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
+    {
+      "listingId": "A4717218",
+      "address": "7873 TIMBERWOOD #191",
+      "subdivision": "VILLAGE DES PINS IV",
+      "soldPrice": "$294,500",
+      "soldDate": "2026-12-30",
+      "bedrooms": 2,
+      "bathrooms": 2.0,
+      "livingSqFt": "1,353",
+      "yearBuilt": 1984,
+      "propertyType": "Residential",
+      "isWaterfront": false
+    },
     {
       "listingId": "A4708212",
       "address": "4804 BENCHMARK CT",
@@ -79,58 +131,6 @@
       "yearBuilt": 1994,
       "propertyType": "Residential",
       "isWaterfront": false
-    },
-    {
-      "listingId": "A4705868",
-      "address": "11170 SANDHILL PRESERVE DR",
-      "subdivision": "SANDHILL PRESERVE",
-      "soldPrice": "$600,000",
-      "soldDate": "2026-12-28",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,805",
-      "yearBuilt": 2015,
-      "propertyType": "Residential",
-      "isWaterfront": true
-    },
-    {
-      "listingId": "TB8571423",
-      "address": "11629 GARESSIO LN",
-      "subdivision": "ISLES OF SARASOTA",
-      "soldPrice": "$390,000",
-      "soldDate": "2026-12-28",
-      "bedrooms": 2,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,693",
-      "yearBuilt": 2008,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4691654",
-      "address": "5168 NORTHRIDGE RD #102",
-      "subdivision": "SERENADE ON PALMER RANCH",
-      "soldPrice": "$182,000",
-      "soldDate": "2026-12-28",
-      "bedrooms": 1,
-      "bathrooms": 1.0,
-      "livingSqFt": "843",
-      "yearBuilt": 1999,
-      "propertyType": "Residential",
-      "isWaterfront": false
-    },
-    {
-      "listingId": "A4711128",
-      "address": "12413 PARIGI WAY",
-      "subdivision": "ESPLANADE ON PALMER RANCH",
-      "soldPrice": "$645,000",
-      "soldDate": "2026-12-22",
-      "bedrooms": 3,
-      "bathrooms": 2.0,
-      "livingSqFt": "1,918",
-      "yearBuilt": 2022,
-      "propertyType": "Residential",
-      "isWaterfront": true
     }
   ],
   "condoTiers": [
@@ -138,31 +138,31 @@
       "tier": "pre1990",
       "label": "Pre-1990",
       "rangeLabel": "before 1990",
-      "activeCount": 35,
-      "avgPrice": "$320,651",
+      "activeCount": 34,
+      "avgPrice": "$319,612",
       "avgPricePerSqFt": "$191",
-      "avgLivingSqFt": "1,671",
+      "avgLivingSqFt": "1,666",
       "avgDom": 129
     },
     {
       "tier": "1990to2005",
       "label": "1990 \u2013 2005",
       "rangeLabel": "1990 through 2005",
-      "activeCount": 79,
-      "avgPrice": "$277,267",
+      "activeCount": 80,
+      "avgPrice": "$279,414",
       "avgPricePerSqFt": "$218",
-      "avgLivingSqFt": "1,263",
-      "avgDom": 135
+      "avgLivingSqFt": "1,274",
+      "avgDom": 137
     },
     {
       "tier": "2006to2019",
       "label": "2006 \u2013 2019",
       "rangeLabel": "2006 through 2019",
-      "activeCount": 10,
-      "avgPrice": "$404,760",
-      "avgPricePerSqFt": "$238",
-      "avgLivingSqFt": "1,709",
-      "avgDom": 75
+      "activeCount": 11,
+      "avgPrice": "$396,145",
+      "avgPricePerSqFt": "$233",
+      "avgLivingSqFt": "1,705",
+      "avgDom": 69
     },
     {
       "tier": "2020plus",
@@ -172,7 +172,7 @@
       "avgPrice": "$399,761",
       "avgPricePerSqFt": "$253",
       "avgLivingSqFt": "1,576",
-      "avgDom": 80
+      "avgDom": 81
     }
   ],
   "condoTiersScope": {
@@ -196,16 +196,16 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 52,
-      "soldCount": 245,
-      "soldMedianPricePerSqFt": "$258",
+      "activeCount": 53,
+      "soldCount": 249,
+      "soldMedianPricePerSqFt": "$259",
       "soldMedianPrice": "$475,000",
       "lowSample": false
     },
     {
       "segment": "other_wf",
       "label": "Other waterfront",
-      "activeCount": 44,
+      "activeCount": 43,
       "soldCount": 223,
       "soldMedianPricePerSqFt": "$277",
       "soldMedianPrice": "$605,000",
@@ -214,8 +214,8 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 140,
-      "soldCount": 586,
+      "activeCount": 142,
+      "soldCount": 587,
       "soldMedianPricePerSqFt": "$243",
       "soldMedianPrice": "$440,000",
       "lowSample": false
@@ -223,37 +223,37 @@
   ],
   "marketBalance": {
     "monthsOfSupply": 4.0,
-    "monthsOfSupplyCondo": 6.4,
+    "monthsOfSupplyCondo": 6.5,
     "monthsOfSupplySfhVilla": 3.2,
     "label": "seller's market",
-    "activeCount": 236,
-    "sold365Count": 712,
-    "sold90Count": 142,
+    "activeCount": 238,
+    "sold365Count": 710,
+    "sold90Count": 136,
     "method": "active / (trailing-12mo closed / 12)"
   },
   "propertyTypeSplit": {
     "single_family": {
-      "soldCount": 600,
-      "activeCount": 99,
+      "soldCount": 603,
+      "activeCount": 100,
       "soldMedianPrice": "$650,000",
       "soldMedianPricePerSqFt": "$289"
     },
     "condo": {
-      "soldCount": 456,
-      "activeCount": 137,
+      "soldCount": 458,
+      "activeCount": 138,
       "soldMedianPrice": "$324,190",
       "soldMedianPricePerSqFt": "$211"
     }
   },
   "boating": {
     "activeWithDock": 1,
-    "activeWaterfront": 44
+    "activeWaterfront": 43
   },
   "marketQuestions": [
     {
       "facet": "balance",
       "q": "Is Palmer Ranch a buyer's or seller's market right now?",
-      "a": "With 236 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 4.0 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 238 active listings and roughly 59 closed sales a month (trailing 12 months), Palmer Ranch has about 4.0 months of supply \u2014 a seller's market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
@@ -263,22 +263,22 @@
     {
       "facet": "range",
       "q": "What's the price range on Palmer Ranch?",
-      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $434,950."
+      "a": "Active listings run from $110,000 to $3,499,999, with a median asking price of $437,000."
     },
     {
       "facet": "speed",
       "q": "How quickly do homes sell on Palmer Ranch?",
-      "a": "Recently sold homes took a median 42 days on market and closed at 92.9% of original list price (trailing 90 days)."
+      "a": "Recently sold homes took a median 40 days on market and closed at 93.0% of original list price (trailing 90 days)."
     },
     {
       "facet": "boating",
       "q": "Can I keep a boat \u2014 how many Palmer Ranch homes have a dock?",
-      "a": "Of 44 active waterfront listings, 1 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
+      "a": "Of 43 active waterfront listings, 1 include a private dock; bay- and canal-front homes with a dock and lift command a clear premium over those without."
     },
     {
       "facet": "fees",
       "q": "What are typical HOA and condo fees on Palmer Ranch?",
-      "a": "The median monthly condo fee is $560 and the median monthly association fee is $472."
+      "a": "The median monthly condo fee is $560 and the median monthly association fee is $471."
     }
   ],
   "costBreakdown90": null
