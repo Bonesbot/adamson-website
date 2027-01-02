@@ -2,18 +2,18 @@
   "areaSlug": "west-of-trail-north",
   "source": "supabase",
   "status": "ok",
-  "lastUpdated": "2026-12-31T12:15:04.555083+00:00",
+  "lastUpdated": "2027-01-02T11:56:48.163173+00:00",
   "counts": {
     "sold": 114,
-    "pending": 8,
-    "active": 50,
-    "total": 122
+    "pending": 9,
+    "active": 46,
+    "total": 123
   },
   "metrics": {
-    "avgPrice": "$1,117,144",
+    "avgPrice": "$1,119,436",
     "avgPricePerSqFt": "$509",
     "avgYearBuilt": 1971,
-    "avgLivingSqFt": "1,981",
+    "avgLivingSqFt": "1,987",
     "avgLotSqFt": null,
     "avgDom": 109
   },
@@ -22,11 +22,11 @@
     "maxPrice": "$22,900,000"
   },
   "active": {
-    "count": 50,
+    "count": 46,
     "medianPrice": "$945,000",
-    "medianPricePerSqFt": "$559",
+    "medianPricePerSqFt": "$563",
     "waterfrontCount": 17,
-    "newConstructionCount": 15
+    "newConstructionCount": 12
   },
   "sold": {
     "count": 12,
@@ -36,9 +36,9 @@
     "windowDays": 90
   },
   "monthsOfSupply": {
-    "condo": 9.6,
-    "sfhVilla": 6.2,
-    "blended": 6.8,
+    "condo": 8.0,
+    "sfhVilla": 5.9,
+    "blended": 6.3,
     "method": "active / (trailing-12mo closed / 12)",
     "windowDays": 365
   },
@@ -54,15 +54,15 @@
     }
   },
   "priceBands": {
-    "under900k": 25,
-    "band900kTo1_5m": 10,
+    "under900k": 23,
+    "band900kTo1_5m": 9,
     "band1_5mTo3m": 6,
-    "band3mPlus": 9
+    "band3mPlus": 8
   },
   "propertyTypes": [
     {
       "type": "Residential",
-      "count": 50
+      "count": 46
     }
   ],
   "buildingClasses": [],
@@ -142,7 +142,7 @@
       "avgPrice": "$562,450",
       "avgPricePerSqFt": "$467",
       "avgLivingSqFt": "1,211",
-      "avgDom": 75
+      "avgDom": 77
     },
     {
       "tier": "1990to2005",
@@ -168,11 +168,11 @@
       "tier": "2020plus",
       "label": "2020 & Newer",
       "rangeLabel": "2020 or newer",
-      "activeCount": 10,
-      "avgPrice": "$571,790",
-      "avgPricePerSqFt": "$580",
-      "avgLivingSqFt": "984",
-      "avgDom": 162
+      "activeCount": 8,
+      "avgPrice": "$605,375",
+      "avgPricePerSqFt": "$597",
+      "avgLivingSqFt": "1,016",
+      "avgDom": 168
     }
   ],
   "condoTiersScope": {
@@ -205,7 +205,7 @@
     {
       "segment": "waterview",
       "label": "Water view (not waterfront)",
-      "activeCount": 5,
+      "activeCount": 4,
       "soldCount": 3,
       "soldMedianPricePerSqFt": null,
       "soldMedianPrice": null,
@@ -214,7 +214,7 @@
     {
       "segment": "none",
       "label": "No water",
-      "activeCount": 28,
+      "activeCount": 25,
       "soldCount": 81,
       "soldMedianPricePerSqFt": "$394",
       "soldMedianPrice": "$590,000",
@@ -222,11 +222,11 @@
     }
   ],
   "marketBalance": {
-    "monthsOfSupply": 6.8,
-    "monthsOfSupplyCondo": 9.6,
-    "monthsOfSupplySfhVilla": 6.2,
+    "monthsOfSupply": 6.3,
+    "monthsOfSupplyCondo": 8.0,
+    "monthsOfSupplySfhVilla": 5.9,
     "label": "balanced market",
-    "activeCount": 50,
+    "activeCount": 46,
     "sold365Count": 88,
     "sold90Count": 12,
     "method": "active / (trailing-12mo closed / 12)"
@@ -234,13 +234,13 @@
   "propertyTypeSplit": {
     "single_family": {
       "soldCount": 93,
-      "activeCount": 38,
+      "activeCount": 36,
       "soldMedianPrice": "$675,000",
       "soldMedianPricePerSqFt": "$414"
     },
     "condo": {
       "soldCount": 21,
-      "activeCount": 12,
+      "activeCount": 10,
       "soldMedianPrice": "$475,000",
       "soldMedianPricePerSqFt": "$509"
     }
@@ -253,7 +253,7 @@
     {
       "facet": "balance",
       "q": "Is West Of Trail North a buyer's or seller's market right now?",
-      "a": "With 50 active listings and roughly 7 closed sales a month (trailing 12 months), West Of Trail North has about 6.8 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
+      "a": "With 46 active listings and roughly 7 closed sales a month (trailing 12 months), West Of Trail North has about 6.3 months of supply \u2014 a balanced market (under 5 favors sellers, over 7 favors buyers)."
     },
     {
       "facet": "type",
